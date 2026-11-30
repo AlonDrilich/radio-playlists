@@ -1,13 +1,13 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 32
+ stream_data: 33
  stream_data[0]: "http://media.dominiocreativo.com:8000/radioyskl|Radio Cadena YSKL La Poderosa|Various|SPA|192|0"
  stream_data[1]: "http://stream.zeno.fm/b264csn0sy8uv|La Jefa Radio El Salvador|Banda|LAT|128|0"
  stream_data[2]: "https://ssl.rockhost.com/proxy/restauracion?mp=/mp3_320|Restauracion / 100.5 FM - Mision Cristiana Elim|Various|ESP|320|0"
  stream_data[3]: "https://streamer.radio.co/s3a3c12873/listen|La Tribu FM|Various|ESP|128|0"
  stream_data[4]: "https://s2.radio.co/s3a7dc3d82/listen|Radio Bautista|Christian praise&worship|ESP|192|0"
- stream_data[5]: "http://streamingcontrol.com:8500/;|Radio Salem 92.5|Christian|SV|80|0"
+ stream_data[5]: "http://streamingcontrol.com:8500/;|Radio Salem 92.5|Christian|SV|96|0"
  stream_data[6]: "https://streamingcwsradio30.com/8156/stream|Radio Nacional de El Salvador - 96.9|Various|SV|128|0"
  stream_data[7]: "https://stream.zeno.fm/mdn371ycuwzuv|105 Salsa|Salsa|SPA|128|0"
  stream_data[8]: "http://streaming.mundoclasicaupa.com:8000/radioelmundo|Radio El Mundo - 93.7 FM|Various|CAS|128|0"
@@ -19,8 +19,8 @@ live_stream_def : .live_streams {
  stream_data[14]: "https://stream20.usastreams.com/8138/stream|100.7 Stereo|Various|SV|128|0"
  stream_data[15]: "https://stream.consultoradas.com/8042/stream|Radio La Paz FM|Musica en espanol|SPA|256|0"
  stream_data[16]: "https://stream-52.zeno.fm/cpoqmejvb7ftv?zs=r9mYF1zHSD-C0In5SO_XUg|Radio Supra 90.5 FM|Various|SV|128|0"
- stream_data[17]: "http://streaming.rcs.com.sv/proxy/super/stream|Super Estrella 94.1 FM|Estrella|SAN|128|0"
- stream_data[18]: "https://streaming.rcs.com.sv/proxy/chevere/stream|Radio la Chvere 100.9|Various|SV|128|0"
+ stream_data[17]: "https://streaming.rcs.com.sv/proxy/chevere/stream|Radio la Chvere 100.9|Various|SV|128|0"
+ stream_data[18]: "http://streaming.rcs.com.sv/proxy/super/stream|Super Estrella 94.1 FM|Estrella|SAN|128|0"
  stream_data[19]: "https://centova.playerfullhd.com/proxy/brfrtxcf/stream|Radio Mercado Metapan|Noticias y deportes|ESP|96|0"
  stream_data[20]: "https://cast3.my-control-panel.com/proxy/gabriel4/stream|Radio Que Buena 88.9|Various|SV|128|0"
  stream_data[21]: "https://ssl.rockhost.com/proxy/plenitud?mp=/mp3_64|Plenitud Radio|Various|SV|64|0"
@@ -33,7 +33,8 @@ live_stream_def : .live_streams {
  stream_data[28]: "https://sonicpanel.cloudstreaming.eu/7206/stream|Radio Campirana|Latino|ESP|64|0"
  stream_data[29]: "https://stream.miradio.in/proxy/aura/stream|AURA FM 99.3|Aura fm 99.3|ENG|128|0"
  stream_data[30]: "https://streaming.asamblea.gob.sv/stream|Radio Legislativa de El Salvador|Various|SV|128|0"
- stream_data[31]: "https://azuracast.myautodj.com/radio/8170/radio.mp3|C3 Radio|Various|SV|128|0"
+ stream_data[31]: "https://free.rcast.net/74066|102.9 Radio Astral|Astral|ENG|128|0"
+ stream_data[32]: "https://azuracast.myautodj.com/radio/8170/radio.mp3|C3 Radio|Various|SV|128|0"
 }
 
 }

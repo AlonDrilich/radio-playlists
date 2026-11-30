@@ -13,15 +13,15 @@ http://icy.unitedradio.it/VirginRockClassics.mp3
 # 72FM: https://72fm.com/station/986c5985-41d7-11ea-a95e-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radio24.ilsole24ore.com/whitelabel/group-2420101401040528/img/apple-touch-icon.png" group-title="Italy" radio="true",Radio 24 il sole 24 ore
 http://shoutcast2.radio24.it:8000/;
+# 72FM: https://72fm.com/station/b1201e74-2979-44d8-866e-02f74347a8d0?source=m3u
+#EXTINF:-1 tvg-logo="https://armisa.it/assets/favicon/android-chrome-512x512.png" group-title="Italy" radio="true",Radio Armisa
+https://onair.armisa.it/listen/armisa/radio.mp3
 # 72FM: https://72fm.com/station/9619ea14-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/it/0/01/105.png" group-title="Italy" radio="true",Radio 105 Network
 http://icecast.unitedradio.it/Radio105.mp3
 # 72FM: https://72fm.com/station/9608eb3e-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://www.raicom.rai.it/wp-content/uploads/2021/12/RADIO3-1024x1024.jpg" group-title="Italy" radio="true",Rai Radio 3
 http://icestreaming.rai.it/3.mp3
-# 72FM: https://72fm.com/station/b1201e74-2979-44d8-866e-02f74347a8d0?source=m3u
-#EXTINF:-1 tvg-logo="https://armisa.it/assets/favicon/android-chrome-512x512.png" group-title="Italy" radio="true",Radio Armisa
-https://onair.armisa.it/listen/armisa/radio.mp3
 # 72FM: https://72fm.com/station/961f659a-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/it/1/1b/Radio80.jpg" group-title="Italy" radio="true",Radio 80
 http://str01.fluidstream.net:7020/;stream.mp3
@@ -70,12 +70,12 @@ https://icy.unitedradio.it/um020.mp3
 # 72FM: https://72fm.com/station/96242832-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Radicale
 http://live.radioradicale.it/live.mp3
-# 72FM: https://72fm.com/station/9628397e-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio 105 - HipHop & RnB
-http://icy.unitedradio.it/105HipHopRnB.mp3
 # 72FM: https://72fm.com/station/9628e770-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://kisskiss.it/wp-content/uploads/2021/03/cropped-favicon-kisskiss-180x180.png" group-title="Italy" radio="true",Radio Kiss Kiss Hits
 http://ice08.fluidstream.net/kk_hits.aac
+# 72FM: https://72fm.com/station/9628397e-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio 105 - HipHop & RnB
+http://icy.unitedradio.it/105HipHopRnB.mp3
 # 72FM: https://72fm.com/station/962867e2-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Love Songs
 http://edge.radiomontecarlo.net/rmcweb006
@@ -84,7 +84,7 @@ http://edge.radiomontecarlo.net/rmcweb006
 http://edge.radiomontecarlo.net/rmcweb002
 # 72FM: https://72fm.com/station/961756e4-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png" group-title="Italy" radio="true",Radio Kiss Kiss
-http://wma07.fluidstream.net:4610/
+http://wma08.fluidstream.net:4610/
 # 72FM: https://72fm.com/station/96262c07-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Rai Isoradio
 http://icestreaming.rai.it/6.mp3
@@ -193,27 +193,27 @@ http://stream.radioblackout.org/blackout.mp3
 # 72FM: https://72fm.com/station/4df24bb0-2794-498f-bdc0-0c3d6b71ed95?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",70 80 Disco Funk ModernSoul e Boogie
 https://discofunk.streamingmedia.it/play
-# 72FM: https://72fm.com/station/b05da069-bfb3-11e9-8502-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Rai Radio Tutta Italiana
-http://icestreaming.rai.it/4.mp3
 # 72FM: https://72fm.com/station/962703d0-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Nights Story
 http://edge.radiomontecarlo.net/rmcweb012
+# 72FM: https://72fm.com/station/b05da069-bfb3-11e9-8502-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Rai Radio Tutta Italiana
+http://icestreaming.rai.it/4.mp3
 # 72FM: https://72fm.com/station/42932f35-f4f2-11e8-a471-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RDS Relax
 https://stream.rds.radio/audio/rdsrelax.stream_aac/playlist.m3u8
 # 72FM: https://72fm.com/station/9628cc2d-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Piterpan
 http://wma01.fluidstream.net/piterpan
+# 72FM: https://72fm.com/station/14274755-9b92-4dcb-8dee-d474bfc8a8fd?source=m3u
+#EXTINF:-1 tvg-logo="https://www.rtr99.it/onair/CanalePooh/OnAir.jpg?x=9f2sj07zxxhpl2i1aocli" group-title="Italy" radio="true",RTR 99 Canale Pooh
+https://rtr99.fluidstream.eu/rtr99_pooh.mp3
 # 72FM: https://72fm.com/station/8bc24557-d8a3-11e9-a861-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",R101 Radio
 http://icecast.unitedradio.it/r101_mp3
 # 72FM: https://72fm.com/station/9629f5d7-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Padova
 http://str01.fluidstream.net:6020/listen.pls
-# 72FM: https://72fm.com/station/14274755-9b92-4dcb-8dee-d474bfc8a8fd?source=m3u
-#EXTINF:-1 tvg-logo="https://www.rtr99.it/onair/CanalePooh/OnAir.jpg?x=9f2sj07zxxhpl2i1aocli" group-title="Italy" radio="true",RTR 99 Canale Pooh
-https://rtr99.fluidstream.eu/rtr99_pooh.mp3
 # 72FM: https://72fm.com/station/96e810e2-7fae-11e8-a43d-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Romantic Rock
 http://edge.radiomontecarlo.net/rmcweb015
@@ -247,12 +247,12 @@ http://edge.radiomontecarlo.net/rmcweb007
 # 72FM: https://72fm.com/station/dd641269-eb06-4b43-8c6e-e4f8882e8cbb?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radiosportiva.com/wp-content/uploads/2021/10/256x256-px-soluzione-2.png" group-title="Italy" radio="true",Radio Sportiva
 https://sportiva.inmystream.it/stream/sportiva
-# 72FM: https://72fm.com/station/96262cd1-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",R101 Enjoy The Music
-http://icy.unitedradio.it/101Legend.aac
 # 72FM: https://72fm.com/station/b25710a3-fb1b-4aa7-ba81-142ee6f5bea9?source=m3u
 #EXTINF:-1 tvg-logo="https://cloud.radiofreccia.it/assets/www.radiofreccia.it/1.0.43/img/logo/android-icon-192x192.png" group-title="Italy" radio="true",Radio Freccia
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_audio.m3u8
+# 72FM: https://72fm.com/station/96262cd1-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",R101 Enjoy The Music
+http://icy.unitedradio.it/101Legend.aac
 # 72FM: https://72fm.com/station/af6b114a-5c13-426e-b667-f58a9bd79b92?source=m3u
 #EXTINF:-1 tvg-logo="https://romanticaradio.it/wp-content/uploads/2022/05/cropped-favicon_romantica-180x180.png" group-title="Italy" radio="true",ROMANTICA-RADIO
 https://vetrina.multi-radio.com/romanticaradio
@@ -265,12 +265,12 @@ https://icestreaming.rai.it/1.mp3
 # 72FM: https://72fm.com/station/04ff55d7-48cf-46c1-b8ef-79e1af3381dd?source=m3u
 #EXTINF:-1 tvg-logo="https://www.italiadancemusic.com/it/themes/corporate_lite/favicon.ico" group-title="Italy" radio="true",Italia Dance Music
 http://sr2.inmystream.info:8032/;
-# 72FM: https://72fm.com/station/961f47f0-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Pico
-http://onair11.xdevel.com:8064/
 # 72FM: https://72fm.com/station/ae5a083b-049b-46d9-ba8e-9c2f07dc70b3?source=m3u
 #EXTINF:-1 tvg-logo="https://radionorba.it/wp-content/uploads/2021/05/cropped-logo-radionorba-180x180.png" group-title="Italy" radio="true",Radio Norba
 http://onair20.xdevel.com:8348/;
+# 72FM: https://72fm.com/station/961f47f0-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Pico
+http://onair11.xdevel.com:8064/
 # 72FM: https://72fm.com/station/96293128-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Dance Music
 http://stream.radiomusic.net:8130/stream
@@ -286,12 +286,12 @@ https://sr15.inmystream.it/stream/lattemiele
 # 72FM: https://72fm.com/station/962b7b27-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://www.lifegate.it/app/themes/lifegate-2020/dist/images/apple-touch-icon.png" group-title="Italy" radio="true",LifeGate International
 http://onair15.xdevel.com:9028/;stream.mp3
-# 72FM: https://72fm.com/station/9627055e-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",RMC New Classics
-http://edge.radiomontecarlo.net/rmcweb011
 # 72FM: https://72fm.com/station/ac2012c9-d4f9-4671-a8bb-e8fec7abcf07?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Stereocitta
 http://host-79-8-227-117.business.telecomitalia.it:8008/1
+# 72FM: https://72fm.com/station/9627055e-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",RMC New Classics
+http://edge.radiomontecarlo.net/rmcweb011
 # 72FM: https://72fm.com/station/69aff725-522c-11e9-a4d7-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Bianconera
 https://stream.tmwradio.com/bianconera.aac
@@ -328,36 +328,36 @@ http://icy.unitedradio.it/um1030.mp3
 # 72FM: https://72fm.com/station/faeb4201-e9f6-11e9-a96c-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Tango Pasión Radio
 http://nr11.newradio.it:9180/stream
-# 72FM: https://72fm.com/station/9620c71b-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Sherwood
-http://radiosherwood.ice.infomaniak.ch/radiosherwood-96.mp3
 # 72FM: https://72fm.com/station/d113bd9a-3a23-47ca-ad06-e87eae5e5eeb?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Stereocittà - HQ
 http://79.8.227.117:8008/1
+# 72FM: https://72fm.com/station/9620c71b-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Sherwood
+http://radiosherwood.ice.infomaniak.ch/radiosherwood-96.mp3
 # 72FM: https://72fm.com/station/164740d3-86ac-48d5-b622-20c91ff0b576?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.sedo.com/c7r/assets/static/images/icons/apple-touch-icon.png" group-title="Italy" radio="true",RADIO ITALIANA
 https://radiorossini.stream.laut.fm/radiorossini
-# 72FM: https://72fm.com/station/9644a650-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Amore One Dance Catania
-http://onair22.streaming.xdevel.com:10010/;stream.mp3
 # 72FM: https://72fm.com/station/960e88e8-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Studio Più - The Dance Station
 http://77.241.4.100:8010/;
-# 72FM: https://72fm.com/station/9629c2dd-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Nostalgia Liguria
-http://wma08.fluidstream.net:8000/listen.pls
+# 72FM: https://72fm.com/station/9644a650-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Amore One Dance Catania
+http://onair22.streaming.xdevel.com:10010/;stream.mp3
 # 72FM: https://72fm.com/station/c12c9dd6-9e1a-11e9-a787-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Voyage Voyage
 http://edge.radiomontecarlo.net/rmcweb022
+# 72FM: https://72fm.com/station/9629c2dd-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Nostalgia Liguria
+http://wma08.fluidstream.net:8000/listen.pls
 # 72FM: https://72fm.com/station/9641af72-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Delta 1
 http://onair15.xdevel.com:8942/;stream.mp3
-# 72FM: https://72fm.com/station/96288525-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Nuova San Giorgio
-http://eu1.fastcast4u.com:10942/stream
 # 72FM: https://72fm.com/station/5532c4d9-616e-4d62-a49f-984a13e3189c?source=m3u
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/f361b3_ea9b293c1b80488d97f24981e7c6c1d3~mv2.jpg" group-title="Italy" radio="true",50s 60s RETRO HITS
 https://stream.zeno.fm/pxzwykxbluitv
+# 72FM: https://72fm.com/station/96288525-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Nuova San Giorgio
+http://eu1.fastcast4u.com:10942/stream
 # 72FM: https://72fm.com/station/c2851dfc-760c-11ea-b1cf-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",ITALIA Hits Italia
 https://icy.unitedradio.it/um011.mp3
@@ -373,12 +373,12 @@ http://shoutcast3.streamingmedia.it:3038/;
 # 72FM: https://72fm.com/station/a1e1e108-0408-47fd-b51c-55974e9111e4?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Virgin Radio Rockstar: Aerosmith
 http://icy.unitedradio.it/um1028.mp3
-# 72FM: https://72fm.com/station/962baf64-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Tonic Fitness Radio Milano Lambrate
-http://radioserver-professional.it:8000/radio-015
 # 72FM: https://72fm.com/station/697cbf25-8cd5-49e6-bf3d-f4e20f797140?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Jazz
 http://edge.radiomontecarlo.net/rmcweb019
+# 72FM: https://72fm.com/station/962baf64-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Tonic Fitness Radio Milano Lambrate
+http://radioserver-professional.it:8000/radio-015
 # 72FM: https://72fm.com/station/571ecf3e-f348-4bdb-b30d-31e2a20e8fe9?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-funkytown2-320x320.jpg" group-title="Italy" radio="true",Radio Capital Funky Town
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapitalfunkytown/radiocapitalfunkytown/master_ma.m3u8
@@ -388,12 +388,12 @@ https://icy.unitedradio.it/um018.mp3
 # 72FM: https://72fm.com/station/33ab7ade-f954-11e9-bbf2-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Subasio Collection
 http://icy.unitedradio.it/SubasioCollection.mp3
-# 72FM: https://72fm.com/station/96da2d3d-89e9-11e9-ad01-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://italosound.com/logo-cover.png" group-title="Italy" radio="true",Italo Sound Radio
-http://stream.italosound.com:8000/italosound
 # 72FM: https://72fm.com/station/3f5f4fde-e7c8-48dd-bec6-969886292a48?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Gamma Radio - Golden Hits
 https://rn2.fluidstream.eu/gammaradio.mp3?FLID=1&type=.mp3
+# 72FM: https://72fm.com/station/96da2d3d-89e9-11e9-ad01-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://italosound.com/logo-cover.png" group-title="Italy" radio="true",Italo Sound Radio
+http://stream.italosound.com:8000/italosound
 # 72FM: https://72fm.com/station/414fa175-eb5f-11e9-a96c-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Mozart Italia
 http://onair15.xdevel.com:7064/1/;
@@ -409,21 +409,21 @@ http://oldies.lolliradio.net:8070/listen.pls
 # 72FM: https://72fm.com/station/81cb9f67-9d78-4f8e-8c5c-62003e13c121?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Virgin Radio Rockstar: Queen
 https://icy.unitedradio.it/Virgin_05.mp3
-# 72FM: https://72fm.com/station/96060498-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radiosabbia.it/wp-content/uploads/2021/02/favicon.png" group-title="Italy" radio="true",Radio Sabbia
-http://sr2.inmystream.info:8104/stream
 # 72FM: https://72fm.com/station/a0effe99-2ef9-4515-8e3b-55bce69966f7?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Music Star George Michael
 https://icy.unitedradio.it/MusicStarPrince.mp3
+# 72FM: https://72fm.com/station/96060498-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radiosabbia.it/wp-content/uploads/2021/02/favicon.png" group-title="Italy" radio="true",Radio Sabbia
+http://sr2.inmystream.info:8104/stream
+# 72FM: https://72fm.com/station/d50de3ae-0aa8-46b6-9c1e-c4759d53ce22?source=m3u
+#EXTINF:-1 tvg-logo="https://giornaleradio.fm/apple-touch-icon.png" group-title="Italy" radio="true",Giornale Radio
+https://gr.fluidstream.eu/gr1.mp3
 # 72FM: https://72fm.com/station/3b5f5ea9-2134-4426-b6c2-9b3e41a002aa?source=m3u
 #EXTINF:-1 tvg-logo="https://crcnews.it/favicon.ico" group-title="Italy" radio="true",Radio CRC
 https://stream9.xdevel.com/audio2s975936-745/stream/icecast.audio
 # 72FM: https://72fm.com/station/964501c9-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Play Capital
 http://onair11.xdevel.com:8166/;stream.nsv
-# 72FM: https://72fm.com/station/d50de3ae-0aa8-46b6-9c1e-c4759d53ce22?source=m3u
-#EXTINF:-1 tvg-logo="https://giornaleradio.fm/apple-touch-icon.png" group-title="Italy" radio="true",Giornale Radio
-https://gr.fluidstream.eu/gr1.mp3
 # 72FM: https://72fm.com/station/961858e2-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Globo
 http://178.33.72.12/globorm64
@@ -463,12 +463,12 @@ https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S74167340
 # 72FM: https://72fm.com/station/ed5388e2-d071-4369-af0c-d09a2e26c952?source=m3u
 #EXTINF:-1 tvg-logo="https://www.unitedmusic.com/favicon_6.ico?v=1722509814047" group-title="Italy" radio="true",United Music Italia 2000
 https://icy.unitedradio.it/um013.mp3
-# 72FM: https://72fm.com/station/f06ae218-ef40-11e8-a471-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Play Emotions
-http://91.121.38.216:8054/
 # 72FM: https://72fm.com/station/9629103e-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radiociao.com/wp-content/uploads/2021/09/cropped-favicon-180x180.png" group-title="Italy" radio="true",Radio Ciao
 http://onair11.xdevel.com:9988/;stream.mp3
+# 72FM: https://72fm.com/station/f06ae218-ef40-11e8-a471-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Play Emotions
+http://91.121.38.216:8054/
 # 72FM: https://72fm.com/station/9628ec05-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png" group-title="Italy" radio="true",Radio Kiss Kiss History Hits
 http://ice08.fluidstream.net/kk_history.aac
@@ -481,18 +481,18 @@ https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiom2o/radiom2o/master_ma.m
 # 72FM: https://72fm.com/station/6cde51f1-c733-4170-99d6-483fa4c63f1d?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Italia anni 60
 https://str01.fluidstream.net/anni60.mp3
+# 72FM: https://72fm.com/station/467ec5d2-ea2a-4f7c-839a-69db2c365409?source=m3u
+#EXTINF:-1 tvg-logo="https://www.fm-world.it/wp-content/uploads/2019/04/liferadio.png" group-title="Italy" radio="true",LifeGate Radio
+https://router.xdevel.com/audio0s975809-345/stream/icecast.audio
+# 72FM: https://72fm.com/station/00bbeed2-ede5-11e9-a96c-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://radiowow.com/wp-content/uploads/2024/09/cropped-radio-wow-180x180.png" group-title="Italy" radio="true",Radio Wow!
+http://ice10.fluidstream.net/fluid_wow.aac
 # 72FM: https://72fm.com/station/c8cfe002-c6db-4ead-bfc4-69f1ba058a95?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Virgin Radio Rockstar: AC/DC
 http://icy.unitedradio.it/um1026.mp3
 # 72FM: https://72fm.com/station/962deb50-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Parsifal
 http://onair11.xdevel.com:10044/;stream.mp3
-# 72FM: https://72fm.com/station/00bbeed2-ede5-11e9-a96c-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://radiowow.com/wp-content/uploads/2024/09/cropped-radio-wow-180x180.png" group-title="Italy" radio="true",Radio Wow!
-http://ice10.fluidstream.net/fluid_wow.aac
-# 72FM: https://72fm.com/station/467ec5d2-ea2a-4f7c-839a-69db2c365409?source=m3u
-#EXTINF:-1 tvg-logo="https://www.fm-world.it/wp-content/uploads/2019/04/liferadio.png" group-title="Italy" radio="true",LifeGate Radio
-https://router.xdevel.com/audio0s975809-345/stream/icecast.audio
 # 72FM: https://72fm.com/station/962d8b5f-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",MUSIC STAR Pino Daniele
 http://icy.unitedradio.it/Daniele.mp3
@@ -508,81 +508,81 @@ http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S18493106/
 # 72FM: https://72fm.com/station/25b1ffe1-760e-11ea-b1cf-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",ITALIA Italia 60
 https://icy.unitedradio.it/um014.mp3
+# 72FM: https://72fm.com/station/962b53a5-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Gamma 5
+http://ice09.fluidstream.net/fluid0902.aac?FLID=6
 # 72FM: https://72fm.com/station/963c677a-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Funky Corner Radio
 http://andromeda.shoutca.st:8411/stream
 # 72FM: https://72fm.com/station/ce415c79-074e-47a6-a661-472ac965a44a?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio One Dance
 http://5.135.39.189:8036/;
-# 72FM: https://72fm.com/station/962b53a5-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Gamma 5
-http://ice05.fluidstream.net/fluid0510.mp3?FLID=6
-# 72FM: https://72fm.com/station/9628e946-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png" group-title="Italy" radio="true",Radio Kiss Kiss Latina
-http://ice08.fluidstream.net/kk_latina.aac
 # 72FM: https://72fm.com/station/b29aa53e-b95d-11e9-acb2-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://www.lifegate.it/app/uploads/share1.png" group-title="Italy" radio="true",LifeGate Radio HD
 http://onair15.xdevel.com:8214/;stream.mp3
-# 72FM: https://72fm.com/station/77ff2da8-6fd2-11ea-b1cf-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radiocavolo.org/wp-content/uploads/2020/10/cropped-radio-cavolo-logo-white-background-300x300-1-180x180.png" group-title="Italy" radio="true",Radio Cavolo
-https://radiocavolo.org/stream
+# 72FM: https://72fm.com/station/9628e946-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png" group-title="Italy" radio="true",Radio Kiss Kiss Latina
+http://ice08.fluidstream.net/kk_latina.aac
 # 72FM: https://72fm.com/station/51b0f78f-760f-11ea-b1cf-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",ITALIA Viva Napoli
 https://icy.unitedradio.it/um017.mp3
+# 72FM: https://72fm.com/station/77ff2da8-6fd2-11ea-b1cf-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radiocavolo.org/wp-content/uploads/2020/10/cropped-radio-cavolo-logo-white-background-300x300-1-180x180.png" group-title="Italy" radio="true",Radio Cavolo
+https://radiocavolo.org/stream
 # 72FM: https://72fm.com/station/edd1eb94-760e-11ea-b1cf-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",ITALIA Millenials Italy
 https://icy.unitedradio.it/um021.mp3
-# 72FM: https://72fm.com/station/86b7c416-5e84-4b61-b88e-17b21be94967?source=m3u
-#EXTINF:-1 tvg-logo="https://www.reteradioazzurra.it/" group-title="Italy" radio="true",rete radio azzurra
-https://reteradioazzurra.radioca.st/stream
 # 72FM: https://72fm.com/station/e81cf293-174e-4936-b3cb-db62decedacd?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radio708090.it/wp-content/uploads/2021/10/708090-160-150x150.png" group-title="Italy" radio="true",70 80 90
 https://rblive.it:8170/radio.mp3
+# 72FM: https://72fm.com/station/86b7c416-5e84-4b61-b88e-17b21be94967?source=m3u
+#EXTINF:-1 tvg-logo="https://www.reteradioazzurra.it/" group-title="Italy" radio="true",rete radio azzurra
+https://reteradioazzurra.radioca.st/stream
 # 72FM: https://72fm.com/station/30f99511-84c1-4716-ab76-fd29d6d8bdbc?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Rai Radio 1 Sport
 http://icestreaming.rai.it/13.mp3
-# 72FM: https://72fm.com/station/63b7ed83-da88-4d58-9118-efe1d37dc4f3?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",RTR 99 Canzoni e parole fuori dal coro
-https://rtr99.fluidstream.eu/rtr99.mp3?FLID=3
-# 72FM: https://72fm.com/station/a1091208-b22e-11e8-afe1-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://static-media.streema.com/media/cache/8b/5e/8b5ec10decf33621fcb663bc67d8bf83.jpg" group-title="Italy" radio="true",Antenna 1 FM 107.1 Roma
-http://a1-it.newradio.it/stream
 # 72FM: https://72fm.com/station/77eaf32d-241f-4f25-b7d6-347783cd4471?source=m3u
 #EXTINF:-1 tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-03-01/fb714c8d8238b02673a9ee2b018528af.ico.png" group-title="Italy" radio="true",NATURE RADIO SLEEP
 https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3
+# 72FM: https://72fm.com/station/a1091208-b22e-11e8-afe1-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://static-media.streema.com/media/cache/8b/5e/8b5ec10decf33621fcb663bc67d8bf83.jpg" group-title="Italy" radio="true",Antenna 1 FM 107.1 Roma
+http://a1-it.newradio.it/stream
+# 72FM: https://72fm.com/station/63b7ed83-da88-4d58-9118-efe1d37dc4f3?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",RTR 99 Canzoni e parole fuori dal coro
+https://rtr99.fluidstream.eu/rtr99.mp3?FLID=3
 # 72FM: https://72fm.com/station/12405b91-760d-11ea-b1cf-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",ITALIA Amore
 https://icy.unitedradio.it/um012.mp3
-# 72FM: https://72fm.com/station/9608e82f-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Antenna 1 Roma (107.1 MHz FM)
-http://s3.mediastreaming.it:7568/;
 # 72FM: https://72fm.com/station/9629351f-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radioimmagine.it/wp-content/uploads/2022/06/cropped-favico_i_gialla-180x180.png" group-title="Italy" radio="true",Radio Latina
 http://nr8.newradio.it:9097/;
+# 72FM: https://72fm.com/station/9608e82f-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Antenna 1 Roma (107.1 MHz FM)
+http://s3.mediastreaming.it:7568/;
 # 72FM: https://72fm.com/station/c3493c19-add2-4cc1-acd0-8591fb2e6a76?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Music Star Pino Daniele
 https://icy.unitedradio.it/Daniele.mp3
+# 72FM: https://72fm.com/station/737d604c-df80-4886-8883-538febcb4189?source=m3u
+#EXTINF:-1 tvg-logo="https://funky.radio/wp-content/uploads/2024/05/funky.radio_logo_300x300.webp" group-title="Italy" radio="true",Funky Radio
+https://funkyradio.streamingmedia.it/play.mp3
 # 72FM: https://72fm.com/station/3f4fc0e0-d771-4a56-acec-da43180a352b?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radioitalia.it/images/logo-webradio-sanremo.png" group-title="Italy" radio="true",Radio Italia Sanremo
 https://stream4.xdevel.com/audio2s976608-1381/stream/icecast.audio
 # 72FM: https://72fm.com/station/9623a3f5-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Party Groove
 http://stream15.top-ix.org/partygroove
-# 72FM: https://72fm.com/station/62066dcd-2908-11e9-a80b-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Virgin Radio Rock 2K
-http://icy.unitedradio.it/Virgin_02.mp3
 # 72FM: https://72fm.com/station/f9c9fd7c-ba2e-11e8-aaf2-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio 105 - Trap
 http://icecast.unitedradio.it/105Trap.mp3
-# 72FM: https://72fm.com/station/38767341-e305-4b48-9251-d833ba561dd9?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Music Star Franco Battiato
-https://icy.unitedradio.it/um057.mp3
+# 72FM: https://72fm.com/station/62066dcd-2908-11e9-a80b-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Virgin Radio Rock 2K
+http://icy.unitedradio.it/Virgin_02.mp3
 # 72FM: https://72fm.com/station/63028c50-508d-4759-863c-f8732e3a0418?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio deejay
 http://streamcdnb1-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/play1.m3u8
-# 72FM: https://72fm.com/station/737d604c-df80-4886-8883-538febcb4189?source=m3u
-#EXTINF:-1 tvg-logo="https://funky.radio/wp-content/uploads/2024/05/funky.radio_logo_300x300.webp" group-title="Italy" radio="true",Funky Radio
-https://funkyradio.streamingmedia.it/play.mp3
+# 72FM: https://72fm.com/station/38767341-e305-4b48-9251-d833ba561dd9?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Music Star Franco Battiato
+https://icy.unitedradio.it/um057.mp3
 # 72FM: https://72fm.com/station/5e698557-ac9b-4cff-b7c2-125ac70c8b03?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio 70 80 90 Dance Marche
 https://rblive.it:8060/radio.mp3
@@ -607,78 +607,78 @@ https://icy.unitedradio.it/rmcweb003
 # 72FM: https://72fm.com/station/9644467a-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Deltauno
 http://nr9.newradio.it:9540/;stream.mp3
-# 72FM: https://72fm.com/station/cb9ebb6d-a3e4-11e8-abb8-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://artofmusic.fm/resources/apple-touch-icon.png" group-title="Italy" radio="true",Art Of Music
-http://sr6.inmystream.info:8024/stream
 # 72FM: https://72fm.com/station/f03eb972-1ff7-4b98-9095-f7fcb135a7be?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radio.de/images/broadcasts/25/0f/117624/1/c300.png" group-title="Italy" radio="true",Dimensione Suono Soft
 https://stream.dimensionesuonosoft.radio/audio/dssc.stream_aac64/playlist.m3u8
+# 72FM: https://72fm.com/station/cb9ebb6d-a3e4-11e8-abb8-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://artofmusic.fm/resources/apple-touch-icon.png" group-title="Italy" radio="true",Art Of Music
+http://sr6.inmystream.info:8024/stream
 # 72FM: https://72fm.com/station/96391dda-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",R101 '80
 http://icy.unitedradio.it/R10180.aac
 # 72FM: https://72fm.com/station/a2ca8649-1cf9-4581-b599-54def2af50a7?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Venice Classic Radio Auditorium
 https://uk2.streamingpulse.com/ssl/vcr1
-# 72FM: https://72fm.com/station/c28035d7-0e4e-11e9-a80b-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Station Italy
-http://stream.laut.fm/stationitaly
 # 72FM: https://72fm.com/station/96284e65-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Simply Radio
 http://onair15.xdevel.com:8490/stream
+# 72FM: https://72fm.com/station/c28035d7-0e4e-11e9-a80b-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Station Italy
+http://stream.laut.fm/stationitaly
 # 72FM: https://72fm.com/station/9625b135-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Mela
 http://www.shoutcastitalia.com:8016/stream
 # 72FM: https://72fm.com/station/422d2b66-2a6f-481e-b871-c907a52b3ffd?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",70s 80s DiscoFunk ModernSoul Boogie
 http://my.streamingmedia.it:8020/play
-# 72FM: https://72fm.com/station/7cf450b4-2b1d-4aaf-af19-5d1efb7ce95d?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Virgin Radio Rockstar: Bon Jovi
-https://icy.unitedradio.it/um1027.mp3
+# 72FM: https://72fm.com/station/044acc55-255b-4382-af22-ccf28445bb3e?source=m3u
+#EXTINF:-1 tvg-logo="https://www.capital.it/wp-content/themes/network-capital/favicon.ico" group-title="Italy" radio="true",Radio Capital
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma.m3u8
 # 72FM: https://72fm.com/station/e3f530f8-f8f1-11e9-bbf2-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://radiowow.com/wp-content/uploads/2024/09/cropped-radio-wow-180x180.png" group-title="Italy" radio="true",Radio WoW
 http://sphera.fluidstream.eu/fluid_wow.aac?FLID=6
-# 72FM: https://72fm.com/station/96383f2f-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Manila
-http://stream15.top-ix.org:8000/radiomanila
+# 72FM: https://72fm.com/station/7cf450b4-2b1d-4aaf-af19-5d1efb7ce95d?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Virgin Radio Rockstar: Bon Jovi
+https://icy.unitedradio.it/um1027.mp3
 # 72FM: https://72fm.com/station/962af569-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Country Power Station
 http://shoutcast.countrypowerstation.net:8000/stream
+# 72FM: https://72fm.com/station/96383f2f-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Manila
+http://stream15.top-ix.org:8000/radiomanila
 # 72FM: https://72fm.com/station/e98dc9e0-c582-4a8e-a90c-e14add53ed0f?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",DeeGay Pop & Dance
 https://stream.deegay.fm/deegay1.mp3
 # 72FM: https://72fm.com/station/5a96524a-5cde-11ea-be63-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://www.tmwradio.com/template/tmwradio.com/default/favicon/favicon144.png" group-title="Italy" radio="true",TMW Radio
 https://stream.tmwradio.com/tmw.aac
-# 72FM: https://72fm.com/station/044acc55-255b-4382-af22-ccf28445bb3e?source=m3u
-#EXTINF:-1 tvg-logo="https://www.capital.it/wp-content/themes/network-capital/favicon.ico" group-title="Italy" radio="true",Radio Capital
-https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/master_ma.m3u8
 # 72FM: https://72fm.com/station/3265e40f-ccfc-442f-9619-d91d56d4c9b1?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Acoustic
 https://icy.unitedradio.it/rmcweb016
+# 72FM: https://72fm.com/station/af42f402-dc96-4ae1-8b4c-063c7d86c0a6?source=m3u
+#EXTINF:-1 tvg-logo="https://radio-streaming.it/assets/image/radio/180/RadioSei250.png" group-title="Italy" radio="true",Radio Sei
+https://icecast.ithost.it/radiosei.ogg
+# 72FM: https://72fm.com/station/580ee01e-e202-4517-a920-7b90506d5949?source=m3u
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241011_201636010.jpg?alt=media&token=86da9735-db7e-4bd0-ab63-9a1ac120773f" group-title="Italy" radio="true",Discoradio - Il Ritmo della tua città
+http://icstream.rds.radio/disco
 # 72FM: https://72fm.com/station/5cf3bd5f-760e-11ea-b1cf-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",ITALIA Rock Italiano
 https://icy.unitedradio.it/um076.mp3
 # 72FM: https://72fm.com/station/2ae1909c-4278-4b58-aed4-3a3bc379f3e6?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Cool
 http://edge.radiomontecarlo.net/rmcweb004
-# 72FM: https://72fm.com/station/af42f402-dc96-4ae1-8b4c-063c7d86c0a6?source=m3u
-#EXTINF:-1 tvg-logo="https://radio-streaming.it/assets/image/radio/180/RadioSei250.png" group-title="Italy" radio="true",Radio Sei
-https://icecast.ithost.it/radiosei.ogg
-# 72FM: https://72fm.com/station/336779d5-ee59-4860-958d-b51884ae1c6a?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",RADIO NOSTALGIA LIGURIA
-http://rn1.fluidstream.eu/nostalgia_li.mp3?FLID=1&aw_0_req.gdpr=true&type=.mp3
-# 72FM: https://72fm.com/station/580ee01e-e202-4517-a920-7b90506d5949?source=m3u
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20241011_201636010.jpg?alt=media&token=86da9735-db7e-4bd0-ab63-9a1ac120773f" group-title="Italy" radio="true",Discoradio - Il Ritmo della tua città
-http://icstream.rds.radio/disco
 # 72FM: https://72fm.com/station/c81214db-2625-4d5c-8c39-b79ee8e6c923?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radioolympia.it/favicon.png" group-title="Italy" radio="true",Radio Olympia
 https://sr6.inmystream.it/proxy/radiosonica2?mp=/stream
-# 72FM: https://72fm.com/station/962d8e27-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",MUSIC STAR Tiziano Ferro
-http://icy.unitedradio.it/Ferro.mp3
+# 72FM: https://72fm.com/station/336779d5-ee59-4860-958d-b51884ae1c6a?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",RADIO NOSTALGIA LIGURIA
+http://rn1.fluidstream.eu/nostalgia_li.mp3?FLID=1&aw_0_req.gdpr=true&type=.mp3
 # 72FM: https://72fm.com/station/fe28c930-1aa3-4542-bf3d-378bec5652cc?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio 105 - Dance 90
 http://icy.unitedradio.it/105Dance90.mp3
+# 72FM: https://72fm.com/station/962d8e27-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",MUSIC STAR Tiziano Ferro
+http://icy.unitedradio.it/Ferro.mp3
 # 72FM: https://72fm.com/station/aedb966a-69d2-4d72-afe1-61e66b6c3711?source=m3u
 #EXTINF:-1 tvg-logo="https://play5.newradio.it/contents/uploads/logo-43441.png" group-title="Italy" radio="true",DeeGay Classic
 https://stream.deegay.fm/deegay2.mp3
@@ -694,6 +694,9 @@ http://onair20.xdevel.com:8204/;stream.mp3
 # 72FM: https://72fm.com/station/1f7a58a0-5fc5-4c53-9861-1c1a520545ce?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Venice Classic Radio *LIVE
 http://116.202.241.212:8020/stream
+# 72FM: https://72fm.com/station/b52b1a1d-17f4-4be0-ba8c-3160d8ea652c?source=m3u
+#EXTINF:-1 tvg-logo="https://i.imgur.com/gWbnr2R.jpg" group-title="Italy" radio="true",Rai Radio 2
+http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast
 # 72FM: https://72fm.com/station/905c5b6f-627b-464e-90e6-809d5b5d6fda?source=m3u
 #EXTINF:-1 tvg-logo="https://www.capital.it/wp-content/themes/network-capital/img/logo_capital_1024x1024.png" group-title="Italy" radio="true",GEDI - Radio Capital
 https://streamcdnr8-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapital/radiocapital/play1.m3u8
@@ -706,54 +709,48 @@ https://sphera.fluidstream.eu/easyrock.aac
 # 72FM: https://72fm.com/station/47bc5707-8672-11e9-aa30-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Italy 2 TV
 http://wms.shared.streamshow.it/italia2/mp4:italia2/chunklist_w723662020.m3u8
-# 72FM: https://72fm.com/station/b0440b72-887a-4fe6-9d8a-5ffaa95f9935?source=m3u
-#EXTINF:-1 tvg-logo="https://cloud.rtl.it/assets/play.rtl.it/2.1.5/img/logo/favicon-96x96.png" group-title="Italy" radio="true",RTL 102.5 Best
-https://streamingv2.shoutcast.com/rtl-1025-best
-# 72FM: https://72fm.com/station/b52b1a1d-17f4-4be0-ba8c-3160d8ea652c?source=m3u
-#EXTINF:-1 tvg-logo="https://i.imgur.com/gWbnr2R.jpg" group-title="Italy" radio="true",Rai Radio 2
-http://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S35942484/yp5F67151K92/icecast
-# 72FM: https://72fm.com/station/9631b4a0-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Azzurra
-http://s3.mediastreaming.it:7100/;stream.mp3
 # 72FM: https://72fm.com/station/1fbe05e9-cc05-11e9-8502-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Subasio+
 http://icy.unitedradio.it/SubasioPiu.mp3
+# 72FM: https://72fm.com/station/9631b4a0-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Azzurra
+http://s3.mediastreaming.it:7100/;stream.mp3
 # 72FM: https://72fm.com/station/96497519-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Jukebox Piemonte
 http://stream15.top-ix.org/radiojukebox
+# 72FM: https://72fm.com/station/77601de4-40ed-11ea-a9fa-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio 105
+https://icecast.unitedradio.it/Radio105.mp3
 # 72FM: https://72fm.com/station/394fd6aa-886b-4254-89f8-e3b32a477559?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s222421/images/logod.png?t=637323486220000000" group-title="Italy" radio="true",Radio Musica Latina
 http://nrf1.newradio.it:9806/stream
 # 72FM: https://72fm.com/station/dae88c89-92bf-4f15-a0dc-9b0a1440b827?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.webrad.io/images/brand/icon_192x192.png" group-title="Italy" radio="true",Radio Amore Napoli
 http://onair20.xdevel.com:8346/;
+# 72FM: https://72fm.com/station/e2bba5e4-671e-4d79-abfc-ea9d80429a6e?source=m3u
+#EXTINF:-1 tvg-logo="https://radioitaliaannisessanta.it/templates/enar/images/favicon/apple-touch-icon-120x120.png" group-title="Italy" radio="true",Radio Italia Anni 60 (Emilia-Romagna e Marche)
+https://ice04.fluidstream.net/ria60_bo.mp3
 # 72FM: https://72fm.com/station/0ac633ae-b28e-11e8-afe1-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Wombat
 http://s.streampunk.cc/wombat.ogg
 # 72FM: https://72fm.com/station/6544cccf-7d38-4777-8f19-59c0ec85ee5a?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Summer
 http://edge.radiomontecarlo.net/rmcweb024
-# 72FM: https://72fm.com/station/77601de4-40ed-11ea-a9fa-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio 105
-https://icecast.unitedradio.it/Radio105.mp3
-# 72FM: https://72fm.com/station/e2bba5e4-671e-4d79-abfc-ea9d80429a6e?source=m3u
-#EXTINF:-1 tvg-logo="https://radioitaliaannisessanta.it/templates/enar/images/favicon/apple-touch-icon-120x120.png" group-title="Italy" radio="true",Radio Italia Anni 60 (Emilia-Romagna e Marche)
-https://ice04.fluidstream.net/ria60_bo.mp3
-# 72FM: https://72fm.com/station/96308333-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Stella
-http://onair15.xdevel.com:8658/;stream.mp3
-# 72FM: https://72fm.com/station/3a032cb4-e9fd-4c49-92dc-3d0e194c95a3?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",RMC Music Star Coldplay
-https://icy.unitedradio.it/ColdPlay.mp3
 # 72FM: https://72fm.com/station/5b71769e-5f69-4dfd-bc30-481d567278ce?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",华夏之声China FM·意大利罗马FM89.5
 https://radioserver12.profesionalhosting.com/proxy/pkg152492/stream
+# 72FM: https://72fm.com/station/3a032cb4-e9fd-4c49-92dc-3d0e194c95a3?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",RMC Music Star Coldplay
+https://icy.unitedradio.it/ColdPlay.mp3
+# 72FM: https://72fm.com/station/96308333-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Stella
+http://onair15.xdevel.com:8658/;stream.mp3
 # 72FM: https://72fm.com/station/aa0c4df3-e693-4120-ae62-3ac84aaa8543?source=m3u
 #EXTINF:-1 tvg-logo="https://www.deegay.fm/favicon.ico" group-title="Italy" radio="true",DeeGay Club
 https://stream.deegay.fm/deegay3.mp3
 # 72FM: https://72fm.com/station/9624edef-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio 19
-http://rn1.fluidstream.eu/radio19.aac?FLID=6
+http://rn1.fluidstream.eu/radio19.mp3?FLID=6
 # 72FM: https://72fm.com/station/70890285-e40f-40fb-b4d8-9ff6f254927b?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Gemini
 https://geminione.it/proxy/gemini/stream
@@ -769,57 +766,57 @@ http://icestreaming.rai.it/7.mp3
 # 72FM: https://72fm.com/station/ad330c56-0bf6-4a60-9da6-8f95bb3e46dd?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.gelestatic.it/deejay/sites/2/2015/05/webradio_deejay_suona_italia-320x320.png" group-title="Italy" radio="true",Deejay Suona Italia
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejaysuonaitalia/playlist.m3u8
-# 72FM: https://72fm.com/station/ab8ad709-f711-11e8-a471-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://milanoxr.gatesweb.info:8443/milanoxr_logo-300-sq.jpg" group-title="Italy" radio="true",Milano XR
-https://milanoxr.gatesweb.info:8443/live
-# 72FM: https://72fm.com/station/b9f8b7ee-a6dd-4c74-815b-ae8f5e7b77e5?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",OperaRadio-MRG.Fm
-http://listen.mrg.fm:8110/;
-# 72FM: https://72fm.com/station/9639f338-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",R101 '90
-http://icy.unitedradio.it/R10190.aac
-# 72FM: https://72fm.com/station/57c2fbb7-4f55-4857-8cb0-876f07809a38?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radiobruno.it/wp-content/uploads/2019/11/made-in-italy.jpg" group-title="Italy" radio="true",Radio Bruno - Made in Italy
-https://stream2.xdevel.com/audio1s975355-54/stream/icecast.audio
-# 72FM: https://72fm.com/station/d34351e8-b1ed-434c-aec3-966b96cc921d?source=m3u
-#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/radio-italo-disco.png" group-title="Italy" radio="true",Italo Disco
-https://italo-disco.stream.laut.fm/italo-disco
 # 72FM: https://72fm.com/station/6623c04a-8c8d-4ef7-aa6a-d14361fbb0be?source=m3u
 #EXTINF:-1 tvg-logo="https://www.virginradio.it/wp-content/themes/virgin-radio-theme/public/images/VRG-symbol-footer.066739.png" group-title="Italy" radio="true",Virgin Radio Italy
 https://icy.unitedradio.it/Virgin.mp3
+# 72FM: https://72fm.com/station/57c2fbb7-4f55-4857-8cb0-876f07809a38?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radiobruno.it/wp-content/uploads/2019/11/made-in-italy.jpg" group-title="Italy" radio="true",Radio Bruno - Made in Italy
+https://stream2.xdevel.com/audio1s975355-54/stream/icecast.audio
+# 72FM: https://72fm.com/station/ab8ad709-f711-11e8-a471-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://milanoxr.gatesweb.info:8443/milanoxr_logo-300-sq.jpg" group-title="Italy" radio="true",Milano XR
+https://milanoxr.gatesweb.info:8443/live
+# 72FM: https://72fm.com/station/9639f338-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",R101 '90
+http://icy.unitedradio.it/R10190.aac
+# 72FM: https://72fm.com/station/b9f8b7ee-a6dd-4c74-815b-ae8f5e7b77e5?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",OperaRadio-MRG.Fm
+http://listen.mrg.fm:8110/;
+# 72FM: https://72fm.com/station/d34351e8-b1ed-434c-aec3-966b96cc921d?source=m3u
+#EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/radio-italo-disco.png" group-title="Italy" radio="true",Italo Disco
+https://italo-disco.stream.laut.fm/italo-disco
+# 72FM: https://72fm.com/station/60325805-3664-41d9-9d6d-a5f4748eeacc?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",RMC Radio Monte Carlo
+http://icecast.unitedradio.it/RMC.mp3
 # 72FM: https://72fm.com/station/4517523d-6fb7-4e1b-9b1a-22fcae079099?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Venice Classic Radio Auditorium
 https://uk2.streamingpulse.com/ssl/vcr2
+# 72FM: https://72fm.com/station/b16ad874-7085-47b9-841c-a2fc551c1d65?source=m3u
+#EXTINF:-1 tvg-logo="https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png" group-title="Italy" radio="true",RTL 102.5
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8
+# 72FM: https://72fm.com/station/edbfa8f0-73b3-44e9-97cc-f687e2893aa8?source=m3u
+#EXTINF:-1 tvg-logo="https://www.raiplaysound.it/assets/img/canali/logo-raiisoradio.svg" group-title="Italy" radio="true",Rai Isoradio
+https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S3822289/9T4F68Q3TT4m/icecast
+# 72FM: https://72fm.com/station/ac6091b9-49bc-4768-b4dc-46051a4ecea2?source=m3u
+#EXTINF:-1 tvg-logo="https://forever80.altervista.org/wp-content/uploads/2020/01/FOREVER-70-DANCE-POP-320x207.jpg" group-title="Italy" radio="true",FOREVER 70
+https://stream.laut.fm/forever70
 # 72FM: https://72fm.com/station/9612126d-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",R101 '70
 http://icy.unitedradio.it/R10170.aac
 # 72FM: https://72fm.com/station/96294b0f-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Web Italia - Only Italian Music
 http://188.165.206.81:10030/stream
-# 72FM: https://72fm.com/station/ac6091b9-49bc-4768-b4dc-46051a4ecea2?source=m3u
-#EXTINF:-1 tvg-logo="https://forever80.altervista.org/wp-content/uploads/2020/01/FOREVER-70-DANCE-POP-320x207.jpg" group-title="Italy" radio="true",FOREVER 70
-https://stream.laut.fm/forever70
-# 72FM: https://72fm.com/station/edbfa8f0-73b3-44e9-97cc-f687e2893aa8?source=m3u
-#EXTINF:-1 tvg-logo="https://www.raiplaysound.it/assets/img/canali/logo-raiisoradio.svg" group-title="Italy" radio="true",Rai Isoradio
-https://icecdn-19d24861e90342cc8decb03c24c8a419.msvdn.net/icecastRelay/S3822289/9T4F68Q3TT4m/icecast
-# 72FM: https://72fm.com/station/60325805-3664-41d9-9d6d-a5f4748eeacc?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",RMC Radio Monte Carlo
-http://icecast.unitedradio.it/RMC.mp3
-# 72FM: https://72fm.com/station/e8c9fe92-e2ce-11e8-a9cc-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Today Dance Radio
-http://protostar.shoutca.st:8390/;
 # 72FM: https://72fm.com/station/1627892b-c68d-4d0b-9688-92b748764ef0?source=m3u
 #EXTINF:-1 tvg-logo="https://www.capital.it/wp-content/themes/network-capital/favicon.ico" group-title="Italy" radio="true",GEDI - Radio Capital Funky Town
 https://streamcdnr11-4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapitalfunkytown/radiocapitalfunkytown/play1.m3u8
-# 72FM: https://72fm.com/station/47d3cfa8-2450-11e8-91bf-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio 105 - Coldplay
-http://icy.unitedradio.it/ColdPlay.mp3
+# 72FM: https://72fm.com/station/e8c9fe92-e2ce-11e8-a9cc-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Today Dance Radio
+http://protostar.shoutca.st:8390/;
 # 72FM: https://72fm.com/station/9629b63f-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Gamma
 http://onair18.xdevel.com:8210/;stream.aac
-# 72FM: https://72fm.com/station/b16ad874-7085-47b9-841c-a2fc551c1d65?source=m3u
-#EXTINF:-1 tvg-logo="https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png" group-title="Italy" radio="true",RTL 102.5
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist_audio.m3u8
+# 72FM: https://72fm.com/station/47d3cfa8-2450-11e8-91bf-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio 105 - Coldplay
+http://icy.unitedradio.it/ColdPlay.mp3
 # 72FM: https://72fm.com/station/179d19ed-7a1a-4beb-85c6-dbe0cd5620b8?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio Cuore Trapani
 http://94.23.67.20:8016/;
@@ -829,21 +826,21 @@ http://onair15.xdevel.com:9126/;stream.mp3
 # 72FM: https://72fm.com/station/c6f4f114-6e99-4db0-999f-8cc80eeda712?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",RMC Music Star Zucchero
 https://icy.unitedradio.it/Zucchero.mp3
-# 72FM: https://72fm.com/station/07ee48b6-cd55-4557-b569-8b717841b2e9?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Rouge Italy
-https://nl1.streamingpulse.com/ssl/radiorougeitaly
-# 72FM: https://72fm.com/station/5bf38ac3-97ee-47e3-ab8f-acb9f3a618a6?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Italia Network - Network satellite
-http://sr2.inmystream.info:8123/
-# 72FM: https://72fm.com/station/9633aad9-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",RCS Napoli
-http://ice09.fluidstream.net/fluid0905.aac
-# 72FM: https://72fm.com/station/0af0f6c6-a779-4333-9975-2058383fa725?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",United Music Movies Pop
-http://icy.unitedradio.it/um030.mp3
 # 72FM: https://72fm.com/station/ccdd09af-a0dd-4277-88b6-0f3564d88d29?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-vivalitalia-320x320.jpg" group-title="Italy" radio="true",Radio Capital W L'Italia
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/capitalwitalia/playlist.m3u8
+# 72FM: https://72fm.com/station/07ee48b6-cd55-4557-b569-8b717841b2e9?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Rouge Italy
+https://nl1.streamingpulse.com/ssl/radiorougeitaly
+# 72FM: https://72fm.com/station/0af0f6c6-a779-4333-9975-2058383fa725?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",United Music Movies Pop
+http://icy.unitedradio.it/um030.mp3
+# 72FM: https://72fm.com/station/9633aad9-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",RCS Napoli
+http://ice09.fluidstream.net/fluid0905.aac
+# 72FM: https://72fm.com/station/5bf38ac3-97ee-47e3-ab8f-acb9f3a618a6?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Italia Network - Network satellite
+http://sr2.inmystream.info:8123/
 # 72FM: https://72fm.com/station/40c63975-b5c8-4e25-8d9c-09ccb953ea75?source=m3u
 #EXTINF:-1 tvg-logo="https://www.lolliradio.net/wp-content/uploads/2020/03/lolliradio-icon.png" group-title="Italy" radio="true",Lolliradio Italia
 https://stream.lolliradio.net/lolli_italia.mp3
@@ -853,21 +850,24 @@ https://ice08.fluidstream.net/RadioNapoli.aac
 # 72FM: https://72fm.com/station/79e42983-2f06-4d72-a4aa-84563a3e7082?source=m3u
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5OV3dyaf1RvpUEYh6nj2OrqPNt-s_uFs2vw&amp;usqp=CAU" group-title="Italy" radio="true",Radio Dimensione Italia
 http://nr8.newradio.it:9647/stream
-# 72FM: https://72fm.com/station/96359eef-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://s3.eu-central-1.amazonaws.com/static.radioliberta.net/wp-content/uploads/2024/05/22000209/android-chrome-512x512-2-150x150.png" group-title="Italy" radio="true",Radio Padania Libera
-http://onair15.xdevel.com:8258/;stream.aac
-# 72FM: https://72fm.com/station/349f2f7e-3f30-4a67-a3a4-82f30394c0c6?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio Rock
-https://onlineradiobox.com/json/it/radiorock/play?platform=web
+# 72FM: https://72fm.com/station/3f49bd02-5f8b-468b-88b0-c7bcdfd8291a?source=m3u
+#EXTINF:-1 tvg-logo="https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png" group-title="Italy" radio="true",RTL 102.5 Disco
+https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/Sz3kCA55PrRh/playlist_audio.m3u8
 # 72FM: https://72fm.com/station/5c9c937e-3363-42c4-90e6-31a2c4992e41?source=m3u
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Rai_Radio_3_-_Logo_2017.svg/2880px-Rai_Radio_3_-_Logo_2017.svg.png" group-title="Italy" radio="true",Rai Radio Classica (322 kb/s)
 https://radiotreclassica-live.akamaized.net/hls/live/2032595/radiotreclassica/radiotreclassica/playlist.m3u8
-# 72FM: https://72fm.com/station/9627bbaa-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Radio 105 - InDaKlubb
-http://icy.unitedradio.it/105InDaKlubb.mp3
+# 72FM: https://72fm.com/station/96359eef-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://s3.eu-central-1.amazonaws.com/static.radioliberta.net/wp-content/uploads/2024/05/22000209/android-chrome-512x512-2-150x150.png" group-title="Italy" radio="true",Radio Padania Libera
+http://onair15.xdevel.com:8258/;stream.aac
 # 72FM: https://72fm.com/station/d7a0a800-b461-44f0-a444-058e10f27e7c?source=m3u
 #EXTINF:-1 tvg-logo="https://favicon-generator.org/favicon-generator/htdocs/favicons/2025-01-13/a46c8e118c24923aa862f46d62f93152.ico.png" group-title="Italy" radio="true",RADIO DIMENSIONE RELAX
 https://az1.mediacp.eu/listen/radiodimensionerelax/radio.mp3
+# 72FM: https://72fm.com/station/9627bbaa-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio 105 - InDaKlubb
+http://icy.unitedradio.it/105InDaKlubb.mp3
+# 72FM: https://72fm.com/station/349f2f7e-3f30-4a67-a3a4-82f30394c0c6?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Radio Rock
+https://onlineradiobox.com/json/it/radiorock/play?platform=web
 # 72FM: https://72fm.com/station/1bf7701c-9248-465d-a77a-cc754ff1a65e?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",Radio KissKiss
 http://ice07.fluidstream.net:8080/KissKiss.mp3
@@ -877,9 +877,6 @@ http://onair20.xdevel.com:8106/;
 # 72FM: https://72fm.com/station/56dced92-aa5e-4594-930f-3ddf524f5bcb?source=m3u
 #EXTINF:-1 tvg-logo="https://kisskiss.it/wp-content/uploads/elementor/thumbs/discoparty-pn2hglt9od540vyjui55frxmsrj4cmhi5s4v32izak.png" group-title="Italy" radio="true",Radio Kiss Kiss Disco Party
 https://kk.fluidstream.eu/kk_discoparty.mp3
-# 72FM: https://72fm.com/station/3f49bd02-5f8b-468b-88b0-c7bcdfd8291a?source=m3u
-#EXTINF:-1 tvg-logo="https://cloud.rtl.it/assets/www.rtl.it/3.0.64/img/logo/favicon-96x96.png" group-title="Italy" radio="true",RTL 102.5 Disco
-https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S51100361/Sz3kCA55PrRh/playlist_audio.m3u8
 # 72FM: https://72fm.com/station/96253628-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radiomarconi.info/wp-content/themes/seed_templatebase/assets/favicons/apple-touch-icon.png" group-title="Italy" radio="true",Radio Marconi 'Musica & Notizie'
 http://onair15.xdevel.com:8922/;stream.mp3
@@ -898,9 +895,12 @@ http://icy.unitedradio.it/R1012000.aac
 # 72FM: https://72fm.com/station/9625ae2d-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/cb9577_8a24a831640c4d879b23cb8c8fbe1609%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/cb9577_8a24a831640c4d879b23cb8c8fbe1609%7emv2.png" group-title="Italy" radio="true",M100
 http://94.23.65.199/m100-64
-# 72FM: https://72fm.com/station/29535b8e-f58e-4d93-b354-b82b0d254cb5?source=m3u
-#EXTINF:-1 group-title="Italy" radio="true",Discoradio
-https://stream.discoradio.radio/audio/disco.stream_aac64/chunklist.m3u8
 # 72FM: https://72fm.com/station/b95c4f97-d4c2-4f66-9a86-8d0e9ba5f6e0?source=m3u
 #EXTINF:-1 group-title="Italy" radio="true",United Music Cinema
 https://icy.unitedradio.it/um058.mp3
+# 72FM: https://72fm.com/station/29535b8e-f58e-4d93-b354-b82b0d254cb5?source=m3u
+#EXTINF:-1 group-title="Italy" radio="true",Discoradio
+https://stream.discoradio.radio/audio/disco.stream_aac64/chunklist.m3u8
+# 72FM: https://72fm.com/station/962b805d-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://cdn-radiotime-logos.tunein.com/s73498q.png" group-title="Italy" radio="true",FM Italia
+http://onair7.xdevel.com:8700/;stream.nsv

@@ -118,12 +118,12 @@ https://whmsonic.radio.gov.pk:8034/stream?type=http&nocache=12
 # 72FM: https://72fm.com/station/7e5e5c40-2008-4001-906e-3c3c3dbfb1aa?source=m3u
 #EXTINF:-1 group-title="Pakistan" radio="true",fm
 http://canada1.reliastream.com:8191/stream
-# 72FM: https://72fm.com/station/a2d26639-cddd-4d4e-8a9f-028f9a22ddc4?source=m3u
-#EXTINF:-1 group-title="Pakistan" radio="true",live
-http://live.mp3quran.net:9752/
 # 72FM: https://72fm.com/station/e441e30a-a8bf-47c4-b294-9335d231cfe5?source=m3u
 #EXTINF:-1 group-title="Pakistan" radio="true",SOUTUL QURAN PBC FM 93.4 ISLAMABAD
 https://whmsonic.radio.gov.pk:7002/stream?type=http&nocache=12
+# 72FM: https://72fm.com/station/a2d26639-cddd-4d4e-8a9f-028f9a22ddc4?source=m3u
+#EXTINF:-1 group-title="Pakistan" radio="true",live
+http://live.mp3quran.net:9752/
 # 72FM: https://72fm.com/station/daed4a04-0bca-4296-a5b4-cb19a0887812?source=m3u
 #EXTINF:-1 group-title="Pakistan" radio="true",City FM 89
 https://radio.cityfm89.com/stream
@@ -169,9 +169,15 @@ https://radio.universalhealthradio.org/uhr-ur.mp3
 # 72FM: https://72fm.com/station/7b2908dc-bc8b-4e2b-a33c-f88e3587d3cd?source=m3u
 #EXTINF:-1 group-title="Pakistan" radio="true",Radio Pakistan Peshawar
 https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9](https://whmsonic.radio.gov.pk:8072/relay?type=http&nocache=9
-# 72FM: https://72fm.com/station/e67478e3-6018-4a27-82e5-621e12cc30b8?source=m3u
-#EXTINF:-1 group-title="Pakistan" radio="true",Sindh fm
-http://167.114.131.90:2758/
 # 72FM: https://72fm.com/station/063ba485-300c-4625-aaa0-81c5e1091ec7?source=m3u
 #EXTINF:-1 group-title="Pakistan" radio="true",FM 101 Islamabad
 https://whmsonic.radio.gov.pk:7008/stream
+# 72FM: https://72fm.com/station/e67478e3-6018-4a27-82e5-621e12cc30b8?source=m3u
+#EXTINF:-1 group-title="Pakistan" radio="true",Sindh fm
+http://167.114.131.90:2758/
+# 72FM: https://72fm.com/station/a7e15cb6-8c23-4d35-a027-9dc8a929ae6c?source=m3u
+#EXTINF:-1 tvg-logo="https://www.friendchatzone.com/default_images/icon.png" group-title="Pakistan" radio="true",FriendChatZone Radio
+https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3
+# 72FM: https://72fm.com/station/3c287c8f-167a-404b-80ea-14597713f837?source=m3u
+#EXTINF:-1 group-title="Pakistan" radio="true",Pakistan fm 100
+http://167.114.131.90:4238/

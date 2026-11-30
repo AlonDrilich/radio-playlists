@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "source": "Radio Browser (https://www.radio-browser.info)",
   "data_license": "Public domain (Radio Browser); playlists in this repository: CC0 1.0",
   "note": "Stream URLs point to third-party stations. 72FM does not own, operate or curate them.",
@@ -14,12 +14,12 @@
     "ets2": "per country, up to 100 most-voted MP3 or Ogg stations as a live_streams.sii for Euro Truck Simulator 2 and American Truck Simulator; AAC, playlist addresses and https on ports other than 443 are left out"
   },
   "totals": {
-    "working_unique_stations": 52677,
-    "countries": 173,
+    "working_unique_stations": 53003,
+    "countries": 174,
     "genres": 60,
-    "ets2_countries": 148,
-    "farming_simulator_countries": 153,
-    "garrys_mod_countries": 167
+    "ets2_countries": 149,
+    "farming_simulator_countries": 154,
+    "garrys_mod_countries": 168
   },
   "playlists": [
     {
@@ -27,8 +27,8 @@
       "id": "af",
       "name": "Afghanistan",
       "flag": "🇦🇫",
-      "stations": 95,
-      "stations_available": 95,
+      "stations": 96,
+      "stations_available": 96,
       "path": "countries/af.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/af.m3u",
       "page_72fm": null,
@@ -43,7 +43,7 @@
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/af/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 80,
+        "stations": 81,
         "path": "garrys-mod/af-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/af-radio_pls.txt"
       }
@@ -163,7 +163,7 @@
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ao/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 44,
+        "stations": 43,
         "path": "garrys-mod/ao-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/ao-radio_pls.txt"
       }
@@ -232,7 +232,7 @@
       "name": "Argentina",
       "flag": "🇦🇷",
       "stations": 300,
-      "stations_available": 978,
+      "stations_available": 974,
       "path": "countries/ar.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ar.m3u",
       "page_72fm": "https://72fm.com/radio/ar",
@@ -305,7 +305,7 @@
       "name": "Australia",
       "flag": "🇦🇺",
       "stations": 300,
-      "stations_available": 1596,
+      "stations_available": 1603,
       "path": "countries/au.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/au.m3u",
       "page_72fm": "https://72fm.com/radio/au",
@@ -331,7 +331,7 @@
       "name": "Austria",
       "flag": "🇦🇹",
       "stations": 300,
-      "stations_available": 312,
+      "stations_available": 313,
       "path": "countries/at.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/at.m3u",
       "page_72fm": "https://72fm.com/radio/at",
@@ -356,23 +356,23 @@
       "id": "az",
       "name": "Azerbaijan",
       "flag": "🇦🇿",
-      "stations": 36,
-      "stations_available": 36,
+      "stations": 40,
+      "stations_available": 40,
       "path": "countries/az.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/az.m3u",
       "page_72fm": "https://72fm.com/radio/az",
       "ets2": {
-        "stations": 30,
+        "stations": 31,
         "path": "ets2/az/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/az/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 32,
+        "stations": 33,
         "path": "farming-simulator/az/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/az/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 33,
+        "stations": 37,
         "path": "garrys-mod/az-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/az-radio_pls.txt"
       }
@@ -503,7 +503,7 @@
       "name": "Belgium",
       "flag": "🇧🇪",
       "stations": 300,
-      "stations_available": 453,
+      "stations_available": 454,
       "path": "countries/be.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/be.m3u",
       "page_72fm": "https://72fm.com/radio/be",
@@ -601,13 +601,13 @@
       "id": "ba",
       "name": "Bosnia & Herzegovina",
       "flag": "🇧🇦",
-      "stations": 142,
-      "stations_available": 142,
+      "stations": 145,
+      "stations_available": 145,
       "path": "countries/ba.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ba.m3u",
       "page_72fm": "https://72fm.com/radio/ba",
       "ets2": {
-        "stations": 86,
+        "stations": 87,
         "path": "ets2/ba/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/ba/live_streams.sii"
       },
@@ -624,11 +624,37 @@
     },
     {
       "type": "country",
+      "id": "bw",
+      "name": "Botswana",
+      "flag": "🇧🇼",
+      "stations": 5,
+      "stations_available": 5,
+      "path": "countries/bw.m3u",
+      "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/bw.m3u",
+      "page_72fm": "https://72fm.com/radio/bw",
+      "ets2": {
+        "stations": 5,
+        "path": "ets2/bw/live_streams.sii",
+        "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/bw/live_streams.sii"
+      },
+      "farming_simulator": {
+        "stations": 5,
+        "path": "farming-simulator/bw/streamingInternetRadios.xml",
+        "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/bw/streamingInternetRadios.xml"
+      },
+      "garrys_mod": {
+        "stations": 5,
+        "path": "garrys-mod/bw-radio_pls.txt",
+        "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/bw-radio_pls.txt"
+      }
+    },
+    {
+      "type": "country",
       "id": "br",
       "name": "Brazil",
       "flag": "🇧🇷",
       "stations": 300,
-      "stations_available": 1552,
+      "stations_available": 1575,
       "path": "countries/br.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/br.m3u",
       "page_72fm": "https://72fm.com/radio/br",
@@ -654,7 +680,7 @@
       "name": "Bulgaria",
       "flag": "🇧🇬",
       "stations": 300,
-      "stations_available": 320,
+      "stations_available": 321,
       "path": "countries/bg.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/bg.m3u",
       "page_72fm": "https://72fm.com/radio/bg",
@@ -705,23 +731,23 @@
       "id": "cm",
       "name": "Cameroon",
       "flag": "🇨🇲",
-      "stations": 52,
-      "stations_available": 52,
+      "stations": 51,
+      "stations_available": 51,
       "path": "countries/cm.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/cm.m3u",
       "page_72fm": "https://72fm.com/radio/cm",
       "ets2": {
-        "stations": 40,
+        "stations": 39,
         "path": "ets2/cm/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/cm/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 43,
+        "stations": 42,
         "path": "farming-simulator/cm/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/cm/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 48,
+        "stations": 47,
         "path": "garrys-mod/cm-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/cm-radio_pls.txt"
       }
@@ -732,7 +758,7 @@
       "name": "Canada",
       "flag": "🇨🇦",
       "stations": 300,
-      "stations_available": 1357,
+      "stations_available": 1384,
       "path": "countries/ca.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ca.m3u",
       "page_72fm": "https://72fm.com/radio/ca",
@@ -783,8 +809,8 @@
       "id": "bq",
       "name": "Caribbean Netherlands",
       "flag": "🇧🇶",
-      "stations": 10,
-      "stations_available": 10,
+      "stations": 11,
+      "stations_available": 11,
       "path": "countries/bq.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/bq.m3u",
       "page_72fm": "https://72fm.com/radio/bq",
@@ -794,12 +820,12 @@
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/bq/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 9,
+        "stations": 10,
         "path": "farming-simulator/bq/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/bq/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 9,
+        "stations": 10,
         "path": "garrys-mod/bq-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/bq-radio_pls.txt"
       }
@@ -809,8 +835,8 @@
       "id": "ky",
       "name": "Cayman Islands",
       "flag": "🇰🇾",
-      "stations": 8,
-      "stations_available": 8,
+      "stations": 10,
+      "stations_available": 10,
       "path": "countries/ky.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ky.m3u",
       "page_72fm": "https://72fm.com/radio/ky",
@@ -825,7 +851,7 @@
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ky/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 7,
+        "stations": 9,
         "path": "garrys-mod/ky-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/ky-radio_pls.txt"
       }
@@ -836,7 +862,7 @@
       "name": "Chile",
       "flag": "🇨🇱",
       "stations": 300,
-      "stations_available": 492,
+      "stations_available": 490,
       "path": "countries/cl.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/cl.m3u",
       "page_72fm": "https://72fm.com/radio/cl",
@@ -862,7 +888,7 @@
       "name": "China",
       "flag": "🇨🇳",
       "stations": 300,
-      "stations_available": 1942,
+      "stations_available": 1937,
       "path": "countries/cn.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/cn.m3u",
       "page_72fm": "https://72fm.com/radio/cn",
@@ -888,7 +914,7 @@
       "name": "Colombia",
       "flag": "🇨🇴",
       "stations": 300,
-      "stations_available": 674,
+      "stations_available": 670,
       "path": "countries/co.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/co.m3u",
       "page_72fm": "https://72fm.com/radio/co",
@@ -913,23 +939,23 @@
       "id": "cd",
       "name": "Congo - Kinshasa",
       "flag": "🇨🇩",
-      "stations": 20,
-      "stations_available": 20,
+      "stations": 18,
+      "stations_available": 18,
       "path": "countries/cd.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/cd.m3u",
       "page_72fm": "https://72fm.com/radio/cd",
       "ets2": {
-        "stations": 15,
+        "stations": 13,
         "path": "ets2/cd/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/cd/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 16,
+        "stations": 14,
         "path": "farming-simulator/cd/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/cd/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 19,
+        "stations": 17,
         "path": "garrys-mod/cd-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/cd-radio_pls.txt"
       }
@@ -971,17 +997,17 @@
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ci.m3u",
       "page_72fm": "https://72fm.com/radio/ci",
       "ets2": {
-        "stations": 51,
+        "stations": 50,
         "path": "ets2/ci/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/ci/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 54,
+        "stations": 53,
         "path": "farming-simulator/ci/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ci/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 56,
+        "stations": 55,
         "path": "garrys-mod/ci-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/ci-radio_pls.txt"
       }
@@ -991,8 +1017,8 @@
       "id": "hr",
       "name": "Croatia",
       "flag": "🇭🇷",
-      "stations": 259,
-      "stations_available": 259,
+      "stations": 269,
+      "stations_available": 269,
       "path": "countries/hr.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/hr.m3u",
       "page_72fm": "https://72fm.com/radio/hr",
@@ -1069,23 +1095,23 @@
       "id": "cy",
       "name": "Cyprus",
       "flag": "🇨🇾",
-      "stations": 60,
-      "stations_available": 60,
+      "stations": 61,
+      "stations_available": 61,
       "path": "countries/cy.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/cy.m3u",
       "page_72fm": "https://72fm.com/radio/cy",
       "ets2": {
-        "stations": 43,
+        "stations": 44,
         "path": "ets2/cy/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/cy/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 50,
+        "stations": 51,
         "path": "farming-simulator/cy/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/cy/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 50,
+        "stations": 51,
         "path": "garrys-mod/cy-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/cy-radio_pls.txt"
       }
@@ -1095,8 +1121,8 @@
       "id": "cz",
       "name": "Czechia",
       "flag": "🇨🇿",
-      "stations": 263,
-      "stations_available": 263,
+      "stations": 265,
+      "stations_available": 265,
       "path": "countries/cz.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/cz.m3u",
       "page_72fm": "https://72fm.com/radio/cz",
@@ -1121,8 +1147,8 @@
       "id": "dk",
       "name": "Denmark",
       "flag": "🇩🇰",
-      "stations": 212,
-      "stations_available": 212,
+      "stations": 214,
+      "stations_available": 214,
       "path": "countries/dk.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/dk.m3u",
       "page_72fm": "https://72fm.com/radio/dk",
@@ -1158,18 +1184,18 @@
       "id": "do",
       "name": "Dominican Republic",
       "flag": "🇩🇴",
-      "stations": 108,
-      "stations_available": 108,
+      "stations": 109,
+      "stations_available": 109,
       "path": "countries/do.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/do.m3u",
       "page_72fm": "https://72fm.com/radio/do",
       "ets2": {
-        "stations": 70,
+        "stations": 71,
         "path": "ets2/do/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/do/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 87,
+        "stations": 88,
         "path": "farming-simulator/do/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/do/streamingInternetRadios.xml"
       },
@@ -1184,8 +1210,8 @@
       "id": "ec",
       "name": "Ecuador",
       "flag": "🇪🇨",
-      "stations": 154,
-      "stations_available": 154,
+      "stations": 155,
+      "stations_available": 155,
       "path": "countries/ec.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ec.m3u",
       "page_72fm": "https://72fm.com/radio/ec",
@@ -1195,12 +1221,12 @@
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/ec/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 54,
+        "stations": 55,
         "path": "farming-simulator/ec/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ec/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 98,
+        "stations": 100,
         "path": "garrys-mod/ec-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/ec-radio_pls.txt"
       }
@@ -1210,23 +1236,23 @@
       "id": "eg",
       "name": "Egypt",
       "flag": "🇪🇬",
-      "stations": 59,
-      "stations_available": 59,
+      "stations": 61,
+      "stations_available": 61,
       "path": "countries/eg.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/eg.m3u",
       "page_72fm": "https://72fm.com/radio/eg",
       "ets2": {
-        "stations": 58,
+        "stations": 60,
         "path": "ets2/eg/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/eg/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 59,
+        "stations": 61,
         "path": "farming-simulator/eg/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/eg/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 59,
+        "stations": 61,
         "path": "garrys-mod/eg-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/eg-radio_pls.txt"
       }
@@ -1242,7 +1268,7 @@
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/sv.m3u",
       "page_72fm": "https://72fm.com/radio/sv",
       "ets2": {
-        "stations": 32,
+        "stations": 33,
         "path": "ets2/sv/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/sv/live_streams.sii"
       },
@@ -1268,12 +1294,12 @@
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ee.m3u",
       "page_72fm": "https://72fm.com/radio/ee",
       "ets2": {
-        "stations": 75,
+        "stations": 74,
         "path": "ets2/ee/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/ee/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 77,
+        "stations": 76,
         "path": "farming-simulator/ee/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ee/streamingInternetRadios.xml"
       },
@@ -1366,18 +1392,18 @@
       "id": "fi",
       "name": "Finland",
       "flag": "🇫🇮",
-      "stations": 134,
-      "stations_available": 134,
+      "stations": 135,
+      "stations_available": 135,
       "path": "countries/fi.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/fi.m3u",
       "page_72fm": "https://72fm.com/radio/fi",
       "ets2": {
-        "stations": 58,
+        "stations": 59,
         "path": "ets2/fi/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/fi/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 66,
+        "stations": 67,
         "path": "farming-simulator/fi/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/fi/streamingInternetRadios.xml"
       },
@@ -1456,7 +1482,7 @@
       "name": "Germany",
       "flag": "🇩🇪",
       "stations": 300,
-      "stations_available": 5517,
+      "stations_available": 5543,
       "path": "countries/de.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/de.m3u",
       "page_72fm": "https://72fm.com/radio/de",
@@ -1481,23 +1507,23 @@
       "id": "gh",
       "name": "Ghana",
       "flag": "🇬🇭",
-      "stations": 90,
-      "stations_available": 90,
+      "stations": 89,
+      "stations_available": 89,
       "path": "countries/gh.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/gh.m3u",
       "page_72fm": "https://72fm.com/radio/gh",
       "ets2": {
-        "stations": 81,
+        "stations": 80,
         "path": "ets2/gh/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/gh/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 86,
+        "stations": 85,
         "path": "farming-simulator/gh/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/gh/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 87,
+        "stations": 86,
         "path": "garrys-mod/gh-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/gh-radio_pls.txt"
       }
@@ -1519,7 +1545,7 @@
       "name": "Greece",
       "flag": "🇬🇷",
       "stations": 300,
-      "stations_available": 1888,
+      "stations_available": 1909,
       "path": "countries/gr.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/gr.m3u",
       "page_72fm": "https://72fm.com/radio/gr",
@@ -1690,23 +1716,23 @@
       "id": "hn",
       "name": "Honduras",
       "flag": "🇭🇳",
-      "stations": 40,
-      "stations_available": 40,
+      "stations": 47,
+      "stations_available": 47,
       "path": "countries/hn.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/hn.m3u",
       "page_72fm": "https://72fm.com/radio/hn",
       "ets2": {
-        "stations": 22,
+        "stations": 26,
         "path": "ets2/hn/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/hn/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 25,
+        "stations": 29,
         "path": "farming-simulator/hn/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/hn/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 35,
+        "stations": 39,
         "path": "garrys-mod/hn-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/hn-radio_pls.txt"
       }
@@ -1716,8 +1742,8 @@
       "id": "hk",
       "name": "Hong Kong SAR China",
       "flag": "🇭🇰",
-      "stations": 64,
-      "stations_available": 64,
+      "stations": 62,
+      "stations_available": 62,
       "path": "countries/hk.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/hk.m3u",
       "page_72fm": "https://72fm.com/radio/hk",
@@ -1768,23 +1794,23 @@
       "id": "is",
       "name": "Iceland",
       "flag": "🇮🇸",
-      "stations": 25,
-      "stations_available": 25,
+      "stations": 24,
+      "stations_available": 24,
       "path": "countries/is.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/is.m3u",
       "page_72fm": "https://72fm.com/radio/is",
       "ets2": {
-        "stations": 14,
+        "stations": 13,
         "path": "ets2/is/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/is/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 14,
+        "stations": 13,
         "path": "farming-simulator/is/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/is/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 14,
+        "stations": 13,
         "path": "garrys-mod/is-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/is-radio_pls.txt"
       }
@@ -1795,7 +1821,7 @@
       "name": "India",
       "flag": "🇮🇳",
       "stations": 300,
-      "stations_available": 731,
+      "stations_available": 730,
       "path": "countries/in.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/in.m3u",
       "page_72fm": "https://72fm.com/radio/in",
@@ -1898,8 +1924,8 @@
       "id": "ie",
       "name": "Ireland",
       "flag": "🇮🇪",
-      "stations": 192,
-      "stations_available": 192,
+      "stations": 197,
+      "stations_available": 197,
       "path": "countries/ie.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ie.m3u",
       "page_72fm": "https://72fm.com/radio/ie",
@@ -1946,7 +1972,7 @@
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/il.m3u",
       "page_72fm": "https://72fm.com/radio/il",
       "ets2": {
-        "stations": 61,
+        "stations": 62,
         "path": "ets2/il/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/il/live_streams.sii"
       },
@@ -2122,23 +2148,23 @@
       "id": "xk",
       "name": "Kosovo",
       "flag": "🇽🇰",
-      "stations": 15,
-      "stations_available": 15,
+      "stations": 16,
+      "stations_available": 16,
       "path": "countries/xk.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/xk.m3u",
       "page_72fm": "https://72fm.com/radio/xk",
       "ets2": {
-        "stations": 10,
+        "stations": 11,
         "path": "ets2/xk/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/xk/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 13,
+        "stations": 14,
         "path": "farming-simulator/xk/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/xk/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 13,
+        "stations": 14,
         "path": "garrys-mod/xk-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/xk-radio_pls.txt"
       }
@@ -2185,23 +2211,23 @@
       "id": "lv",
       "name": "Latvia",
       "flag": "🇱🇻",
-      "stations": 155,
-      "stations_available": 155,
+      "stations": 156,
+      "stations_available": 156,
       "path": "countries/lv.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/lv.m3u",
       "page_72fm": "https://72fm.com/radio/lv",
       "ets2": {
-        "stations": 58,
+        "stations": 59,
         "path": "ets2/lv/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/lv/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 66,
+        "stations": 67,
         "path": "farming-simulator/lv/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/lv/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 91,
+        "stations": 92,
         "path": "garrys-mod/lv-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/lv-radio_pls.txt"
       }
@@ -2211,8 +2237,8 @@
       "id": "lb",
       "name": "Lebanon",
       "flag": "🇱🇧",
-      "stations": 113,
-      "stations_available": 113,
+      "stations": 114,
+      "stations_available": 114,
       "path": "countries/lb.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/lb.m3u",
       "page_72fm": "https://72fm.com/radio/lb",
@@ -2253,23 +2279,23 @@
       "id": "lt",
       "name": "Lithuania",
       "flag": "🇱🇹",
-      "stations": 109,
-      "stations_available": 109,
+      "stations": 110,
+      "stations_available": 110,
       "path": "countries/lt.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/lt.m3u",
       "page_72fm": "https://72fm.com/radio/lt",
       "ets2": {
-        "stations": 83,
+        "stations": 84,
         "path": "ets2/lt/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/lt/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 85,
+        "stations": 86,
         "path": "farming-simulator/lt/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/lt/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 98,
+        "stations": 99,
         "path": "garrys-mod/lt-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/lt-radio_pls.txt"
       }
@@ -2357,8 +2383,8 @@
       "id": "mw",
       "name": "Malawi",
       "flag": "🇲🇼",
-      "stations": 50,
-      "stations_available": 50,
+      "stations": 49,
+      "stations_available": 49,
       "path": "countries/mw.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/mw.m3u",
       "page_72fm": "https://72fm.com/radio/mw",
@@ -2368,12 +2394,12 @@
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/mw/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 40,
+        "stations": 39,
         "path": "farming-simulator/mw/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/mw/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 44,
+        "stations": 43,
         "path": "garrys-mod/mw-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/mw-radio_pls.txt"
       }
@@ -2409,23 +2435,23 @@
       "id": "ml",
       "name": "Mali",
       "flag": "🇲🇱",
-      "stations": 13,
-      "stations_available": 13,
+      "stations": 14,
+      "stations_available": 14,
       "path": "countries/ml.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ml.m3u",
       "page_72fm": "https://72fm.com/radio/ml",
       "ets2": {
-        "stations": 11,
+        "stations": 12,
         "path": "ets2/ml/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/ml/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 11,
+        "stations": 12,
         "path": "farming-simulator/ml/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ml/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 12,
+        "stations": 13,
         "path": "garrys-mod/ml-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/ml-radio_pls.txt"
       }
@@ -2509,7 +2535,7 @@
       "name": "Mexico",
       "flag": "🇲🇽",
       "stations": 300,
-      "stations_available": 1571,
+      "stations_available": 1572,
       "path": "countries/mx.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/mx.m3u",
       "page_72fm": "https://72fm.com/radio/mx",
@@ -2534,8 +2560,8 @@
       "id": "md",
       "name": "Moldova",
       "flag": "🇲🇩",
-      "stations": 82,
-      "stations_available": 82,
+      "stations": 83,
+      "stations_available": 83,
       "path": "countries/md.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/md.m3u",
       "page_72fm": "https://72fm.com/radio/md",
@@ -2545,12 +2571,12 @@
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/md/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 26,
+        "stations": 25,
         "path": "farming-simulator/md/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/md/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 71,
+        "stations": 72,
         "path": "garrys-mod/md-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/md-radio_pls.txt"
       }
@@ -2628,23 +2654,23 @@
       "id": "ma",
       "name": "Morocco",
       "flag": "🇲🇦",
-      "stations": 57,
-      "stations_available": 57,
+      "stations": 55,
+      "stations_available": 55,
       "path": "countries/ma.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ma.m3u",
       "page_72fm": "https://72fm.com/radio/ma",
       "ets2": {
-        "stations": 41,
+        "stations": 40,
         "path": "ets2/ma/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/ma/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 48,
+        "stations": 47,
         "path": "farming-simulator/ma/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ma/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 50,
+        "stations": 49,
         "path": "garrys-mod/ma-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/ma-radio_pls.txt"
       }
@@ -2696,8 +2722,8 @@
       "id": "np",
       "name": "Nepal",
       "flag": "🇳🇵",
-      "stations": 144,
-      "stations_available": 144,
+      "stations": 143,
+      "stations_available": 143,
       "path": "countries/np.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/np.m3u",
       "page_72fm": "https://72fm.com/radio/np",
@@ -2723,7 +2749,7 @@
       "name": "Netherlands",
       "flag": "🇳🇱",
       "stations": 300,
-      "stations_available": 1170,
+      "stations_available": 1178,
       "path": "countries/nl.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/nl.m3u",
       "page_72fm": "https://72fm.com/radio/nl",
@@ -2764,18 +2790,18 @@
       "id": "nz",
       "name": "New Zealand",
       "flag": "🇳🇿",
-      "stations": 206,
-      "stations_available": 206,
+      "stations": 209,
+      "stations_available": 209,
       "path": "countries/nz.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/nz.m3u",
       "page_72fm": "https://72fm.com/radio/nz",
       "ets2": {
-        "stations": 85,
+        "stations": 87,
         "path": "ets2/nz/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/nz/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 94,
+        "stations": 96,
         "path": "farming-simulator/nz/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/nz/streamingInternetRadios.xml"
       },
@@ -2796,12 +2822,12 @@
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ni.m3u",
       "page_72fm": "https://72fm.com/radio/ni",
       "ets2": {
-        "stations": 12,
+        "stations": 13,
         "path": "ets2/ni/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/ni/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 17,
+        "stations": 18,
         "path": "farming-simulator/ni/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ni/streamingInternetRadios.xml"
       },
@@ -2816,23 +2842,23 @@
       "id": "ng",
       "name": "Nigeria",
       "flag": "🇳🇬",
-      "stations": 70,
-      "stations_available": 70,
+      "stations": 71,
+      "stations_available": 71,
       "path": "countries/ng.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ng.m3u",
       "page_72fm": "https://72fm.com/radio/ng",
       "ets2": {
-        "stations": 49,
+        "stations": 50,
         "path": "ets2/ng/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/ng/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 62,
+        "stations": 63,
         "path": "farming-simulator/ng/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ng/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 65,
+        "stations": 66,
         "path": "garrys-mod/ng-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/ng-radio_pls.txt"
       }
@@ -2874,17 +2900,17 @@
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/mk.m3u",
       "page_72fm": "https://72fm.com/radio/mk",
       "ets2": {
-        "stations": 28,
+        "stations": 27,
         "path": "ets2/mk/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/mk/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 35,
+        "stations": 34,
         "path": "farming-simulator/mk/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/mk/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 35,
+        "stations": 34,
         "path": "garrys-mod/mk-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/mk-radio_pls.txt"
       }
@@ -2894,18 +2920,18 @@
       "id": "no",
       "name": "Norway",
       "flag": "🇳🇴",
-      "stations": 121,
-      "stations_available": 121,
+      "stations": 123,
+      "stations_available": 123,
       "path": "countries/no.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/no.m3u",
       "page_72fm": "https://72fm.com/radio/no",
       "ets2": {
-        "stations": 86,
+        "stations": 88,
         "path": "ets2/no/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/no/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 88,
+        "stations": 90,
         "path": "farming-simulator/no/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/no/streamingInternetRadios.xml"
       },
@@ -2946,23 +2972,23 @@
       "id": "pk",
       "name": "Pakistan",
       "flag": "🇵🇰",
-      "stations": 57,
-      "stations_available": 57,
+      "stations": 59,
+      "stations_available": 59,
       "path": "countries/pk.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/pk.m3u",
       "page_72fm": "https://72fm.com/radio/pk",
       "ets2": {
-        "stations": 22,
+        "stations": 25,
         "path": "ets2/pk/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/pk/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 52,
+        "stations": 55,
         "path": "farming-simulator/pk/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/pk/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 54,
+        "stations": 57,
         "path": "garrys-mod/pk-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/pk-radio_pls.txt"
       }
@@ -3024,23 +3050,23 @@
       "id": "py",
       "name": "Paraguay",
       "flag": "🇵🇾",
-      "stations": 64,
-      "stations_available": 64,
+      "stations": 76,
+      "stations_available": 76,
       "path": "countries/py.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/py.m3u",
       "page_72fm": "https://72fm.com/radio/py",
       "ets2": {
-        "stations": 14,
+        "stations": 21,
         "path": "ets2/py/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/py/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 17,
+        "stations": 24,
         "path": "farming-simulator/py/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/py/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 23,
+        "stations": 34,
         "path": "garrys-mod/py-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/py-radio_pls.txt"
       }
@@ -3050,13 +3076,13 @@
       "id": "pe",
       "name": "Peru",
       "flag": "🇵🇪",
-      "stations": 249,
-      "stations_available": 249,
+      "stations": 250,
+      "stations_available": 250,
       "path": "countries/pe.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/pe.m3u",
       "page_72fm": "https://72fm.com/radio/pe",
       "ets2": {
-        "stations": 93,
+        "stations": 94,
         "path": "ets2/pe/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/pe/live_streams.sii"
       },
@@ -3077,7 +3103,7 @@
       "name": "Philippines",
       "flag": "🇵🇭",
       "stations": 300,
-      "stations_available": 678,
+      "stations_available": 687,
       "path": "countries/ph.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ph.m3u",
       "page_72fm": "https://72fm.com/radio/ph",
@@ -3103,7 +3129,7 @@
       "name": "Poland",
       "flag": "🇵🇱",
       "stations": 300,
-      "stations_available": 926,
+      "stations_available": 932,
       "path": "countries/pl.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/pl.m3u",
       "page_72fm": "https://72fm.com/radio/pl",
@@ -3129,7 +3155,7 @@
       "name": "Portugal",
       "flag": "🇵🇹",
       "stations": 300,
-      "stations_available": 330,
+      "stations_available": 334,
       "path": "countries/pt.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/pt.m3u",
       "page_72fm": "https://72fm.com/radio/pt",
@@ -3154,23 +3180,23 @@
       "id": "pr",
       "name": "Puerto Rico",
       "flag": "🇵🇷",
-      "stations": 50,
-      "stations_available": 50,
+      "stations": 49,
+      "stations_available": 49,
       "path": "countries/pr.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/pr.m3u",
       "page_72fm": "https://72fm.com/radio/pr",
       "ets2": {
-        "stations": 32,
+        "stations": 31,
         "path": "ets2/pr/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/pr/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 37,
+        "stations": 36,
         "path": "farming-simulator/pr/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/pr/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 41,
+        "stations": 40,
         "path": "garrys-mod/pr-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/pr-radio_pls.txt"
       }
@@ -3191,23 +3217,23 @@
       "id": "re",
       "name": "Réunion",
       "flag": "🇷🇪",
-      "stations": 35,
-      "stations_available": 35,
+      "stations": 36,
+      "stations_available": 36,
       "path": "countries/re.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/re.m3u",
       "page_72fm": "https://72fm.com/radio/re",
       "ets2": {
-        "stations": 28,
+        "stations": 29,
         "path": "ets2/re/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/re/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 30,
+        "stations": 31,
         "path": "farming-simulator/re/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/re/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 31,
+        "stations": 32,
         "path": "garrys-mod/re-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/re-radio_pls.txt"
       }
@@ -3218,7 +3244,7 @@
       "name": "Romania",
       "flag": "🇷🇴",
       "stations": 300,
-      "stations_available": 827,
+      "stations_available": 831,
       "path": "countries/ro.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ro.m3u",
       "page_72fm": "https://72fm.com/radio/ro",
@@ -3354,7 +3380,7 @@
       "name": "Serbia",
       "flag": "🇷🇸",
       "stations": 300,
-      "stations_available": 353,
+      "stations_available": 361,
       "path": "countries/rs.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/rs.m3u",
       "page_72fm": "https://72fm.com/radio/rs",
@@ -3379,23 +3405,23 @@
       "id": "sg",
       "name": "Singapore",
       "flag": "🇸🇬",
-      "stations": 63,
-      "stations_available": 63,
+      "stations": 64,
+      "stations_available": 64,
       "path": "countries/sg.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/sg.m3u",
       "page_72fm": "https://72fm.com/radio/sg",
       "ets2": {
-        "stations": 17,
+        "stations": 18,
         "path": "ets2/sg/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/sg/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 17,
+        "stations": 18,
         "path": "farming-simulator/sg/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/sg/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 18,
+        "stations": 19,
         "path": "garrys-mod/sg-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/sg-radio_pls.txt"
       }
@@ -3457,13 +3483,13 @@
       "id": "za",
       "name": "South Africa",
       "flag": "🇿🇦",
-      "stations": 198,
-      "stations_available": 198,
+      "stations": 201,
+      "stations_available": 201,
       "path": "countries/za.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/za.m3u",
       "page_72fm": "https://72fm.com/radio/za",
       "ets2": {
-        "stations": 86,
+        "stations": 89,
         "path": "ets2/za/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/za/live_streams.sii"
       },
@@ -3489,17 +3515,17 @@
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/kr.m3u",
       "page_72fm": "https://72fm.com/radio/kr",
       "ets2": {
-        "stations": 20,
+        "stations": 19,
         "path": "ets2/kr/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/kr/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 18,
+        "stations": 17,
         "path": "farming-simulator/kr/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/kr/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 20,
+        "stations": 19,
         "path": "garrys-mod/kr-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/kr-radio_pls.txt"
       }
@@ -3510,7 +3536,7 @@
       "name": "Spain",
       "flag": "🇪🇸",
       "stations": 300,
-      "stations_available": 1214,
+      "stations_available": 1216,
       "path": "countries/es.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/es.m3u",
       "page_72fm": "https://72fm.com/radio/es",
@@ -3561,23 +3587,23 @@
       "id": "lc",
       "name": "St. Lucia",
       "flag": "🇱🇨",
-      "stations": 12,
-      "stations_available": 12,
+      "stations": 13,
+      "stations_available": 13,
       "path": "countries/lc.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/lc.m3u",
       "page_72fm": "https://72fm.com/radio/lc",
       "ets2": {
-        "stations": 11,
+        "stations": 12,
         "path": "ets2/lc/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/lc/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 11,
+        "stations": 12,
         "path": "farming-simulator/lc/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/lc/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 12,
+        "stations": 13,
         "path": "garrys-mod/lc-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/lc-radio_pls.txt"
       }
@@ -3640,8 +3666,8 @@
       "id": "se",
       "name": "Sweden",
       "flag": "🇸🇪",
-      "stations": 189,
-      "stations_available": 189,
+      "stations": 194,
+      "stations_available": 194,
       "path": "countries/se.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/se.m3u",
       "page_72fm": "https://72fm.com/radio/se",
@@ -3667,7 +3693,7 @@
       "name": "Switzerland",
       "flag": "🇨🇭",
       "stations": 300,
-      "stations_available": 519,
+      "stations_available": 528,
       "path": "countries/ch.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ch.m3u",
       "page_72fm": "https://72fm.com/radio/ch",
@@ -3703,12 +3729,12 @@
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/sy/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 18,
+        "stations": 17,
         "path": "farming-simulator/sy/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/sy/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 19,
+        "stations": 18,
         "path": "garrys-mod/sy-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/sy-radio_pls.txt"
       }
@@ -3875,7 +3901,7 @@
       "name": "Türkiye",
       "flag": "🇹🇷",
       "stations": 300,
-      "stations_available": 685,
+      "stations_available": 686,
       "path": "countries/tr.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/tr.m3u",
       "page_72fm": "https://72fm.com/radio/tr",
@@ -3900,8 +3926,8 @@
       "id": "um",
       "name": "U.S. Outlying Islands",
       "flag": "🇺🇲",
-      "stations": 25,
-      "stations_available": 25,
+      "stations": 24,
+      "stations_available": 24,
       "path": "countries/um.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/um.m3u",
       "page_72fm": null,
@@ -3968,8 +3994,8 @@
       "id": "ua",
       "name": "Ukraine",
       "flag": "🇺🇦",
-      "stations": 279,
-      "stations_available": 279,
+      "stations": 280,
+      "stations_available": 280,
       "path": "countries/ua.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ua.m3u",
       "page_72fm": "https://72fm.com/radio/ua",
@@ -4021,7 +4047,7 @@
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "stations": 300,
-      "stations_available": 1928,
+      "stations_available": 1937,
       "path": "countries/gb.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/gb.m3u",
       "page_72fm": "https://72fm.com/radio/gb",
@@ -4047,7 +4073,7 @@
       "name": "United States",
       "flag": "🇺🇸",
       "stations": 300,
-      "stations_available": 7027,
+      "stations_available": 7127,
       "path": "countries/us.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/us.m3u",
       "page_72fm": "https://72fm.com/radio/us",
@@ -4072,8 +4098,8 @@
       "id": "uy",
       "name": "Uruguay",
       "flag": "🇺🇾",
-      "stations": 129,
-      "stations_available": 129,
+      "stations": 130,
+      "stations_available": 130,
       "path": "countries/uy.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/uy.m3u",
       "page_72fm": "https://72fm.com/radio/uy",
@@ -4098,13 +4124,13 @@
       "id": "uz",
       "name": "Uzbekistan",
       "flag": "🇺🇿",
-      "stations": 11,
-      "stations_available": 11,
+      "stations": 12,
+      "stations_available": 12,
       "path": "countries/uz.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/uz.m3u",
       "page_72fm": "https://72fm.com/radio/uz",
       "garrys_mod": {
-        "stations": 5,
+        "stations": 6,
         "path": "garrys-mod/uz-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/uz-radio_pls.txt"
       }
@@ -4140,18 +4166,18 @@
       "id": "ve",
       "name": "Venezuela",
       "flag": "🇻🇪",
-      "stations": 165,
-      "stations_available": 165,
+      "stations": 166,
+      "stations_available": 166,
       "path": "countries/ve.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/ve.m3u",
       "page_72fm": "https://72fm.com/radio/ve",
       "ets2": {
-        "stations": 54,
+        "stations": 59,
         "path": "ets2/ve/live_streams.sii",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/ve/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 67,
+        "stations": 72,
         "path": "farming-simulator/ve/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/ve/streamingInternetRadios.xml"
       },
@@ -4166,8 +4192,8 @@
       "id": "vn",
       "name": "Vietnam",
       "flag": "🇻🇳",
-      "stations": 30,
-      "stations_available": 30,
+      "stations": 32,
+      "stations_available": 32,
       "path": "countries/vn.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/vn.m3u",
       "page_72fm": "https://72fm.com/radio/vn",
@@ -4218,8 +4244,8 @@
       "id": "zm",
       "name": "Zambia",
       "flag": "🇿🇲",
-      "stations": 80,
-      "stations_available": 80,
+      "stations": 79,
+      "stations_available": 79,
       "path": "countries/zm.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/countries/zm.m3u",
       "page_72fm": "https://72fm.com/radio/zm",
@@ -4229,12 +4255,12 @@
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/ets2/zm/live_streams.sii"
       },
       "farming_simulator": {
-        "stations": 73,
+        "stations": 72,
         "path": "farming-simulator/zm/streamingInternetRadios.xml",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/farming-simulator/zm/streamingInternetRadios.xml"
       },
       "garrys_mod": {
-        "stations": 74,
+        "stations": 73,
         "path": "garrys-mod/zm-radio_pls.txt",
         "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/garrys-mod/zm-radio_pls.txt"
       }
@@ -4270,27 +4296,17 @@
       "id": "2000s",
       "name": "2000s",
       "stations": 300,
-      "stations_available": 347,
+      "stations_available": 350,
       "path": "genres/2000s.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/2000s.m3u",
       "page_72fm": null
     },
     {
       "type": "genre",
-      "id": "50s",
-      "name": "50s",
-      "stations": 119,
-      "stations_available": 119,
-      "path": "genres/50s.m3u",
-      "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/50s.m3u",
-      "page_72fm": "https://72fm.com/genre/50s"
-    },
-    {
-      "type": "genre",
       "id": "60s",
       "name": "60s",
-      "stations": 290,
-      "stations_available": 290,
+      "stations": 292,
+      "stations_available": 292,
       "path": "genres/60s.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/60s.m3u",
       "page_72fm": "https://72fm.com/genre/60s"
@@ -4300,7 +4316,7 @@
       "id": "70s",
       "name": "70s",
       "stations": 300,
-      "stations_available": 580,
+      "stations_available": 584,
       "path": "genres/70s.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/70s.m3u",
       "page_72fm": "https://72fm.com/genre/70s"
@@ -4310,7 +4326,7 @@
       "id": "80s",
       "name": "80s",
       "stations": 300,
-      "stations_available": 1182,
+      "stations_available": 1190,
       "path": "genres/80s.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/80s.m3u",
       "page_72fm": "https://72fm.com/genre/80s"
@@ -4320,7 +4336,7 @@
       "id": "90s",
       "name": "90s",
       "stations": 300,
-      "stations_available": 914,
+      "stations_available": 920,
       "path": "genres/90s.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/90s.m3u",
       "page_72fm": "https://72fm.com/genre/90s"
@@ -4330,7 +4346,7 @@
       "id": "adult-contemporary",
       "name": "Adult Contemporary",
       "stations": 300,
-      "stations_available": 851,
+      "stations_available": 862,
       "path": "genres/adult-contemporary.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/adult-contemporary.m3u",
       "page_72fm": null
@@ -4340,7 +4356,7 @@
       "id": "alternative",
       "name": "Alternative",
       "stations": 300,
-      "stations_available": 768,
+      "stations_available": 779,
       "path": "genres/alternative.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/alternative.m3u",
       "page_72fm": "https://72fm.com/genre/alternative"
@@ -4350,7 +4366,7 @@
       "id": "ambient",
       "name": "Ambient",
       "stations": 300,
-      "stations_available": 346,
+      "stations_available": 350,
       "path": "genres/ambient.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/ambient.m3u",
       "page_72fm": "https://72fm.com/genre/ambient"
@@ -4359,8 +4375,8 @@
       "type": "genre",
       "id": "blues",
       "name": "Blues",
-      "stations": 286,
-      "stations_available": 286,
+      "stations": 291,
+      "stations_available": 291,
       "path": "genres/blues.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/blues.m3u",
       "page_72fm": "https://72fm.com/genre/blues"
@@ -4370,7 +4386,7 @@
       "id": "chill",
       "name": "Chill & Relax",
       "stations": 300,
-      "stations_available": 371,
+      "stations_available": 375,
       "path": "genres/chill.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/chill.m3u",
       "page_72fm": "https://72fm.com/genre/chill"
@@ -4380,7 +4396,7 @@
       "id": "chillout",
       "name": "Chillout",
       "stations": 300,
-      "stations_available": 388,
+      "stations_available": 391,
       "path": "genres/chillout.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/chillout.m3u",
       "page_72fm": "https://72fm.com/genre/chillout"
@@ -4390,7 +4406,7 @@
       "id": "christian",
       "name": "Christian",
       "stations": 300,
-      "stations_available": 1063,
+      "stations_available": 1083,
       "path": "genres/christian.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/christian.m3u",
       "page_72fm": "https://72fm.com/genre/christian"
@@ -4399,8 +4415,8 @@
       "type": "genre",
       "id": "christmas",
       "name": "Christmas",
-      "stations": 268,
-      "stations_available": 268,
+      "stations": 285,
+      "stations_available": 285,
       "path": "genres/christmas.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/christmas.m3u",
       "page_72fm": null
@@ -4410,7 +4426,7 @@
       "id": "classic-hits",
       "name": "Classic Hits",
       "stations": 300,
-      "stations_available": 660,
+      "stations_available": 668,
       "path": "genres/classic-hits.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/classic-hits.m3u",
       "page_72fm": null
@@ -4420,7 +4436,7 @@
       "id": "classic-rock",
       "name": "Classic Rock",
       "stations": 300,
-      "stations_available": 728,
+      "stations_available": 740,
       "path": "genres/classic-rock.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/classic-rock.m3u",
       "page_72fm": "https://72fm.com/genre/classic-rock"
@@ -4430,7 +4446,7 @@
       "id": "classical",
       "name": "Classical",
       "stations": 300,
-      "stations_available": 1213,
+      "stations_available": 1218,
       "path": "genres/classical.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/classical.m3u",
       "page_72fm": "https://72fm.com/genre/classical"
@@ -4440,7 +4456,7 @@
       "id": "country",
       "name": "Country",
       "stations": 300,
-      "stations_available": 671,
+      "stations_available": 677,
       "path": "genres/country.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/country.m3u",
       "page_72fm": "https://72fm.com/genre/country"
@@ -4449,8 +4465,8 @@
       "type": "genre",
       "id": "cumbia",
       "name": "Cumbia",
-      "stations": 148,
-      "stations_available": 148,
+      "stations": 149,
+      "stations_available": 149,
       "path": "genres/cumbia.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/cumbia.m3u",
       "page_72fm": "https://72fm.com/genre/cumbia"
@@ -4460,7 +4476,7 @@
       "id": "dance",
       "name": "Dance",
       "stations": 300,
-      "stations_available": 1403,
+      "stations_available": 1428,
       "path": "genres/dance.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/dance.m3u",
       "page_72fm": "https://72fm.com/genre/dance"
@@ -4469,8 +4485,8 @@
       "type": "genre",
       "id": "deep-house",
       "name": "Deep House",
-      "stations": 186,
-      "stations_available": 186,
+      "stations": 192,
+      "stations_available": 192,
       "path": "genres/deep-house.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/deep-house.m3u",
       "page_72fm": "https://72fm.com/genre/deep-house"
@@ -4479,8 +4495,8 @@
       "type": "genre",
       "id": "disco",
       "name": "Disco",
-      "stations": 287,
-      "stations_available": 287,
+      "stations": 294,
+      "stations_available": 294,
       "path": "genres/disco.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/disco.m3u",
       "page_72fm": "https://72fm.com/genre/disco"
@@ -4489,8 +4505,8 @@
       "type": "genre",
       "id": "drum-and-bass",
       "name": "Drum and Bass",
-      "stations": 129,
-      "stations_available": 129,
+      "stations": 133,
+      "stations_available": 133,
       "path": "genres/drum-and-bass.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/drum-and-bass.m3u",
       "page_72fm": "https://72fm.com/genre/drum-and-bass"
@@ -4500,7 +4516,7 @@
       "id": "easy-listening",
       "name": "Easy Listening",
       "stations": 300,
-      "stations_available": 324,
+      "stations_available": 332,
       "path": "genres/easy-listening.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/easy-listening.m3u",
       "page_72fm": "https://72fm.com/genre/easy-listening"
@@ -4509,8 +4525,8 @@
       "type": "genre",
       "id": "edm",
       "name": "EDM",
-      "stations": 210,
-      "stations_available": 210,
+      "stations": 217,
+      "stations_available": 217,
       "path": "genres/edm.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/edm.m3u",
       "page_72fm": "https://72fm.com/genre/edm"
@@ -4520,7 +4536,7 @@
       "id": "electronic",
       "name": "Electronic",
       "stations": 300,
-      "stations_available": 1127,
+      "stations_available": 1153,
       "path": "genres/electronic.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/electronic.m3u",
       "page_72fm": "https://72fm.com/genre/electronic"
@@ -4530,7 +4546,7 @@
       "id": "folk",
       "name": "Folk",
       "stations": 300,
-      "stations_available": 646,
+      "stations_available": 656,
       "path": "genres/folk.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/folk.m3u",
       "page_72fm": "https://72fm.com/genre/folk"
@@ -4539,8 +4555,8 @@
       "type": "genre",
       "id": "funk",
       "name": "Funk",
-      "stations": 274,
-      "stations_available": 274,
+      "stations": 281,
+      "stations_available": 281,
       "path": "genres/funk.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/funk.m3u",
       "page_72fm": "https://72fm.com/genre/funk"
@@ -4550,7 +4566,7 @@
       "id": "gospel",
       "name": "Gospel",
       "stations": 300,
-      "stations_available": 469,
+      "stations_available": 479,
       "path": "genres/gospel.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/gospel.m3u",
       "page_72fm": "https://72fm.com/genre/gospel"
@@ -4559,8 +4575,8 @@
       "type": "genre",
       "id": "hard-rock",
       "name": "Hard Rock",
-      "stations": 193,
-      "stations_available": 193,
+      "stations": 198,
+      "stations_available": 198,
       "path": "genres/hard-rock.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/hard-rock.m3u",
       "page_72fm": "https://72fm.com/genre/hard-rock"
@@ -4570,7 +4586,7 @@
       "id": "hip-hop",
       "name": "Hip-Hop & Rap",
       "stations": 300,
-      "stations_available": 711,
+      "stations_available": 722,
       "path": "genres/hip-hop.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/hip-hop.m3u",
       "page_72fm": "https://72fm.com/genre/hip-hop"
@@ -4580,7 +4596,7 @@
       "id": "house",
       "name": "House",
       "stations": 300,
-      "stations_available": 644,
+      "stations_available": 657,
       "path": "genres/house.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/house.m3u",
       "page_72fm": "https://72fm.com/genre/house"
@@ -4590,7 +4606,7 @@
       "id": "indie",
       "name": "Indie",
       "stations": 300,
-      "stations_available": 467,
+      "stations_available": 476,
       "path": "genres/indie.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/indie.m3u",
       "page_72fm": "https://72fm.com/genre/indie"
@@ -4599,8 +4615,8 @@
       "type": "genre",
       "id": "instrumental",
       "name": "Instrumental",
-      "stations": 173,
-      "stations_available": 173,
+      "stations": 175,
+      "stations_available": 175,
       "path": "genres/instrumental.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/instrumental.m3u",
       "page_72fm": "https://72fm.com/genre/instrumental"
@@ -4610,7 +4626,7 @@
       "id": "jazz",
       "name": "Jazz",
       "stations": 300,
-      "stations_available": 1032,
+      "stations_available": 1050,
       "path": "genres/jazz.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/jazz.m3u",
       "page_72fm": "https://72fm.com/genre/jazz"
@@ -4619,8 +4635,8 @@
       "type": "genre",
       "id": "kids",
       "name": "Kids",
-      "stations": 148,
-      "stations_available": 148,
+      "stations": 151,
+      "stations_available": 151,
       "path": "genres/kids.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/kids.m3u",
       "page_72fm": "https://72fm.com/genre/kids"
@@ -4630,7 +4646,7 @@
       "id": "latin",
       "name": "Latin",
       "stations": 300,
-      "stations_available": 449,
+      "stations_available": 459,
       "path": "genres/latin.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/latin.m3u",
       "page_72fm": "https://72fm.com/genre/latin"
@@ -4639,8 +4655,8 @@
       "type": "genre",
       "id": "lounge",
       "name": "Lounge",
-      "stations": 285,
-      "stations_available": 285,
+      "stations": 290,
+      "stations_available": 290,
       "path": "genres/lounge.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/lounge.m3u",
       "page_72fm": "https://72fm.com/genre/lounge"
@@ -4650,7 +4666,7 @@
       "id": "metal",
       "name": "Metal",
       "stations": 300,
-      "stations_available": 454,
+      "stations_available": 467,
       "path": "genres/metal.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/metal.m3u",
       "page_72fm": "https://72fm.com/genre/metal"
@@ -4660,7 +4676,7 @@
       "id": "news",
       "name": "News",
       "stations": 300,
-      "stations_available": 3443,
+      "stations_available": 3452,
       "path": "genres/news.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/news.m3u",
       "page_72fm": "https://72fm.com/genre/news"
@@ -4670,7 +4686,7 @@
       "id": "oldies",
       "name": "Oldies",
       "stations": 300,
-      "stations_available": 1123,
+      "stations_available": 1135,
       "path": "genres/oldies.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/oldies.m3u",
       "page_72fm": "https://72fm.com/genre/oldies"
@@ -4680,7 +4696,7 @@
       "id": "pop",
       "name": "Pop",
       "stations": 300,
-      "stations_available": 5098,
+      "stations_available": 5163,
       "path": "genres/pop.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/pop.m3u",
       "page_72fm": "https://72fm.com/genre/pop"
@@ -4689,8 +4705,8 @@
       "type": "genre",
       "id": "punk",
       "name": "Punk",
-      "stations": 178,
-      "stations_available": 178,
+      "stations": 181,
+      "stations_available": 181,
       "path": "genres/punk.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/punk.m3u",
       "page_72fm": "https://72fm.com/genre/punk"
@@ -4700,7 +4716,7 @@
       "id": "r-and-b",
       "name": "R&B",
       "stations": 300,
-      "stations_available": 386,
+      "stations_available": 396,
       "path": "genres/r-and-b.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/r-and-b.m3u",
       "page_72fm": "https://72fm.com/genre/r-and-b"
@@ -4709,8 +4725,8 @@
       "type": "genre",
       "id": "reggae",
       "name": "Reggae",
-      "stations": 237,
-      "stations_available": 237,
+      "stations": 242,
+      "stations_available": 242,
       "path": "genres/reggae.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/reggae.m3u",
       "page_72fm": "https://72fm.com/genre/reggae"
@@ -4719,8 +4735,8 @@
       "type": "genre",
       "id": "reggaeton",
       "name": "Reggaeton",
-      "stations": 167,
-      "stations_available": 167,
+      "stations": 168,
+      "stations_available": 168,
       "path": "genres/reggaeton.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/reggaeton.m3u",
       "page_72fm": "https://72fm.com/genre/reggaeton"
@@ -4729,8 +4745,8 @@
       "type": "genre",
       "id": "regional-mexican",
       "name": "Regional Mexican",
-      "stations": 138,
-      "stations_available": 138,
+      "stations": 139,
+      "stations_available": 139,
       "path": "genres/regional-mexican.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/regional-mexican.m3u",
       "page_72fm": "https://72fm.com/genre/regional-mexican"
@@ -4740,7 +4756,7 @@
       "id": "religious",
       "name": "Religious",
       "stations": 300,
-      "stations_available": 909,
+      "stations_available": 919,
       "path": "genres/religious.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/religious.m3u",
       "page_72fm": null
@@ -4750,7 +4766,7 @@
       "id": "rock",
       "name": "Rock",
       "stations": 300,
-      "stations_available": 2521,
+      "stations_available": 2563,
       "path": "genres/rock.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/rock.m3u",
       "page_72fm": "https://72fm.com/genre/rock"
@@ -4769,8 +4785,8 @@
       "type": "genre",
       "id": "schlager",
       "name": "Schlager",
-      "stations": 208,
-      "stations_available": 208,
+      "stations": 211,
+      "stations_available": 211,
       "path": "genres/schlager.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/schlager.m3u",
       "page_72fm": "https://72fm.com/genre/schlager"
@@ -4779,18 +4795,28 @@
       "type": "genre",
       "id": "smooth-jazz",
       "name": "Smooth Jazz",
-      "stations": 229,
-      "stations_available": 229,
+      "stations": 231,
+      "stations_available": 231,
       "path": "genres/smooth-jazz.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/smooth-jazz.m3u",
       "page_72fm": "https://72fm.com/genre/smooth-jazz"
     },
     {
       "type": "genre",
+      "id": "soft-rock",
+      "name": "Soft Rock",
+      "stations": 124,
+      "stations_available": 124,
+      "path": "genres/soft-rock.m3u",
+      "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/soft-rock.m3u",
+      "page_72fm": null
+    },
+    {
+      "type": "genre",
       "id": "soul",
       "name": "Soul",
       "stations": 300,
-      "stations_available": 402,
+      "stations_available": 409,
       "path": "genres/soul.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/soul.m3u",
       "page_72fm": "https://72fm.com/genre/soul"
@@ -4800,7 +4826,7 @@
       "id": "sports",
       "name": "Sports",
       "stations": 300,
-      "stations_available": 526,
+      "stations_available": 530,
       "path": "genres/sports.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/sports.m3u",
       "page_72fm": null
@@ -4810,7 +4836,7 @@
       "id": "talk",
       "name": "Talk",
       "stations": 300,
-      "stations_available": 1944,
+      "stations_available": 1962,
       "path": "genres/talk.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/talk.m3u",
       "page_72fm": "https://72fm.com/genre/talk"
@@ -4820,7 +4846,7 @@
       "id": "techno",
       "name": "Techno",
       "stations": 300,
-      "stations_available": 327,
+      "stations_available": 334,
       "path": "genres/techno.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/techno.m3u",
       "page_72fm": "https://72fm.com/genre/techno"
@@ -4830,7 +4856,7 @@
       "id": "top-40",
       "name": "Top 40 & Hits",
       "stations": 300,
-      "stations_available": 2118,
+      "stations_available": 2128,
       "path": "genres/top-40.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/top-40.m3u",
       "page_72fm": null
@@ -4839,8 +4865,8 @@
       "type": "genre",
       "id": "trance",
       "name": "Trance",
-      "stations": 235,
-      "stations_available": 235,
+      "stations": 239,
+      "stations_available": 239,
       "path": "genres/trance.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/trance.m3u",
       "page_72fm": "https://72fm.com/genre/trance"
@@ -4859,8 +4885,8 @@
       "type": "genre",
       "id": "world",
       "name": "World Music",
-      "stations": 279,
-      "stations_available": 279,
+      "stations": 286,
+      "stations_available": 286,
       "path": "genres/world.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/genres/world.m3u",
       "page_72fm": "https://72fm.com/genre/world"
@@ -4870,7 +4896,7 @@
       "id": "top-500",
       "name": "Top 500 by votes",
       "stations": 500,
-      "stations_available": 52677,
+      "stations_available": 53003,
       "path": "top/top-500.m3u",
       "url": "https://raw.githubusercontent.com/AlonDrilich/radio-playlists/main/top/top-500.m3u",
       "page_72fm": "https://72fm.com"

@@ -1,7 +1,7 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 14
+ stream_data: 21
  stream_data[0]: "http://stream.zeno.fm/z07vyxbqz8quv|RADIO VALLENATOS CLASICOS|Various|SPA|320|0"
  stream_data[1]: "http://sc.abc.com.py:8000/stream|Radio ABC Cardinal 730 AM|News|SPA|128|0"
  stream_data[2]: "http://stream.zeno.fm/hvnh6d5uebruv|RADIO EXITOS DE AYER|Various|ENG|128|0"
@@ -15,7 +15,14 @@ live_stream_def : .live_streams {
  stream_data[10]: "https://stream.radiaura.net/station-2ab200ee-b166-415a-b8df-7b20c6a37ff9|Radio Arasuncion|Ai radio|PY|320|0"
  stream_data[11]: "https://stream.zeno.fm/9wxcnjd0dievv|Golden Classic Radio PY|Various|SPA|128|0"
  stream_data[12]: "https://ny1.radio.primcast.com/8350/stream|Cardinal Romance 98.5 FM|Various|PY|128|0"
- stream_data[13]: "http://212.84.160.3:6265/|Electrolevel Radiomix|Various|ENG|320|0"
+ stream_data[13]: "http://sc.host-live.com:8106/stream|Rock & Pop|Dance|ESP|128|0"
+ stream_data[14]: "http://149.56.175.167:8386/stream|Invasiva Media|Cumbia|ESP|96|0"
+ stream_data[15]: "http://rds1.radiomagic.com.py:8000/stream|Radio Disney Paraguay|Adult contemporary|ESP|128|0"
+ stream_data[16]: "http://radio.host.com.py:9968/stream|Enlaon Radio Online|Baladas|ESP|128|0"
+ stream_data[17]: "http://rfs1.farra.com.py:8000/stream|Radio Farra 101.3 FM|Latin|ESP|128|0"
+ stream_data[18]: "http://sc.host-live.com:8100/stream|Radio Nanduti|Information|ESP|128|0"
+ stream_data[19]: "http://rss1.siete.com.py:8000/stream|Radio Siete 107.7 FM|Hits|ESP|128|0"
+ stream_data[20]: "http://212.84.160.3:6265/|Electrolevel Radiomix|Various|ENG|320|0"
 }
 
 }

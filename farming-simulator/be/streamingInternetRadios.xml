@@ -39,11 +39,11 @@
     <!-- RTBF Classic 21 - Route 66 -->
     <streamingInternetRadio href="https://radios.rtbf.be/wr-c21-route66-128.mp3" />
     <!-- Goldies Radio -->
-    <streamingInternetRadio href="http://goldiesradio.radioca.st:8565/stream" />
-    <!-- Pure FM - 128 -->
-    <streamingInternetRadio href="http://radios.rtbf.be/pure-128.mp3" />
+    <streamingInternetRadio href="http://eu1.reliastream.com:7064/stream" />
     <!-- Studio Brussel -->
     <streamingInternetRadio href="http://icecast.vrtcdn.be/stubru-high.mp3" />
+    <!-- Pure FM - 128 -->
+    <streamingInternetRadio href="http://radios.rtbf.be/pure-128.mp3" />
     <!-- Radio Contact -->
     <streamingInternetRadio href="http://radiocontact.ice.infomaniak.ch/radiocontact-mp3-192.mp3" />
     <!-- La Première - Bruxelles -->
@@ -60,10 +60,10 @@
     <streamingInternetRadio href="https://radios.rtbf.be/pure-64.aac" />
     <!-- MyNoise Space Odyssey -->
     <streamingInternetRadio href="http://spaceodyssey-mynoise.radioca.st/stream" />
-    <!-- The Funky Channel -->
-    <streamingInternetRadio href="https://cast3.asurahosting.com/proxy/breakou1/stream" />
     <!-- RTBF VivaCité Liège -->
     <streamingInternetRadio href="https://radios.rtbf.be/vivaliege-64.aac" />
+    <!-- The Funky Channel -->
+    <streamingInternetRadio href="https://cast3.asurahosting.com/proxy/breakou1/stream" />
     <!-- Nostalgie Extra (What a Feeling) -->
     <streamingInternetRadio href="https://playerservices.streamtheworld.com/api/livestream-redirect/NOSTALGIEWAFEXTRA.mp3" />
     <!-- RTBF Classic 21 - Reggae -->
@@ -94,14 +94,14 @@
     <streamingInternetRadio href="https://streaming.brf.be/brf2-high.mp3" />
     <!-- RTBF VivaCité Namur & Brabant Wallon -->
     <streamingInternetRadio href="https://radios.rtbf.be/vivanamurbw-64.aac" />
-    <!-- MyNoise Siren Songs -->
-    <streamingInternetRadio href="http://sirensongs-mynoise.radioca.st/stream" />
     <!-- De Tijdloze -->
     <streamingInternetRadio href="http://icecast.vrtcdn.be/stubru_tijdloze-high.mp3" />
-    <!-- Warm FM 104.2 -->
-    <streamingInternetRadio href="http://stream05.warm.fm:9002/warm" />
+    <!-- MyNoise Siren Songs -->
+    <streamingInternetRadio href="http://sirensongs-mynoise.radioca.st/stream" />
     <!-- Radio contact -->
     <streamingInternetRadio href="http://radiocontact.ice.infomaniak.ch/radiocontact-mp3-128.mp3" />
+    <!-- Warm FM 104.2 -->
+    <streamingInternetRadio href="http://stream05.warm.fm:9002/warm" />
     <!-- ZenFm -->
     <streamingInternetRadio href="http://str.topradio.be/zenfm.mp3" />
     <!-- Islam en français -->
@@ -109,9 +109,7 @@
     <!-- Mélodie FM -->
     <streamingInternetRadio href="http://188.165.35.60:8008/;" />
     <!-- Slow Radio -->
-    <streamingInternetRadio href="http://stream1.slowradio.com/" />
-    <!-- YOLO - Life is like a dance -->
-    <streamingInternetRadio href="https://streamingv2.shoutcast.com/yolo-life-is-like-a-dance" />
+    <streamingInternetRadio href="http://stream6.slowradio.com/" />
     <!-- La Classica -->
     <streamingInternetRadio href="http://stream.laclassica.be:8023/stream" />
     <!-- joe easy -->
@@ -152,24 +150,24 @@
     <streamingInternetRadio href="http://icecast.vrtcdn.be/radio2_unwind-high.mp3" />
     <!-- RCF Sud Belgique -->
     <streamingInternetRadio href="http://rcf.streamakaci.com/rcfsudbe.mp3" />
-    <!-- Stadsradio Vlaanderen -->
-    <streamingInternetRadio href="http://randstad.wirelessbelgie.be:8330/stream.mp3" />
     <!-- Top Radio Dance -->
     <streamingInternetRadio href="http://str.topradio.be/topradio.mp3" />
+    <!-- Stadsradio Vlaanderen -->
+    <streamingInternetRadio href="http://randstad.wirelessbelgie.be:8330/stream.mp3" />
     <!-- VRT Radio 1 Classics -->
     <streamingInternetRadio href="http://icecast.vrtcdn.be/radio1_classics-high.mp3" />
     <!-- Trendy FM -->
     <streamingInternetRadio href="http://stream.trendyfm.be/" />
+    <!-- Studio Brussel -->
+    <streamingInternetRadio href="http://icecast.vrtcdn.be/stubru-mid.mp3" />
     <!-- Rainy Day (myNoise Radio) -->
     <streamingInternetRadio href="http://rainyday.radio.mynoise.net/" />
     <!-- Ocean Waves (myNoise Radio) -->
     <streamingInternetRadio href="http://oceanwaves.radio.mynoise.net/" />
-    <!-- scorpio -->
-    <streamingInternetRadio href="https://stream.radioscorpio.be/stream" />
     <!-- RBL -->
     <streamingInternetRadio href="https://radios.rtbf.be/laprem1ere-128.mp3" />
-    <!-- Studio Brussel -->
-    <streamingInternetRadio href="http://icecast.vrtcdn.be/stubru-mid.mp3" />
+    <!-- scorpio -->
+    <streamingInternetRadio href="https://stream.radioscorpio.be/stream" />
     <!-- VBRO Evergreen -->
     <streamingInternetRadio href="http://stream.vbro.be:9400/evergreen" />
     <!-- Bruzz -->
@@ -184,20 +182,22 @@
     <streamingInternetRadio href="http://fmgold.mvserver.be:3181/;" />
     <!-- Radio Bonheur (BE) -->
     <streamingInternetRadio href="https://france1.coollabel-productions.com/proxy/radiobonheur317/stream" />
-    <!-- Zen Garden (myNoise Radio) -->
-    <streamingInternetRadio href="https://zengarden-mynoise.radioca.st/stream" />
-    <!-- Radio Internazionale -->
-    <streamingInternetRadio href="http://str01.fluidstream.net/fluid06.mp3" />
     <!-- BEST OLDIES RADIO (BOR) -->
     <streamingInternetRadio href="https://a8.asurahosting.com:8090/radio.mp3" />
-    <!-- Radio Park FM -->
-    <streamingInternetRadio href="http://streams.movemedia.eu:8054/" />
-    <!-- Charleking Radio -->
-    <streamingInternetRadio href="http://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3" />
-    <!-- Studio Brussel UNTZ -->
-    <streamingInternetRadio href="http://icecast.vrtcdn.be/stubru_untz-high.mp3" />
     <!-- RTBF Classic 21 - 80's -->
     <streamingInternetRadio href="https://radios.rtbf.be/wr-c21-80-128.mp3" />
+    <!-- Radio Internazionale -->
+    <streamingInternetRadio href="http://str01.fluidstream.net/fluid06.mp3" />
+    <!-- Zen Garden (myNoise Radio) -->
+    <streamingInternetRadio href="https://zengarden-mynoise.radioca.st/stream" />
+    <!-- Radio Park FM -->
+    <streamingInternetRadio href="http://streams.movemedia.eu:8054/" />
+    <!-- Studio Brussel UNTZ -->
+    <streamingInternetRadio href="http://icecast.vrtcdn.be/stubru_untz-high.mp3" />
     <!-- Radio Music Sambre -->
     <streamingInternetRadio href="http://radiomusicsambre.ice.infomaniak.ch/radiomusicsambre-128.mp3" />
+    <!-- Charleking Radio -->
+    <streamingInternetRadio href="http://charlekingradio.ice.infomaniak.ch/ckradio-192.mp3" />
+    <!-- Radio Tamara -->
+    <streamingInternetRadio href="http://audiostreamen.nl:8006/" />
 </streamingInternetRadios>

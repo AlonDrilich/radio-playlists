@@ -1,0 +1,21 @@
+#EXTM3U
+# Radio stations in Botswana
+# Source: Radio Browser (https://www.radio-browser.info), public domain data.
+# Streams belong to their stations; 72FM does not own, operate or curate them.
+# Listen in the browser: https://72fm.com
+
+# 72FM: https://72fm.com/station/89e6f90f-35e5-4dc4-9068-68ca4ef8c631?source=m3u
+#EXTINF:-1 group-title="Botswana" radio="true",DumaFM
+http://s3.voscast.com:10076/;
+# 72FM: https://72fm.com/station/9627628e-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/d5db8a_7767e951c2304645bf95a86b554915c2%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/d5db8a_7767e951c2304645bf95a86b554915c2%7emv2.png" group-title="Botswana" radio="true",Gabz FM 96.2 Gaberone
+http://fmt01.egihosting.com:17721/;
+# 72FM: https://72fm.com/station/68c06be6-cab9-4c88-9872-6719839a287b?source=m3u
+#EXTINF:-1 group-title="Botswana" radio="true",Duma FM
+http://s3.voscast.com:10076/stream
+# 72FM: https://72fm.com/station/7057d1f1-729f-4aae-bccd-987331d87ee8?source=m3u
+#EXTINF:-1 tvg-logo="https://yaronafm.co.bw/wp-content/uploads/2020/05/logo-yarona.png" group-title="Botswana" radio="true",Yarona FM
+http://capeant.antfarm.co.za:8000/yarona
+# 72FM: https://72fm.com/station/56039fe9-7dfe-4c76-b0e1-2fd0c2968c62?source=m3u
+#EXTINF:-1 group-title="Botswana" radio="true",Moagi Sharp FM
+https://play.radioking.io/moagi-sharp-fm/917321
