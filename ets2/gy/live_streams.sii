@@ -1,7 +1,7 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 7
+ stream_data: 11
  stream_data[0]: "http://192.99.8.192:3630/stream|HJ94.1 Boom FM Georgetown|Bollywood|ENG|192|0"
  stream_data[1]: "http://auds1.intacs.com/ntnradio|NTN Radio 89.1 Georgetown|Bollywood|ENG|128|0"
  stream_data[2]: "https://cast4.asurahosting.com/proxy/ncn1025/stream|102.5 FM Voice of Guyana|Various|GY|128|0"
@@ -9,6 +9,10 @@ live_stream_def : .live_streams {
  stream_data[4]: "https://auds1.intacs.com/ntnradio|FM 89.1 NTN Radio|Various|GY|128|0"
  stream_data[5]: "https://s2.radio.co/s77716fe53/listen|88.5 Rock FM|Berbice|ENG|192|0"
  stream_data[6]: "https://radio.chwitiweb.com/listen/chwitiweb/radio.mp3|chwitiweb-new|Various|GY|192|0"
+ stream_data[7]: "https://s4.radio.co/s75af666f2/listen|96.1 Voice FM|Guyana|ENG|192|0"
+ stream_data[8]: "https://stream.zeno.fm/mzbqdeylbxfuv|Boom FM|Guyana|ENG|192|0"
+ stream_data[9]: "https://streams.radiomast.io/aa758625-6c37-4a31-8262-b2bf84bbe17f?referer=onlinetingfm|Mix 90.1 FM|Guyana|ENG|128|0"
+ stream_data[10]: "https://cast4.my-control-panel.com/proxy/ncn1025/stream|Voice of Guyana|Guyana|ENG|128|0"
 }
 
 }

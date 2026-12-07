@@ -61,12 +61,12 @@ https://radio.elmag.me/folkgold.mp3
 # 72FM: https://72fm.com/station/0d1ae8b3-e8c5-4ec7-a8b3-7ea70bd87025?source=m3u
 #EXTINF:-1 group-title="Montenegro" radio="true",Radio Kotor
 https://stream.iradio.pro/proxy/radiokotor?mp=/stream
-# 72FM: https://72fm.com/station/163dd663-c098-4bc9-9034-db22757d08f8?source=m3u
-#EXTINF:-1 group-title="Montenegro" radio="true",Radio Elmag Caffe
-https://radio.elmag.me/cafe.mp3
 # 72FM: https://72fm.com/station/b319caad-a572-4d5e-b09e-21fd5c36924a?source=m3u
 #EXTINF:-1 tvg-logo="https://www.magradio.me/wp-content/uploads/2018/01/favicon-114.png" group-title="Montenegro" radio="true",Mag radio
 http://radio.elmag.me/mag.mp3
+# 72FM: https://72fm.com/station/163dd663-c098-4bc9-9034-db22757d08f8?source=m3u
+#EXTINF:-1 group-title="Montenegro" radio="true",Radio Elmag Caffe
+https://radio.elmag.me/cafe.mp3
 # 72FM: https://72fm.com/station/dea33e50-3897-4486-a587-81c9c3499219?source=m3u
 #EXTINF:-1 group-title="Montenegro" radio="true",Radio Cetinje
 http://78.129.228.187:8007/stream
@@ -76,12 +76,12 @@ https://eu4.fastcast4u.com/proxy/stilradiomk?mp=/s
 # 72FM: https://72fm.com/station/ff10addd-d236-4d0c-b943-52440086fef4?source=m3u
 #EXTINF:-1 group-title="Montenegro" radio="true",Radio Elmag Party
 https://radio.elmag.me/party.mp3
-# 72FM: https://72fm.com/station/119dc8a3-f360-47e8-8949-7d5991a79d28?source=m3u
-#EXTINF:-1 group-title="Montenegro" radio="true",Radio Elmag Love
-https://radio.elmag.me/love.mp3
 # 72FM: https://72fm.com/station/138dca72-29a0-400b-ab96-749b1cafee13?source=m3u
 #EXTINF:-1 tvg-logo="https://www.54house.fm/fileadmin/templates/images/logo_54house.png" group-title="Montenegro" radio="true",54HOUSE.FM CLUB
 https://54house.fm:9013/stream
+# 72FM: https://72fm.com/station/119dc8a3-f360-47e8-8949-7d5991a79d28?source=m3u
+#EXTINF:-1 group-title="Montenegro" radio="true",Radio Elmag Love
+https://radio.elmag.me/love.mp3
 # 72FM: https://72fm.com/station/cfe52db3-7529-49e8-b0eb-4bfc93599ae8?source=m3u
 #EXTINF:-1 group-title="Montenegro" radio="true",Radio Elmag Evergreen
 https://radio.elmag.me/evergreen.mp3
@@ -97,9 +97,6 @@ https://mpc2.mediacp.eu/stream/andrijevica/stream
 # 72FM: https://72fm.com/station/978cbbe7-c735-4bcb-91e2-426d6d8716fc?source=m3u
 #EXTINF:-1 group-title="Montenegro" radio="true",Drugačija Radio Stanica
 https://eu2.fastcast4u.com/proxy/mic0?mp=/stream
-# 72FM: https://72fm.com/station/d140d0db-94a7-4211-a5c8-280914dac21e?source=m3u
-#EXTINF:-1 group-title="Montenegro" radio="true",City Radio
-http://eu7.fastcast4u.com:6166/;
 # 72FM: https://72fm.com/station/0854612f-a344-46a8-98d0-e42abb4a5900?source=m3u
 #EXTINF:-1 tvg-logo="https://imgur.com/2gniGAq" group-title="Montenegro" radio="true",El Radio Podgorica
 https://radio.elmag.me/el.mp3
@@ -118,18 +115,45 @@ https://stream.playradio.me:8443/party.mp3
 # 72FM: https://72fm.com/station/dc1b97f7-dd13-43ec-acd9-deed337dd6bc?source=m3u
 #EXTINF:-1 group-title="Montenegro" radio="true",Play Radio MNE Soft
 https://stream.playradio.me:8443/soft.mp3
-# 72FM: https://72fm.com/station/8353198e-3ace-41c2-8e72-474a1d3d5f56?source=m3u
-#EXTINF:-1 group-title="Montenegro" radio="true",Arena Radio
-https://radio.elmag.me/arena.mp3
 # 72FM: https://72fm.com/station/23d4cabe-0b84-49c5-a4f9-b88066421dd3?source=m3u
 #EXTINF:-1 group-title="Montenegro" radio="true",Play Radio MNE Balkan
 https://stream.playradio.me:8443/balkan.mp3
+# 72FM: https://72fm.com/station/8353198e-3ace-41c2-8e72-474a1d3d5f56?source=m3u
+#EXTINF:-1 group-title="Montenegro" radio="true",Arena Radio
+https://radio.elmag.me/arena.mp3
 # 72FM: https://72fm.com/station/6b0040af-4b6f-4fdc-b50b-aa017e7f926d?source=m3u
 #EXTINF:-1 group-title="Montenegro" radio="true",Play Radio MNE Urban
 https://stream.playradio.me:8443/urban.mp3
-# 72FM: https://72fm.com/station/2acebeae-2fce-43cf-8134-1fe13e81a8bd?source=m3u
-#EXTINF:-1 group-title="Montenegro" radio="true",PLAY radio MNE Rock
-https://stream.playradio.me:8443/rock.mp3
 # 72FM: https://72fm.com/station/84270636-7745-4648-87e7-2bd2a8ecebd2?source=m3u
 #EXTINF:-1 group-title="Montenegro" radio="true",Radio Krš Podgorica
 https://stream.radiokrs.me:8443/lq.mp3
+# 72FM: https://72fm.com/station/2acebeae-2fce-43cf-8134-1fe13e81a8bd?source=m3u
+#EXTINF:-1 group-title="Montenegro" radio="true",PLAY radio MNE Rock
+https://stream.playradio.me:8443/rock.mp3
+# 72FM: https://72fm.com/station/492e1267-5364-4ce0-82f1-1893c6c73ebb?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiobalkanmusic.com&size=128" group-title="Montenegro" radio="true",Radio Balkan Music (CG)
+https://www.radiobalkanmusic.com/rbm/radioCG.php
+# 72FM: https://72fm.com/station/60175170-681f-4fea-9439-af12cbe15d00?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=DRS&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Montenegro" radio="true",DRS
+https://eu2.fastcast4u.com/proxy/mic0?mp=%2F1
+# 72FM: https://72fm.com/station/c4b77295-6fa9-4171-9711-c4930c863492?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+%C4%86irilica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Montenegro" radio="true",Radio Ćirilica
+https://halo.streamerr.co/listen/cirilica/radio.mp3
+# 72FM: https://72fm.com/station/f7ffb656-e66a-4778-bfd9-551125090a37?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Lola&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Montenegro" radio="true",Radio Lola
+https://streaming.tdiradio.com/radiololame.mp3
+# 72FM: https://72fm.com/station/0c269ddd-ba39-49a5-8148-a81b8815f378?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=AW+Antivari&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Montenegro" radio="true",AW Antivari
+https://montenegro.radioantennaweb.com/Antivari
+# 72FM: https://72fm.com/station/5b4d22b0-cef0-465e-981d-f76d11021cd4?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Bum+Radio+Podgorica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Montenegro" radio="true",Bum Radio Podgorica
+https://r.name.ba:7324/
+# 72FM: https://72fm.com/station/8e8e13a5-bdd6-446f-a9cc-1986712caab5?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Elmag+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Montenegro" radio="true",Elmag Radio
+https://radio.elmag.me/elmag.mp3
+# 72FM: https://72fm.com/station/5cfea3f4-45ad-4ff7-87d3-76978ff1c31b?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Renome&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Montenegro" radio="true",Radio Renome
+https://r.name.ba:7316/
+# 72FM: https://72fm.com/station/256a356d-7c90-4628-925f-0d4eaff14391?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.dukahosting.com&size=128" group-title="Montenegro" radio="true",Radio Tivat
+https://radio.dukahosting.com/8008/stream

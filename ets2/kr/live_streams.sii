@@ -1,7 +1,7 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 19
+ stream_data: 23
  stream_data[0]: "http://cast.oldpopcafe.net:7080/|Oldpop Cafe|Oldies|KOR|128|0"
  stream_data[1]: "https://lhttp-hw.qtfm.cn/live/15318233/64k.mp3|CBS \xe1\x84\x91\xe1\x85\xa1\xe1\x84\x8b\xe1\x85\xaf\xe1\x84\x85\xe1\x85\xa1\xe1\x84\x83\xe1\x85\xb5\xe1\x84\x8b\xe1\x85\xa9 [Music FM]|Various|KOR|128|0"
  stream_data[2]: "https://listen.moe/kpop/stream|Listen.Moe KPop Vorbis|Various|KR|192|0"
@@ -10,8 +10,8 @@ live_stream_def : .live_streams {
  stream_data[5]: "http://115.85.182.39/mapofm?type=.mp3|\xe1\x84\x86\xe1\x85\xa1\xe1\x84\x91\xe1\x85\xa9FM|Talk|KOR|96|0"
  stream_data[6]: "https://listen.moe/kpop/fallback|Listen.moe Kpop (MP3)|Kpop|KOR|192|0"
  stream_data[7]: "http://141.164.38.238/listen/ara_fm/radio.mp3|ARA FM|Ambient|CHI|192|0"
- stream_data[8]: "http://radiostream.communityradio.kr/jcfm1|JeonjuFM|Various|KOR|128|0"
- stream_data[9]: "http://65.21.61.215:8000/citypoptwo|Korean city pop|Various|KR|128|0"
+ stream_data[8]: "http://65.21.61.215:8000/citypoptwo|Korean city pop|Various|KR|128|0"
+ stream_data[9]: "http://radiostream.communityradio.kr/jcfm1|JeonjuFM|Various|KOR|128|0"
  stream_data[10]: "http://1.uicl.co.kr:8000/;|Floyd Server (Rock Ballad...From 09/25/05)|Rock ballads|KOR|64|0"
  stream_data[11]: "http://115.85.182.39/scnfm|SCN - Seongseo Community FM|Various|KOR|192|0"
  stream_data[12]: "https://s5.radio.co/s0a9796fe3/listen|K-RADIO|Various|KOR|128|0"
@@ -21,6 +21,10 @@ live_stream_def : .live_streams {
  stream_data[16]: "https://stream.yojosuknam.com/live.mp3|yojosuknam Radio|Gugak|ENG|128|0"
  stream_data[17]: "http://onair.mapofm.net/mapofm|MapoFM|Various|KR|96|0"
  stream_data[18]: "https://092007.xyz/radio/soshisubs|Soshi-Subs|Kpop|KOR|128|0"
+ stream_data[19]: "https://stream.zeno.fm/tghzpiblktzvv|freefm.lk - Korea South Sinhala Radio|Far-east|KOR|128|0"
+ stream_data[20]: "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_DGU_SC|AFN Daegu|Far-east|KOR|96|0"
+ stream_data[21]: "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_KSN_SC|AFN Kunsan|Far-east|KOR|96|0"
+ stream_data[22]: "https://playerservices.streamtheworld.com/api/livestream-redirect/AFNP_OSN_SC|AFN Humphreys|Far-east|KOR|96|0"
 }
 
 }

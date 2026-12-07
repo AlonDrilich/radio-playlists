@@ -1,7 +1,7 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 25
+ stream_data: 35
  stream_data[0]: "http://162.244.80.118:4900/;stream.mp3|FM 100 Pakistan|Folk|URD|32|0"
  stream_data[1]: "http://172.93.237.106:8000/listen.mp3|Hot FM 105|Entertainment|URD|64|0"
  stream_data[2]: "http://162.244.80.118:4900/stream.mp3?ver=604498|FM 100 Pakistan Islamabad|Various|ENG|32|0"
@@ -25,8 +25,18 @@ live_stream_def : .live_streams {
  stream_data[20]: "http://78.154.103.2:9326/stream|Highrise 24/7 Radio - PAKISTAN|Highrise|PK|128|0"
  stream_data[21]: "https://radio.universalhealthradio.org/uhr-ur.mp3|Universal Health Radio (\xd8\xa7\xd8\xb1\xd8\xaf\xd9\x88)|Cdc|URD|128|0"
  stream_data[22]: "http://167.114.131.90:2758/|Sindh fm|Various|ENG|32|0"
- stream_data[23]: "https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3|FriendChatZone Radio|Community|ENG|96|0"
- stream_data[24]: "http://167.114.131.90:4238/|Pakistan fm 100|Jazz|ENG|64|0"
+ stream_data[23]: "http://167.114.131.90:4238/|Pakistan fm 100|Jazz|ENG|32|0"
+ stream_data[24]: "https://radio.friendchatzone.com/listen/friendchatzone/radio.mp3|FriendChatZone Radio|Community|ENG|96|0"
+ stream_data[25]: "https://stream.zeno.fm/9htu0k0vsuquv|Radio Bakwas|Pakistan|ENG|128|0"
+ stream_data[26]: "https://ssl.rockhost.com/proxy/larkana?mp=%2Fstream|Jeay FM Larkana|Pakistan|ENG|64|0"
+ stream_data[27]: "https://cast6.asurahosting.com/proxy/lifestyleradio/stream|Life Style Radio|Pakistan|ENG|128|0"
+ stream_data[28]: "https://cast5.my-control-panel.com/proxy/libertybeats/stream|Liberty Beats Radio|Pakistan|ENG|128|0"
+ stream_data[29]: "https://radio.fun.cafe/radio/8800/radio.mp3?FunCafe=|FunCafe|Pakistan|ENG|128|0"
+ stream_data[30]: "https://stream.zeno.fm/srioe7d4q8uuv|Dostii4ever FM|Pakistan|ENG|128|0"
+ stream_data[31]: "https://eu2.fastcast4u.com/proxy/kompisfm?mp=%2F1|Kompis FM|Pakistan|ENG|96|0"
+ stream_data[32]: "https://stream.zeno.fm/8na18w2mcq8uv|mychatcafe|Pakistan|ENG|128|0"
+ stream_data[33]: "https://server.mediacast4u.stream/8010/stream|Awam Fm 94 Khushab|Pakistan|ENG|128|0"
+ stream_data[34]: "https://stream.rcast.net/71089|Djlive|Pakistan|ENG|128|0"
 }
 
 }

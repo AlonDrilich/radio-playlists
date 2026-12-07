@@ -1,0 +1,24 @@
+#EXTM3U
+# Radio stations in Liechtenstein
+# Source: Radio Browser (https://www.radio-browser.info), public domain data.
+# Streams belong to their stations; 72FM does not own, operate or curate them.
+# Listen in the browser: https://72fm.com
+
+# 72FM: https://72fm.com/station/0e837c0b-7b98-4e5c-b4e4-27b8b12c506d?source=m3u
+#EXTINF:-1 tvg-logo="https://www.vaterland.li/design2020/images/radio_vaterland.png" group-title="Liechtenstein" radio="true",Radio Vaterland
+https://radiostream.radiobutler.com/7e9d5eb6-9249-4c7a-9f1c-6d4b9c7a48a8
+# 72FM: https://72fm.com/station/a9a560b7-8b3e-4370-8ca6-34b57baab04f?source=m3u
+#EXTINF:-1 group-title="Liechtenstein" radio="true",Radio 2Go
+https://stream.radio2go.li/
+# 72FM: https://72fm.com/station/52e7de58-0b37-42d3-9a63-b75b33e62372?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Liechtenstein" radio="true",FirstHits
+https://stream.laut.fm/firsthits
+# 72FM: https://72fm.com/station/e4bf02a2-c64a-41fe-8e03-15e9096742b6?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Liechtenstein" radio="true",Antenna Web Liechtenstein
+https://tinyurl.com/AntennaWebLiechtenstein
+# 72FM: https://72fm.com/station/690946af-0e1c-4bf7-b8a3-dbbf52d0378d?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Campus+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Liechtenstein" radio="true",Campus Radio
+https://campusradioli.out.airtime.pro/campusradioli_a
+# 72FM: https://72fm.com/station/7c9bbfdf-729b-40a5-ae19-8c7800aaf96c?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Liechtenstein" radio="true",Antenna Web Vaduz
+https://tinyurl.com/Antenna-Web-Vaduz

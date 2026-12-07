@@ -1,0 +1,24 @@
+#EXTM3U
+# Radio stations in Seychelles
+# Source: Radio Browser (https://www.radio-browser.info), public domain data.
+# Streams belong to their stations; 72FM does not own, operate or curate them.
+# Listen in the browser: https://72fm.com
+
+# 72FM: https://72fm.com/station/18d9b902-3d2b-442a-8287-752fa3923340?source=m3u
+#EXTINF:-1 group-title="Seychelles" radio="true",SBC Paradise FM - Seychelles Best Mix
+https://streaming.fabrik.fm/paradise-fm/echocast/audio/index.m3u8
+# 72FM: https://72fm.com/station/1a62a959-f6d9-470e-b3ff-613318262b19?source=m3u
+#EXTINF:-1 group-title="Seychelles" radio="true",Offshore Radio
+https://live.offshoreradio.net/listen/offshore_radio/radio.mp3
+# 72FM: https://72fm.com/station/d5fa49c4-a20e-4ce3-a675-ea0f670a6ab6?source=m3u
+#EXTINF:-1 group-title="Seychelles" radio="true",SBC Radyo Sesel
+https://streaming.fabrik.fm/radyo-sesel/echocast/audio/index.m3u8
+# 72FM: https://72fm.com/station/42ace5e9-fbb1-49c1-8e46-c3c6ab109ce0?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Seychelles" radio="true",Antenna Web Victoria
+https://tinyurl.com/AntennaWebVictoria
+# 72FM: https://72fm.com/station/04f760da-8e27-4dba-9042-a660913d044b?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.co&size=128" group-title="Seychelles" radio="true",Inside Seychelles
+https://stream.radio.co/sb947e1883/listen
+# 72FM: https://72fm.com/station/835aa5f2-d4f4-481c-b029-7787aecd7748?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+078&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Seychelles" radio="true",Radio 078
+https://cc6.beheerstream.com/proxy/radio078?mp=%2Fstream

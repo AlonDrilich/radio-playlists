@@ -22,18 +22,9 @@ http://live-hls-audio-web-aja.getaj.net/VOICE-AJA/index.m3u8
 # 72FM: https://72fm.com/station/5d9e440c-d634-4473-b56c-8f505ed33302?source=m3u
 #EXTINF:-1 group-title="Qatar" radio="true",aljazeera
 https://live-hls-web-aja.getaj.net/AJA/index.m3u8
-# 72FM: https://72fm.com/station/51ab4907-8ff7-4149-885e-b332beeccb57?source=m3u
-#EXTINF:-1 tvg-logo="https://olive.qa/wp-content/uploads/2024/12/googleplay_image.png" group-title="Qatar" radio="true",Radio Olive 106.3
-https://playerservices.streamtheworld.com/api/livestream-redirect/OLIVE1063AAC.aac
 # 72FM: https://72fm.com/station/70a43176-1c16-4fef-bc52-9c43d1857bf8?source=m3u
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/418af1_49879588b7204884b90d4994f7f25d3e%7Emv2.png/v1/fill/w_180%2Ch_180%2Clg_1%2Cusm_0.66_1.00_0.01/418af1_49879588b7204884b90d4994f7f25d3e%7Emv2.png" group-title="Qatar" radio="true",Qabayan Radio 94.3 FM (FLAC)
 https://c2.radioboss.fm:8478/live
-# 72FM: https://72fm.com/station/d4e75ddd-3acc-43b7-b49f-db1a5c83cf40?source=m3u
-#EXTINF:-1 group-title="Qatar" radio="true",Radio Olive 106.3 - Jiyo Bindass
-https://22733.live.streamtheworld.com/OLIVE1063.mp3
-# 72FM: https://72fm.com/station/d3dfe556-7450-4556-a784-859214e0b0e0?source=m3u
-#EXTINF:-1 tvg-logo="https://suno.qa/favicon.ico" group-title="Qatar" radio="true",SUNO 91.7
-https://playerservices.streamtheworld.com/api/livestream-redirect/SUNO917.mp3
 # 72FM: https://72fm.com/station/a93d497f-74d9-43b9-bb61-fe376ebe240e?source=m3u
 #EXTINF:-1 tvg-logo="https://www.aljazeera.net/wp-content/uploads/2025/05/arabic-live-1747222223.jpg" group-title="Qatar" radio="true",Al Jazeera Arabic
 https://live-hls-web-aja-gcp.thehlive.com/VOICE-AJA/index.m3u8
@@ -46,12 +37,21 @@ https://live-hls-web-aje-gcp.thehlive.com/VOICE-AJE/index.m3u8
 # 72FM: https://72fm.com/station/ada3cd11-4035-41b2-899a-45eee0cf8756?source=m3u
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/XsTga3Nsfc1E6ZgC6HfHfzTG_3zhuZleOnsKxSK2aILMjwkkIm-0vdALFaU-yt0Lw07iLtbSifk=s900-c-k-c0x00ffffff-no-rj" group-title="Qatar" radio="true",Al Jazeera English (Live)
 https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
-# 72FM: https://72fm.com/station/7e3e786a-fd83-48cb-b10f-dec8ffed31a5?source=m3u
-#EXTINF:-1 tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/vzn5tr4cru4r.png" group-title="Qatar" radio="true",Radio Olive 106.3 FM
-https://osrnstream.olivesuno.com/olive1063.mp3
 # 72FM: https://72fm.com/station/87837d17-7314-459a-adb4-3a0b9bf76bbf?source=m3u
 #EXTINF:-1 group-title="Qatar" radio="true",Qatar Radio
 https://live.kwikmotion.com/qmcqatarradiolive/qatarradio/playlist.m3u8
+# 72FM: https://72fm.com/station/7e3e786a-fd83-48cb-b10f-dec8ffed31a5?source=m3u
+#EXTINF:-1 tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/vzn5tr4cru4r.png" group-title="Qatar" radio="true",Radio Olive 106.3 FM
+https://osrnstream.olivesuno.com/olive1063.mp3
 # 72FM: https://72fm.com/station/d16884d0-0340-43af-a687-94f3f75bf6ca?source=m3u
 #EXTINF:-1 tvg-logo="https://qbsradio.qa/assets/images/logomix1.png" group-title="Qatar" radio="true",QBS Radio 97.5
 https://live.kwikmotion.com/qmcqbsradiolive/qbsradio/playlist.m3u8
+# 72FM: https://72fm.com/station/7d796fbc-95c2-4a46-a69c-4f2371a4a589?source=m3u
+#EXTINF:-1 group-title="Qatar" radio="true",Radio Uthamiyae FM
+https://ssl.aloncast.com:1595/
+# 72FM: https://72fm.com/station/d4441a91-76bf-4f6b-8695-83d470262dc2?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsamcloud.spacial.com&size=128" group-title="Qatar" radio="true",Fame FM Qatar
+https://samcloud.spacial.com/api/listen?sid=122198&m=sc&rid=257535
+# 72FM: https://72fm.com/station/a653a073-83fe-4f31-94df-c10894240992?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.oficialserver.com&size=128" group-title="Qatar" radio="true",rede brazil live Doha
+https://sonicpanel.oficialserver.com:7164/

@@ -67,12 +67,12 @@ https://live.zhanafm.kz:8443/zhanarock
 # 72FM: https://72fm.com/station/8d19ab98-ff22-440c-af05-0b1669b8a2ba?source=m3u
 #EXTINF:-1 tvg-logo="https://beufm.kz/template/logo_white.png" group-title="Kazakhstan" radio="true",((beu))
 https://stream.beufm.kz/beufm
-# 72FM: https://72fm.com/station/065763eb-324c-4565-8c7e-ee1f0652d607?source=m3u
-#EXTINF:-1 group-title="Kazakhstan" radio="true",Жаңа Lounge
-https://live.zhanafm.kz:8443/zhanalounge
 # 72FM: https://72fm.com/station/75437893-9527-4de8-902e-c04f08af2dfc?source=m3u
 #EXTINF:-1 tvg-logo="https://loveradio.kz/img/touch-icon-ipad-pro.png" group-title="Kazakhstan" radio="true",Love Radio Kazakhstan
 https://stream.gakku.tv:8443/love128.mp3
+# 72FM: https://72fm.com/station/065763eb-324c-4565-8c7e-ee1f0652d607?source=m3u
+#EXTINF:-1 group-title="Kazakhstan" radio="true",Жаңа Lounge
+https://live.zhanafm.kz:8443/zhanalounge
 # 72FM: https://72fm.com/station/465e8c27-0340-4e2b-a067-3319f55cdbff?source=m3u
 #EXTINF:-1 tvg-logo="https://palmerablanca.com/cover.png" group-title="Kazakhstan" radio="true",Palmera Blanca radio - Daystream
 https://daystream.palmerablanca.com/daystream-128.mp3
@@ -85,33 +85,69 @@ https://service.ns.kz/bc/live
 # 72FM: https://72fm.com/station/068ef577-658f-4254-8982-a91ad25bb93b?source=m3u
 #EXTINF:-1 group-title="Kazakhstan" radio="true",Ретро FM Qazaqstan
 https://radiohub.kz/s/retrofm/112/playlist.m3u8
-# 72FM: https://72fm.com/station/a2bd39a4-986a-40b6-87bd-8d11177a058f?source=m3u
-#EXTINF:-1 tvg-logo="https://radio.muzzone.tv/logo-kazakhstan.jpg" group-title="Kazakhstan" radio="true",MUZZONE RADIO
-https://stream4.rcast.net/74046
-# 72FM: https://72fm.com/station/1fdb98e2-65dd-4cd5-85f1-99af94959fa0?source=m3u
-#EXTINF:-1 group-title="Kazakhstan" radio="true",Народное радио
-http://178.88.167.62:8080/DALA_192
 # 72FM: https://72fm.com/station/700c9a09-b765-4c30-b484-f41729ed4afc?source=m3u
 #EXTINF:-1 group-title="Kazakhstan" radio="true",Радио 7 Семей
 https://listen2.myradio24.com/8334
-# 72FM: https://72fm.com/station/b6880700-012f-44dc-89bf-cdcae418bf7b?source=m3u
-#EXTINF:-1 tvg-logo="https://svetilo.online/wp-content/uploads/2026/01/svetilo.online-logo.webp" group-title="Kazakhstan" radio="true",SVETILO.ONLINE - духовно - осознанное
-https://streams.svetilo.online/listen/svetilo.online/radio.mp3
+# 72FM: https://72fm.com/station/a2bd39a4-986a-40b6-87bd-8d11177a058f?source=m3u
+#EXTINF:-1 tvg-logo="https://radio.muzzone.tv/logo-kazakhstan.jpg" group-title="Kazakhstan" radio="true",MUZZONE RADIO
+https://stream4.rcast.net/74046
 # 72FM: https://72fm.com/station/53d8dc8f-92cf-452f-8674-3d404e91e776?source=m3u
 #EXTINF:-1 group-title="Kazakhstan" radio="true",Radio 90 Eurodance
 https://myradio24.org/5967
+# 72FM: https://72fm.com/station/b6880700-012f-44dc-89bf-cdcae418bf7b?source=m3u
+#EXTINF:-1 tvg-logo="https://svetilo.online/wp-content/uploads/2026/01/svetilo.online-logo.webp" group-title="Kazakhstan" radio="true",SVETILO.ONLINE - духовно - осознанное
+https://streams.svetilo.online/listen/svetilo.online/radio.mp3
 # 72FM: https://72fm.com/station/e5b9eb79-1569-4cda-b86d-605750ec707a?source=m3u
 #EXTINF:-1 group-title="Kazakhstan" radio="true",Astana Fm
 https://icecast.vgtrk.cdnvideo.ru/vestifm_aac_64kbps
-# 72FM: https://72fm.com/station/9239fe5a-34fd-4f22-a021-4e835fdad527?source=m3u
-#EXTINF:-1 group-title="Kazakhstan" radio="true",Energy FM 102.2 Almaty
-http://89.219.34.117:8008/NEWENERGY
 # 72FM: https://72fm.com/station/56963e07-ab34-4a52-9149-b4a6ee37fbe3?source=m3u
 #EXTINF:-1 group-title="Kazakhstan" radio="true",Darhan Radio
 https://stream.darhanradio.com/live
+# 72FM: https://72fm.com/station/9239fe5a-34fd-4f22-a021-4e835fdad527?source=m3u
+#EXTINF:-1 group-title="Kazakhstan" radio="true",Energy FM 102.2 Almaty
+http://89.219.34.117:8008/NEWENERGY
 # 72FM: https://72fm.com/station/addc5dcf-a1b4-49bf-a60c-d191945b7ed6?source=m3u
 #EXTINF:-1 group-title="Kazakhstan" radio="true",Lux FM Kazakhstan
 https://service.luxfm.kz/bc/live
+# 72FM: https://72fm.com/station/e11cc315-37bf-4b05-a3ac-039f546fdb44?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128" group-title="Kazakhstan" radio="true",Той Думан
+https://stream.gakku.kz:8443/live.mp3
+# 72FM: https://72fm.com/station/7e7fcdd3-2113-407a-944a-f176308d1d21?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D0%B5%D1%82%D1%80%D0%BE+FM+%D0%9A%D0%B0%D0%B7%D0%B0%D1%85%D1%81%D1%82%D0%B0%D0%BD&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kazakhstan" radio="true",Ретро FM Казахстан
+https://hls-01-retro.emgsound.ru/12/128/playlist.m3u8
+# 72FM: https://72fm.com/station/3f0e10ed-9019-4873-bff4-41bdc9887b41?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B5+%D0%A0%D0%B0%D0%B4%D0%B8%D0%BE+%D0%90%D0%B7%D0%B8%D1%8F&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kazakhstan" radio="true",Русское Радио Азия
+https://rusradioreg.hostingradio.ru/asia.rusradio128.mp3
 # 72FM: https://72fm.com/station/2b89d5b7-6cee-447c-8561-2f564ef33ec0?source=m3u
 #EXTINF:-1 group-title="Kazakhstan" radio="true",Green Dance Kazachstan
 https://listen.radio-greendance.su/listen/green_dance/green_dance
+# 72FM: https://72fm.com/station/7f933a95-11ab-4af1-bb3d-aefce2c99750?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128" group-title="Kazakhstan" radio="true",Радио Дача
+https://stream.gakku.kz:8443/dacha
+# 72FM: https://72fm.com/station/39e527e4-49c5-4174-9c0d-cf4993920501?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=GFM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kazakhstan" radio="true",GFM
+https://listen.geometry.fm/320.mp3
+# 72FM: https://72fm.com/station/0f5b450f-2e5f-461a-bfc7-401b5c2067ce?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fgakku.kz&size=128" group-title="Kazakhstan" radio="true",Love Radio
+https://stream.gakku.kz:8443/love128.mp3
+# 72FM: https://72fm.com/station/6753dc9f-2923-4c41-bf15-00d1cf854771?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyrh.ru&size=128" group-title="Kazakhstan" radio="true",Айсын FM
+https://listen.myrh.ru/balalarfm
+# 72FM: https://72fm.com/station/2fe10198-a391-4413-b3d2-5fbb2c4fb8c8?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio24.org&size=128" group-title="Kazakhstan" radio="true",Радио Азамат
+https://listen2.myradio24.com/8162
+# 72FM: https://72fm.com/station/9279155f-6e35-4435-a32e-3433d34ff8e6?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Lux+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kazakhstan" radio="true",Radio Lux FM
+https://icecast.luxfm.kz/luxfm
+# 72FM: https://72fm.com/station/616573f5-571b-479a-8c38-32d21ca06745?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fmyradio24.org&size=128" group-title="Kazakhstan" radio="true",Радио Агла‌ша
+https://listen9.myradio24.com/91712
+# 72FM: https://72fm.com/station/2e6a360a-f107-492f-83a0-96e1b9ea4963?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiokn.kz&size=128" group-title="Kazakhstan" radio="true",Радио КН
+https://player.radiokn.kz/56
+# 72FM: https://72fm.com/station/d42ce8ee-f967-4f2a-8dfe-06b730899968?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Synthwave+Club&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Kazakhstan" radio="true",Synthwave Club
+https://stream.zeno.fm/hutw7c7q9c0uv
+# 72FM: https://72fm.com/station/e6099dd2-233a-4b48-8ed0-ddb508edf9bc?source=m3u
+#EXTINF:-1 tvg-logo="https://sun9-87.vkuserphoto.ru/s/v1/ig2/pfgtXR-BYz29xJWAVu3mFiqL5Ir_zItbvRroFG-O5_YyDJ952zHfg7Fn0VbhuwjgQvfDPzxeqyg1LZuqzKAgyhyiRAd1cw.jpg?quality=95" group-title="Kazakhstan" radio="true",JCP Worship
+http://141.133.179.125:1060/stream

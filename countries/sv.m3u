@@ -49,12 +49,12 @@ https://s2.radio.co/s3a7dc3d82/listen
 # 72FM: https://72fm.com/station/b232418e-07b6-4755-a07e-0cf1093e0915?source=m3u
 #EXTINF:-1 group-title="El Salvador" radio="true",Radio Salem 92.5
 http://streamingcontrol.com:8500/;
-# 72FM: https://72fm.com/station/b67d0945-49f9-48be-b287-64510bff43c6?source=m3u
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RNES_logo.svg/320px-RNES_logo.svg.png" group-title="El Salvador" radio="true",Radio Nacional de El Salvador - 96.9
-https://streamingcwsradio30.com/8156/stream
 # 72FM: https://72fm.com/station/cdaa321e-590b-4380-9614-73924ad4067e?source=m3u
 #EXTINF:-1 group-title="El Salvador" radio="true",Radio YSKL 104.1 FM
 https://media.dominiocreativo.com:8000/stream/1/
+# 72FM: https://72fm.com/station/b67d0945-49f9-48be-b287-64510bff43c6?source=m3u
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/RNES_logo.svg/320px-RNES_logo.svg.png" group-title="El Salvador" radio="true",Radio Nacional de El Salvador - 96.9
+https://streamingcwsradio30.com/8156/stream
 # 72FM: https://72fm.com/station/ec7bc4ac-3a3a-4caf-ab46-c22865f534a9?source=m3u
 #EXTINF:-1 tvg-logo="https://ysuca.org.sv/wp-content/uploads/2024/08/favicon-base-blanca-circle.png" group-title="El Salvador" radio="true",Radio YSUCA, 91.7 FM
 https://fast.citrus3.com:8314/stream
@@ -139,12 +139,12 @@ https://streaming.rcs.com.sv/proxy/urbana/stream
 # 72FM: https://72fm.com/station/6fcac531-7330-4e03-aa74-ad49907c17df?source=m3u
 #EXTINF:-1 tvg-logo="https://statics-v3.streema.com/static/img/radios/profile_background_default_380.abf7abe7e86a.jpg" group-title="El Salvador" radio="true",COOL FM 89.3
 http://media.dominiocreativo.com:8006/coolfm
-# 72FM: https://72fm.com/station/bdbefe7d-67fb-4841-a4a2-f97ae9df3123?source=m3u
-#EXTINF:-1 tvg-logo="https://iglesiadelcamino.org/wp-content/uploads/2020/06/logo.png" group-title="El Salvador" radio="true",Radio El Camino
-https://www.streamingcp.com:2000/stream/elcaminofm/;
 # 72FM: https://72fm.com/station/6b6e1601-41ae-4656-bfa3-261a0834b6e9?source=m3u
 #EXTINF:-1 group-title="El Salvador" radio="true",Radio La Caliente 90.1 FM
 http://streaming.rcs.com.sv:8014/stream
+# 72FM: https://72fm.com/station/bdbefe7d-67fb-4841-a4a2-f97ae9df3123?source=m3u
+#EXTINF:-1 tvg-logo="https://iglesiadelcamino.org/wp-content/uploads/2020/06/logo.png" group-title="El Salvador" radio="true",Radio El Camino
+https://www.streamingcp.com:2000/stream/elcaminofm/;
 # 72FM: https://72fm.com/station/bca54cf0-de65-45ec-875a-d53178ffbc0a?source=m3u
 #EXTINF:-1 tvg-logo="https://www.voxfm.com/wp-content/uploads/2019/10/cropped-logo-0f7bbd36a1db77073538e98e69346455.png" group-title="El Salvador" radio="true",Vox FM
 https://cast3.asurahosting.com/proxy/gabriel/stream
@@ -160,18 +160,129 @@ https://stream.miradio.in/proxy/aura/stream
 # 72FM: https://72fm.com/station/4ae628c5-6f4e-407b-abbc-4afd09f1570f?source=m3u
 #EXTINF:-1 tvg-logo="https://i1.sndcdn.com/avatars-000114470786-96l9qw-t1080x1080.jpg" group-title="El Salvador" radio="true",107.7 Fuego FM
 https://mgvfuego-ioriver-cdn.encoders.immergo.tv/0/streamPlaylist.m3u8
-# 72FM: https://72fm.com/station/93bc5ee4-9718-442f-8ce8-ad0f824c0c6a?source=m3u
-#EXTINF:-1 tvg-logo="https://www.asamblea.gob.sv/themes/asamblea/favicon.ico" group-title="El Salvador" radio="true",Radio Legislativa de El Salvador
-https://streaming.asamblea.gob.sv/stream
-# 72FM: https://72fm.com/station/b2cecf5a-6113-45cc-93e1-568cf4dcbd57?source=m3u
-#EXTINF:-1 group-title="El Salvador" radio="true",Radio ESV El Salvador Vintage
-https://a6.asurahosting.com:8580/radio.mp3
-# 72FM: https://72fm.com/station/5268752b-6594-4338-abfb-309ba5b43f95?source=m3u
-#EXTINF:-1 tvg-logo="https://miradio.com.sv/wp-content/uploads/2026/10/Logo-04.png" group-title="El Salvador" radio="true",La Pop 98.9
-https://mejor.watahosting.com/radio/8024/radio.mp3
 # 72FM: https://72fm.com/station/39a2f38b-71e5-4687-ad13-7855476af4b1?source=m3u
 #EXTINF:-1 tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/354/radio-102-nueve-1029-fm.312fafc3.png" group-title="El Salvador" radio="true",102.9 Radio Astral
 https://free.rcast.net/74066
+# 72FM: https://72fm.com/station/5268752b-6594-4338-abfb-309ba5b43f95?source=m3u
+#EXTINF:-1 tvg-logo="https://miradio.com.sv/wp-content/uploads/2026/10/Logo-04.png" group-title="El Salvador" radio="true",La Pop 98.9
+https://mejor.watahosting.com/radio/8024/radio.mp3
+# 72FM: https://72fm.com/station/b2cecf5a-6113-45cc-93e1-568cf4dcbd57?source=m3u
+#EXTINF:-1 group-title="El Salvador" radio="true",Radio ESV El Salvador Vintage
+https://a6.asurahosting.com:8580/radio.mp3
 # 72FM: https://72fm.com/station/6bece85b-b21f-4875-8c41-590940395971?source=m3u
 #EXTINF:-1 group-title="El Salvador" radio="true",C3 Radio
 https://azuracast.myautodj.com/radio/8170/radio.mp3
+# 72FM: https://72fm.com/station/ef43f7e5-4588-450b-b943-4e50413b59c9?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio15.servidorderadio.net&size=128" group-title="El Salvador" radio="true",Radio El Salvador del Mundo
+https://radio15.servidorderadio.net:7019/stream
+# 72FM: https://72fm.com/station/bed5906c-48d1-42ae-8146-c934c350f10e?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=YSAX&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",YSAX
+https://c20.radioboss.fm:18108/stream
+# 72FM: https://72fm.com/station/7bb5aa8a-ddb3-4623-9ae2-4e190ffec32f?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128" group-title="El Salvador" radio="true",Radio DJ Internacional
+https://stream.zenolive.com/nr952x4w9s5tv
+# 72FM: https://72fm.com/station/f2cbcd7e-9623-4d68-b578-70e6d2a13ddd?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamingned.com&size=128" group-title="El Salvador" radio="true",Radio Jesús
+https://streamingned.com:7114/stream
+# 72FM: https://72fm.com/station/c32ce225-29d6-45b9-8ed3-686fe0776da9?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=La+Estaci%C3%B3n+de+la+Palabra&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",La Estación de la Palabra
+https://ssl.rockhost.com/proxy/540am?mp=/mp3_128
+# 72FM: https://72fm.com/station/ba095b15-2aae-4f73-89bd-15a27b6251a1?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Gospel+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Gospel FM
+https://ssl.rockhost.com/proxy/gospel?mp=/mp3_64
+# 72FM: https://72fm.com/station/79201232-dde2-46f4-8a8e-2e295668f519?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+El+Buen+Pastor&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio El Buen Pastor
+http://max.miradio.in:8221/stream
+# 72FM: https://72fm.com/station/97a09af0-17a4-41e6-9e66-d98740ed2447?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Estereo+Vision&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Estereo Vision
+https://server2.watahosting.com/radio/8004/radio.mp3
+# 72FM: https://72fm.com/station/747352fb-9388-4de5-a3b9-599fcf04274d?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Mix+El+Salvador&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Mix El Salvador
+https://stream.zeno.fm/0w3hgpmh6gruv
+# 72FM: https://72fm.com/station/35544c1b-2177-419b-b960-67cd141c1804?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Patriota&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Patriota
+http://centova.hostingelectrica.net:8090/index
+# 72FM: https://72fm.com/station/932e9e3d-cdd9-48b3-8078-9140860bec5a?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=106.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",106.9 FM
+http://media.dominiocreativo.com:8044/stream?type=.mp3
+# 72FM: https://72fm.com/station/04f8cbef-de64-4afb-8f55-8fc014649da3?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Der+Klassic&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Der Klassic
+https://stream.zeno.fm/026ua5cft18uv
+# 72FM: https://72fm.com/station/703f2a28-c1c3-420c-80c1-08d7d8639148?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Inolvidable&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Inolvidable
+https://stream.zeno.fm/2cs67xucna0uv
+# 72FM: https://72fm.com/station/9099007b-54ac-4402-b2e3-bee7ca937125?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=POP+98.9+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",POP 98.9 FM
+http://158.69.219.162:8024/start
+# 72FM: https://72fm.com/station/4630bc19-e408-460f-bf76-aa4113e3483b?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Punto+105&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Punto 105
+https://punto105-stream2muchgroup.radioca.st/stream
+# 72FM: https://72fm.com/station/22b8cc20-107c-478f-9684-ad19266635f9?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Clasica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Clasica
+http://streaming.mundoclasicaupa.com:8000/radioclasica
+# 72FM: https://72fm.com/station/46537a3e-32b7-484e-87bf-d6054a4e1d0c?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradiocret.net&size=128" group-title="El Salvador" radio="true",Radio Cret San Miguel
+https://radiocret.net:8100/stream
+# 72FM: https://72fm.com/station/e4267f9a-5d7a-49a5-bdb7-2bab63e009c9?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Cuscatl%C3%A1n&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Cuscatlán
+http://198.204.234.10:8298/stream.mp3
+# 72FM: https://72fm.com/station/6c78a44a-0fe2-4156-999f-b66400e8b1e6?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Fe&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Fe
+https://innovaudioradio.com/radio/8000/radio.mp3?ver=296901
+# 72FM: https://72fm.com/station/edb6b20b-3786-49ed-8435-750f17097800?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Maria
+https://dreamsiteradiocp2.com/proxy/rmelsalvador2?mp=/stream?ver=882392
+# 72FM: https://72fm.com/station/0e7ff3d3-e9aa-4b93-a0b2-0e7c2efd1cff?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Progreso+90.5+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Progreso 90.5 FM
+https://www.streamingcp.com:2000/stream/radioprogreso/
+# 72FM: https://72fm.com/station/5948ee48-0a0a-4ac7-a870-3300a2878a50?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Se%C3%B1orial&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Señorial
+https://stream.zeno.fm/7vuxks6any8uv
+# 72FM: https://72fm.com/station/81aaea11-84be-42ef-a279-9e272e06cfd9?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fjm8n.net&size=128" group-title="El Salvador" radio="true",Radio Zona 503
+https://jm8n.net:7025/
+# 72FM: https://72fm.com/station/5970e885-ae62-4231-86b5-20c0a3ef6505?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fwhmsonic.playerfullhd.com&size=128" group-title="El Salvador" radio="true",RadioCaseraSV
+https://whmsonic.playerfullhd.com/8014/stream
+# 72FM: https://72fm.com/station/5a74b2ef-3f78-45f7-ad3f-062a7e040f25?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Soyacity&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Soyacity
+https://stream.zeno.fm/nfwqbgfu9druv
+# 72FM: https://72fm.com/station/e4b61b98-024c-4d35-aea1-70ff41e7d3ef?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Teleonda&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Teleonda
+https://stream.zeno.fm/m7kv6639my8uv
+# 72FM: https://72fm.com/station/ec7fc128-0f23-4f9a-acce-aec64ce0013c?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=EURO+80%27s&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",EURO 80's
+https://stream.zeno.fm/fmrzu273ud0uv
+# 72FM: https://72fm.com/station/7d3a9710-e4ae-4172-91d8-c15f0bf16ec9?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Exa+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Exa FM
+https://exa.watahosting.com/radio/8028/radio.mp3
+# 72FM: https://72fm.com/station/17d6f92b-e2a1-45d0-836d-62f57dd0da45?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Filipenses+Radio+El+Salvador&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Filipenses Radio El Salvador
+https://stream.zeno.fm/4d8tqkhwe5zuv
+# 72FM: https://72fm.com/station/deb4f618-6f40-473c-938e-d9f2f1b8b75e?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128" group-title="El Salvador" radio="true",Merea
+https://stream.zenolive.com/5eh0tde4ud0uv.aac
+# 72FM: https://72fm.com/station/0f74357b-ae16-457b-b7c5-1415a3f64f48?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Nayo+Live%21&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Nayo Live!
+https://stream.zeno.fm/wzq0aafv3gruv
+# 72FM: https://72fm.com/station/46f6bb4a-167a-4cf3-89b3-8d29bc607cb1?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Poder+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Poder FM
+http://195.154.33.87:7530/
+# 72FM: https://72fm.com/station/5cbcb45d-b16a-477a-9c60-51f61ae6c2d7?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Adventista&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Adventista
+https://cloudstream2030.conectarhosting.com/9866/stream
+# 72FM: https://72fm.com/station/60f47dcd-4f23-4959-b645-5ef050559697?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Pachanguera&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Pachanguera
+https://stream.zeno.fm/ncem6wfvgtzuv
+# 72FM: https://72fm.com/station/bdb7f3a1-55e2-4c5b-8b48-2c2f1e2e4498?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Palabra+Que+Cambia+Refugio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Palabra Que Cambia Refugio
+https://palabraquecambiarfj-cristoviene2.radioca.st/stream
+# 72FM: https://72fm.com/station/49131261-4a34-41d1-8ae3-0b2710551243?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Parrandera&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Parrandera
+https://stream.zeno.fm/vmbseqgdhkeuv
+# 72FM: https://72fm.com/station/e815e89f-8531-46ac-83f8-6e7173627ff8?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Sivar&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Sivar
+https://stream.zeno.fm/6bc1eaczczzuv
+# 72FM: https://72fm.com/station/9f97e242-5229-428b-ab0f-cf96de0ce88d?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Variedades&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="El Salvador" radio="true",Radio Variedades
+https://stream.zeno.fm/cep63mrpu0quv

@@ -1,7 +1,7 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 14
+ stream_data: 22
  stream_data[0]: "http://onair15.xdevel.com:9248/;|Radio Don Bosco|Catholic|ENG|128|0"
  stream_data[1]: "http://drs-live-rna.gasy-internet.info:9001/;|RNA Madagascar|Various|MG|128|0"
  stream_data[2]: "http://rdj966.net:8000/rdj966.mp3|RDJ|Various|MG|128|0"
@@ -13,9 +13,17 @@ live_stream_def : .live_streams {
  stream_data[8]: "https://listen.radioking.com/radio/52108/stream/89122|Radio HIFI|Various|MG|128|0"
  stream_data[9]: "https://listen.radioking.com/radio/309053/stream/356036|Top Radio Madagascar|Top radio|MG|128|0"
  stream_data[10]: "http://onair15.xdevel.com:9248/;stream.mp3|Radio Don Bosco|Rdb|MG|128|0"
- stream_data[11]: "https://listen.tropicastradio.com/stations/3freccr11b/live.mp3|Radio RSF 109 Antanifotsy|Communautaire|MAL|128|0"
- stream_data[12]: "https://listen.tropicastradio.com/stations/gwjhbnsfzq/live.mp3|Tropicast Radio Station|Various|MAL|128|0"
+ stream_data[11]: "https://listen.tropicastradio.com/stations/gwjhbnsfzq/live.mp3|Tropicast Radio Station|Various|MAL|128|0"
+ stream_data[12]: "https://listen.tropicastradio.com/stations/3freccr11b/live.mp3|Radio RSF 109 Antanifotsy|Communautaire|MAL|128|0"
  stream_data[13]: "https://a9.asurahosting.com/listen/fiderana/radio.mp3|Fiderana Web Radio|Christian|FRE|192|0"
+ stream_data[14]: "https://listen.radioking.com/radio/62953/stream/100504|MRE webradio|Africa|FRE|128|0"
+ stream_data[15]: "https://stream.zeno.fm/p1zt1ahsks8uv|Rna Antananarivo|Africa|FRE|128|0"
+ stream_data[16]: "https://audio-joyradioafricacom.bisericilive.com/joyradioafricacom.mp3|Joy Radio Africa|Africa|FRE|192|0"
+ stream_data[17]: "https://listen.radioking.com/radio/20/stream/635|alefamusic|Africa|FRE|128|0"
+ stream_data[18]: "https://tinyurl.com/AntennaWebMadagascar|Antenna Web Antananarivo|Africa|FRE|320|0"
+ stream_data[19]: "https://listen.radioking.com/radio/3657/stream/11144|Radio Fahazavana|Africa|FRE|128|0"
+ stream_data[20]: "https://listen.radioking.com/radio/331132/stream/379453|Cevam Radio|Africa|FRE|128|0"
+ stream_data[21]: "https://emmanuel.jireh.ovh/|Emmanuel Radio|Africa|FRE|96|0"
 }
 
 }

@@ -12,14 +12,14 @@
     <streamingInternetRadio href="http://ep128server.streamr.ru:8030/ep128" />
     <!-- Радио «Комсомольская Правда» | КП Россия -->
     <streamingInternetRadio href="http://kpradio.hostingradio.ru:8000/russia.radiokp128.mp3" />
+    <!-- Anon.FM -->
+    <streamingInternetRadio href="https://icecast.anon.fm/radio" />
     <!-- Русский Рок - Russian Rock -->
     <streamingInternetRadio href="http://rock.volna.top/RusRock" />
     <!-- Nashe Radio -->
     <streamingInternetRadio href="http://nashe1.hostingradio.ru/nashe-128.mp3" />
     <!-- Радио Маяк (Radio Mayak) -->
     <streamingInternetRadio href="http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps" />
-    <!-- Anon.FM -->
-    <streamingInternetRadio href="https://icecast.anon.fm/radio" />
     <!-- Радио Шансон - Radio Shanson -->
     <streamingInternetRadio href="http://chanson.hostingradio.ru:8041/chanson256.mp3" />
     <!-- Ретро ФМ -->
@@ -30,8 +30,6 @@
     <streamingInternetRadio href="http://radio7server.streamr.ru:8040/radio7256.mp3" />
     <!-- Радио Книга -->
     <streamingInternetRadio href="http://bookradio.hostingradio.ru:8069/fm" />
-    <!-- DiscoverTranceRadio (MP3 HQ stereo 192kBit/s) -->
-    <streamingInternetRadio href="http://chicago.discovertrance.com:9214//" />
     <!-- РЕТРО ХИТ - RETRO HIT -->
     <streamingInternetRadio href="http://retro.volna.top/Retro" />
     <!-- Mixadance FM -->
@@ -62,10 +60,10 @@
     <streamingInternetRadio href="http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps" />
     <!-- Эхо online -->
     <streamingInternetRadio href="https://noasrv.caster.fm:10034/stream" />
-    <!-- Радио 'Маяк' -->
-    <streamingInternetRadio href="https://icecast-vgtrk.cdnvideo.ru/mayakfm" />
     <!-- Русское Радио -->
     <streamingInternetRadio href="https://rusradio.hostingradio.ru/rusradio128.mp3" />
+    <!-- Радио 'Маяк' -->
+    <streamingInternetRadio href="https://icecast-vgtrk.cdnvideo.ru/mayakfm" />
     <!-- Luxury Lounge - Late night, Deep sleep & Meditation -->
     <streamingInternetRadio href="http://188.40.109.122:8000/ices3" />
     <!-- Искатель -->
@@ -105,7 +103,7 @@
     <!-- Радио России (Radio Russia) -->
     <streamingInternetRadio href="http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_64kbps" />
     <!-- Synthradio -->
-    <streamingInternetRadio href="http://77.51.182.117:8005/live192" />
+    <streamingInternetRadio href="https://live.synth-radio.ru/live192" />
     <!-- Шансон Плюс -->
     <streamingInternetRadio href="http://radio.radioshansonplus.com:8000/radio" />
     <!-- ХИТ FM -->
@@ -126,8 +124,6 @@
     <streamingInternetRadio href="https://nfw.ria.ru/flv/audio.aspx?ID=68862011&amp;amp;type=mp3" />
     <!-- BFM.ru -->
     <streamingInternetRadio href="https://bfm.hostingradio.ru:9075/fm" />
-    <!-- Relax FM Nature -->
-    <streamingInternetRadio href="https://pub0101.101.ru/stream/trust/mp3/128/263" />
     <!-- Радио Культура / Radio Kultura -->
     <streamingInternetRadio href="http://icecast.vgtrk.cdnvideo.ru/kulturafm_mp3_192kbps" />
     <!-- Радио Юность -->
@@ -142,10 +138,10 @@
     <streamingInternetRadio href="http://194.58.97.117:8000/coreradio" />
     <!-- Старое радио - Музыка -->
     <streamingInternetRadio href="http://195.91.237.50:8000/music128" />
-    <!-- Радио Сити Тюмень (Radio City Tyumen) -->
-    <streamingInternetRadio href="http://online.100i6fm.ru:8000/city_mp3" />
     <!-- Ретро FM Санкт-Петербург (128 kbps, mp3) -->
     <streamingInternetRadio href="http://emgspb.hostingradio.ru/retrofmspb128.mp3" />
+    <!-- Радио Сити Тюмень (Radio City Tyumen) -->
+    <streamingInternetRadio href="http://online.100i6fm.ru:8000/city_mp3" />
     <!-- Радио Пилот Екатеринбург -->
     <streamingInternetRadio href="https://online.pilotfm.ru/pilot" />
     <!-- DNB FM -->
@@ -170,10 +166,10 @@
     <streamingInternetRadio href="http://soyuzfm.su:8100//soyuzfm-320.mp3?1702169748633" />
     <!-- Калина Красная -->
     <streamingInternetRadio href="http://icecast-studio21.cdnvideo.ru/KalynaK_1a" />
-    <!-- Пи FM -->
-    <streamingInternetRadio href="http://cdn.pifm.ru/mp3" />
     <!-- ROCK FM,HEAVY -->
     <streamingInternetRadio href="http://jfm1.hostingradio.ru:14536/metal.mp3" />
+    <!-- Пи FM -->
+    <streamingInternetRadio href="http://cdn.pifm.ru/mp3" />
     <!-- Говорит Москва -->
     <streamingInternetRadio href="https://media.govoritmoskva.ru/radio/ru64.mp3" />
     <!-- Милицейская волна НН -->
@@ -182,16 +178,16 @@
     <streamingInternetRadio href="https://icecast-rian.cdnvideo.ru/voicerus" />
     <!-- ROCK FM, 80s -->
     <streamingInternetRadio href="http://jfm1.hostingradio.ru:14536/rock80.mp3" />
-    <!-- РАДИО КАФЕ - Radio CAFE -->
-    <streamingInternetRadio href="http://cafe.volna.top/Cafe" />
     <!-- Ретро Хит -->
     <streamingInternetRadio href="https://retro.volna.top/Retro" />
+    <!-- РАДИО КАФЕ - Radio CAFE -->
+    <streamingInternetRadio href="http://cafe.volna.top/Cafe" />
     <!-- Radio Jazz 89.1 FM -->
     <streamingInternetRadio href="http://main.hostingradio.ru/jazz-128.mp3" />
-    <!-- Remix FM -->
-    <streamingInternetRadio href="http://air4.amgradio.ru/RemixFM" />
     <!-- ДЕТСКОЕ РАДИО [DETSKOE RADIO BABY FM -->
     <streamingInternetRadio href="http://a5.radioheart.ru:8012/nonstop" />
+    <!-- Remix FM -->
+    <streamingInternetRadio href="http://air4.amgradio.ru/RemixFM" />
     <!-- Luxury Lounge - Chillwave & Retrowave -->
     <streamingInternetRadio href="http://188.40.109.122:8000/ices2" />
     <!-- BigTunesRadio - Trance -->
@@ -200,4 +196,8 @@
     <streamingInternetRadio href="http://listen13.vdfm.ru:8000/dacha" />
     <!-- Radio Record HQ -->
     <streamingInternetRadio href="https://air.unmixed.ru/record320" />
+    <!-- Бизнес ФМ Санкт-Петербург 107.4 FM -->
+    <streamingInternetRadio href="http://bfmreg.hostingradio.ru/spb.bfm128.mp3" />
+    <!-- 101 ru enigmatic -->
+    <streamingInternetRadio href="https://101.ru:8143/?date=201405&amp;hash=1979c180fe0ba452a76f00d8a0f0c452&amp;start=209" />
 </streamingInternetRadios>

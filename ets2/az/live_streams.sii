@@ -1,7 +1,7 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 31
+ stream_data: 35
  stream_data[0]: "http://s39.myradiostream.com/5458/listen.mp3|Araz fm 103.3|Various|AZ|128|0"
  stream_data[1]: "http://94.20.74.206:4448/stream1|Asan Radio|Various|AZE|112|0"
  stream_data[2]: "http://radio.autoliferadio.com:8090/radio|AutoLife Radio Azerbaijan|Pop|AZE|192|0"
@@ -25,14 +25,18 @@ live_stream_def : .live_streams {
  stream_data[20]: "https://live.dinle.az/dalgafm|Dalga fm 92.5|Folk|AZE|128|0"
  stream_data[21]: "http://icecast.livetv.az/mediajazz|Media fm jazz|Jazz fusion|AZ|128|0"
  stream_data[22]: "https://a9.asurahosting.com/listen/bakujazzredio/radio.mp3|Baku Jazz Radio|Various|AZ|192|0"
- stream_data[23]: "http://icecast.livetv.az/mediamugam|Media FM Mugam|Folk/ethno/national|AZE|128|0"
- stream_data[24]: "http://icecast.livetv.az/mediarelax|Media FM Relax|Chill-out|ENG|128|0"
- stream_data[25]: "https://audiostr.atv.az/106.3fm|106.3 fm.az|Folk|AZE|192|0"
- stream_data[26]: "https://icecast.livetv.az/mediafm|Media FM Classic|Classical|AZE|192|0"
+ stream_data[23]: "https://icecast.livetv.az/mediafm|Media FM Classic|Classical|AZE|192|0"
+ stream_data[24]: "http://icecast.livetv.az/mediamugam|Media FM Mugam|Folk/ethno/national|AZE|128|0"
+ stream_data[25]: "http://icecast.livetv.az/mediarelax|Media FM Relax|Chill-out|ENG|128|0"
+ stream_data[26]: "https://audiostr.atv.az/106.3fm|106.3 fm.az|Folk|AZE|192|0"
  stream_data[27]: "https://stream.bakuradioalliance.az/retrofm|Baku Retro FM|Retro|AZE|192|0"
  stream_data[28]: "https://stream.bakuradioalliance.az/hitfm|Baku Hit FM|Hits|AZE|192|0"
- stream_data[29]: "https://stream.surfernetwork.com/rxzd8t0l1ivvv|Radio Space 104FM|Pop|AZE|128|0"
- stream_data[30]: "https://audiostr.atv.az/106fm|106fm|Pop|AZE|128|0"
+ stream_data[29]: "https://stream.radiojar.com/s90a46bpn3quv|Azadliq Radiosu - Radio Liberty|Azerbaijan|AZE|128|0"
+ stream_data[30]: "https://stream.surfernetwork.com/rxzd8t0l1ivvv|Radio Space 104FM|Pop|AZE|128|0"
+ stream_data[31]: "https://audiostr.atv.az/106fm|106fm|Pop|AZE|128|0"
+ stream_data[32]: "https://s40.myradiostream.com/22546/listen.mp3|Xezer 103 Fm|Azerbaijan|AZE|160|0"
+ stream_data[33]: "https://listen.radioking.com/radio/103396/stream/142219|yalnizfm.com|Azerbaijan|AZE|128|0"
+ stream_data[34]: "https://icecast.livetv.az/yusif|Radio YSF|Azerbaijan|AZE|128|0"
 }
 
 }

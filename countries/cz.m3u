@@ -163,12 +163,12 @@ https://stream-43.zeno.fm/90fvpb27u18uv?zs=vRvgZYxuSUWsgBGCbKMLnA
 # 72FM: https://72fm.com/station/962b436c-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio Proglas
 http://icecast2.play.cz/proglas128
-# 72FM: https://72fm.com/station/86ade1ec-0b06-4ede-97a1-04ab18299265?source=m3u
-#EXTINF:-1 tvg-logo="https://www.netroliferadio.cz/files/resize/128/128/netro-favicon-top-0.png" group-title="Czechia" radio="true",Netro Life Radio 100,8 FM
-https://icecast9.play.cz/netro-life-radio.mp3
 # 72FM: https://72fm.com/station/281c9866-2b6d-47ed-840e-49055f6d94c8?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Rádio Jih
 http://icecast6.play.cz/jih128.mp3
+# 72FM: https://72fm.com/station/86ade1ec-0b06-4ede-97a1-04ab18299265?source=m3u
+#EXTINF:-1 tvg-logo="https://www.netroliferadio.cz/files/resize/128/128/netro-favicon-top-0.png" group-title="Czechia" radio="true",Netro Life Radio 100,8 FM
+https://icecast9.play.cz/netro-life-radio.mp3
 # 72FM: https://72fm.com/station/96398566-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Hitrádio City Brno
 http://ice.abradio.cz/magicbrno128.mp3
@@ -208,27 +208,27 @@ http://ice.actve.net/web-pg-pohadky
 # 72FM: https://72fm.com/station/961dc5c0-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Hitrádio Vysočina
 http://ice5.abradio.cz/hitvysocina128.mp3
-# 72FM: https://72fm.com/station/7feb3c60-f5b5-4796-8c4c-a0acd40d4895?source=m3u
-#EXTINF:-1 tvg-logo="https://m.actve.net/e2/favicon/apple-touch-icon.png" group-title="Czechia" radio="true",Evropa2 Youradio Flashbacky
-https://ice.actve.net/web-e2-flashback
 # 72FM: https://72fm.com/station/626c8105-6388-4a20-aaa6-c6fe02c44a32?source=m3u
 #EXTINF:-1 tvg-logo="https://www.countryradio.cz/assets/favicon/apple-touch-icon.png" group-title="Czechia" radio="true",County
 http://icecast4.play.cz/country128.mp3
+# 72FM: https://72fm.com/station/7feb3c60-f5b5-4796-8c4c-a0acd40d4895?source=m3u
+#EXTINF:-1 tvg-logo="https://m.actve.net/e2/favicon/apple-touch-icon.png" group-title="Czechia" radio="true",Evropa2 Youradio Flashbacky
+https://ice.actve.net/web-e2-flashback
 # 72FM: https://72fm.com/station/961f0c9d-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 tvg-logo="https://wave.rozhlas.cz/sites/default/files/favicon_wave.ico" group-title="Czechia" radio="true",ČRo Radio Wave
 http://amp.cesnet.cz:8000/cro-radio-wave-256.ogg
 # 72FM: https://72fm.com/station/a097a164-e995-4925-83ec-823392dbfd98?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radio1.cz/favicon.ico" group-title="Czechia" radio="true",RADIO1
-http://icecast2.play.cz/radio1-192.mp3
-# 72FM: https://72fm.com/station/37f9c6db-a491-4893-a1b8-dcf22e73a0c1?source=m3u
-#EXTINF:-1 tvg-logo="https://www.shadowbox.cz/css/site/btn/radio_shadowbox.png" group-title="Czechia" radio="true",Rádio DNB TV
-https://ice3.abradio.cz/shadowbox128.mp3
+http://icecast2.play.cz/radio1-64.mp3
 # 72FM: https://72fm.com/station/fc58b020-2d65-11ea-aa0c-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Signál Rádio Brno
 http://icecast6.play.cz/signal-brno128.mp3
 # 72FM: https://72fm.com/station/961ed5ff-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Kiss Publikum
 http://icecast1.play.cz:8000/kisspublikum128aac
+# 72FM: https://72fm.com/station/37f9c6db-a491-4893-a1b8-dcf22e73a0c1?source=m3u
+#EXTINF:-1 tvg-logo="https://www.shadowbox.cz/css/site/btn/radio_shadowbox.png" group-title="Czechia" radio="true",Rádio DNB TV
+https://ice3.abradio.cz/shadowbox128.mp3
 # 72FM: https://72fm.com/station/9991af65-746a-4a1c-a61f-51e5eb19e0a7?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",We House Radio (AAC+ High)
 https://stream.zunradio.cz/zun1.aac
@@ -259,12 +259,12 @@ http://icecast8.play.cz/skyrock128.mp3
 # 72FM: https://72fm.com/station/8cdf37a5-303a-4f50-8395-623466abdacb?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio SPIN 96.2 FM
 http://icecast-u2.play.cz:8000/spin128.mp3
-# 72FM: https://72fm.com/station/9eb9bcda-d929-11e9-a861-52543be04c81?source=m3u
-#EXTINF:-1 tvg-logo="https://www.pigy.cz/wp-content/uploads/2021/05/cropped-android-chrome-384x384-1-139x139.png" group-title="Czechia" radio="true",Pigy.cz – Písničky z pohádek
-http://ice.actve.net/web-pg-pisnicky
 # 72FM: https://72fm.com/station/309a02c6-8c06-474d-94db-8b2845f7c909?source=m3u
 #EXTINF:-1 tvg-logo="https://d-dur.rozhlas.cz/sites/default/files/favicon_d-dur.ico" group-title="Czechia" radio="true",ČRo D-dur HD
 http://amp.cesnet.cz:8000/cro-d-dur-256.ogg
+# 72FM: https://72fm.com/station/9eb9bcda-d929-11e9-a861-52543be04c81?source=m3u
+#EXTINF:-1 tvg-logo="https://www.pigy.cz/wp-content/uploads/2021/05/cropped-android-chrome-384x384-1-139x139.png" group-title="Czechia" radio="true",Pigy.cz – Písničky z pohádek
+http://ice.actve.net/web-pg-pisnicky
 # 72FM: https://72fm.com/station/961edb13-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Kiss Delta
 http://icecast1.play.cz:8000/kissdelta192.mp3
@@ -280,42 +280,42 @@ http://radio.clickandcountry.cz:8000/clickandcountry.mp3
 # 72FM: https://72fm.com/station/146fc49c-d0eb-4fbb-bc4f-79a772c769e2?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",RadioParty.pl
 https://s2.radioparty.pl:8015/stream
-# 72FM: https://72fm.com/station/fbc0f7d3-49e6-4dbb-b768-c4a4318be7ee?source=m3u
-#EXTINF:-1 tvg-logo="https://ru.krymr.com/content/responsive/rfe/img/webapp/ico-128x128.png" group-title="Czechia" radio="true",Крым Реалии (rus, ukr) (official stream)
-https://stream.radiojar.com/wm9sntcpn3quv
 # 72FM: https://72fm.com/station/75d183c0-73b1-4f9e-a305-a429064f7ca4?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radiobeat.cz/img/logo@2x.png" group-title="Czechia" radio="true",RADIO BEAT
 http://icecast1.play.cz/beat64.mp3
+# 72FM: https://72fm.com/station/fbc0f7d3-49e6-4dbb-b768-c4a4318be7ee?source=m3u
+#EXTINF:-1 tvg-logo="https://ru.krymr.com/content/responsive/rfe/img/webapp/ico-128x128.png" group-title="Czechia" radio="true",Крым Реалии (rus, ukr) (official stream)
+https://stream.radiojar.com/wm9sntcpn3quv
 # 72FM: https://72fm.com/station/964f22ad-0601-11e8-ae97-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio Praha
 http://icecast2.play.cz/cro7-128.mp3
 # 72FM: https://72fm.com/station/4740ae67-9381-4846-8fba-8aaf5707d889?source=m3u
 #EXTINF:-1 tvg-logo="https://radia.cz/favicon.ico" group-title="Czechia" radio="true",Hitrádio PopRock
 https://ice.abradio.cz/hitpoprock128.mp3
-# 72FM: https://72fm.com/station/ccc6b59f-e9bb-4373-9f29-eeecf4c98342?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Rádio MB
-http://icecast3.play.cz/radiomb.mp3
 # 72FM: https://72fm.com/station/3107a066-eebd-4dcf-834c-eaa3ab106354?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Rádio Blaník Oldies
 https://ice.radia.cz/oldiesradio128.mp3
-# 72FM: https://72fm.com/station/7c169c79-1cd9-40c5-a74f-fa91a467dccd?source=m3u
-#EXTINF:-1 tvg-logo="https://www.danceradio.cz/favicons/apple-touch-icon.png" group-title="Czechia" radio="true",Dance rádio cz
-https://ice.actve.net/dance-radio128.mp3
-# 72FM: https://72fm.com/station/bfed09a5-8ea4-45f9-916f-e3e5b8f6e4b4?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radio1.cz/favicon.ico" group-title="Czechia" radio="true",Rádio 1
-http://icecast6.play.cz/radio1-128.mp3
+# 72FM: https://72fm.com/station/ccc6b59f-e9bb-4373-9f29-eeecf4c98342?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Rádio MB
+http://icecast3.play.cz/radiomb.mp3
 # 72FM: https://72fm.com/station/72e15a70-d929-11e9-a861-52543be04c81?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Pigy.cz – Disko Trysko
 http://ice.actve.net/web-pg-disko
+# 72FM: https://72fm.com/station/bfed09a5-8ea4-45f9-916f-e3e5b8f6e4b4?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radio1.cz/favicon.ico" group-title="Czechia" radio="true",Rádio 1
+http://icecast6.play.cz/radio1-128.mp3
+# 72FM: https://72fm.com/station/7c169c79-1cd9-40c5-a74f-fa91a467dccd?source=m3u
+#EXTINF:-1 tvg-logo="https://www.danceradio.cz/favicons/apple-touch-icon.png" group-title="Czechia" radio="true",Dance rádio cz
+https://ice.actve.net/dance-radio128.mp3
 # 72FM: https://72fm.com/station/c1555df0-3fe9-49cb-b2f4-9e3c7c46d4c2?source=m3u
 #EXTINF:-1 tvg-logo="https://www.freshradio.cz/favicon.ico" group-title="Czechia" radio="true",Fresh radio 103.6
 https://icecast.beatzone.cz/radio/8000/128.mp3
-# 72FM: https://72fm.com/station/960ed031-0601-11e8-ae97-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Expresradio
-http://icecast5.play.cz:8000/expres128mp3
 # 72FM: https://72fm.com/station/be44d41e-f9c0-410a-89c2-a5d631377817?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio Ostravan
 http://icecast9.play.cz/radio-ostravan-256.mp3
+# 72FM: https://72fm.com/station/960ed031-0601-11e8-ae97-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Expresradio
+http://icecast5.play.cz:8000/expres128mp3
 # 72FM: https://72fm.com/station/5275df88-4198-4524-acf3-abc564737131?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio Krokodyl
 http://icecast-u2.play.cz:8000/krokodyl128.mp3
@@ -328,12 +328,12 @@ http://ice.actve.net/web-f1-legendy
 # 72FM: https://72fm.com/station/56359e3e-8447-4c27-a577-60d54a8e9b39?source=m3u
 #EXTINF:-1 tvg-logo="https://ostrava.rozhlas.cz/favicon.ico" group-title="Czechia" radio="true",ČRo Ostrava
 https://rozhlas.stream/ostrava_high.aac
-# 72FM: https://72fm.com/station/6f54eb2a-7fc1-4837-b25b-ded903ec4dbe?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radio.net/images/broadcasts/9a/fa/12747/2/c300.png" group-title="Czechia" radio="true",Hitrádio Černá Hora
-https://ice.abradio.cz/cernahora64.mp3
 # 72FM: https://72fm.com/station/00a169e2-99be-4eb5-88f6-e32960718882?source=m3u
 #EXTINF:-1 tvg-logo="https://radiofolk.cz/wp-content/uploads/2022/01/cropped-logo-folk-mensi-1.jpg" group-title="Czechia" radio="true",Rádio folk Czech
 http://mp3stream2.abradio.cz:8000/folk320.mp3
+# 72FM: https://72fm.com/station/6f54eb2a-7fc1-4837-b25b-ded903ec4dbe?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radio.net/images/broadcasts/9a/fa/12747/2/c300.png" group-title="Czechia" radio="true",Hitrádio Černá Hora
+https://ice.abradio.cz/cernahora64.mp3
 # 72FM: https://72fm.com/station/2577a021-2392-4baa-8f6c-bcdefeab7957?source=m3u
 #EXTINF:-1 tvg-logo="https://naladit.radiocimbalka.cz/favicon/favicon-96x96.png" group-title="Czechia" radio="true",Radio JIH Cimbalka
 http://icecast6.play.cz/jihcimbalka128.mp3
@@ -343,12 +343,12 @@ http://amp.cesnet.cz:8000/cro-d-dur.flac
 # 72FM: https://72fm.com/station/c47820b3-e0ec-49f6-b51b-d88b604e1d2b?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",WeHouseRadio
 https://stream.zunradio.cz/zun2.aac
-# 72FM: https://72fm.com/station/4ee5a87d-e445-4ce2-8cad-da534e8be10b?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Phonk Nation Radio
-https://radio.mxnticek.eu/listen/phonk/128.mp3
 # 72FM: https://72fm.com/station/613525ac-8afa-4e94-beec-ae5cf6c7034e?source=m3u
 #EXTINF:-1 tvg-logo="https://freerave.cz/imgz/favicon32.png" group-title="Czechia" radio="true",FREERAVE.CZ
 http://164.68.122.137:8061/
+# 72FM: https://72fm.com/station/4ee5a87d-e445-4ce2-8cad-da534e8be10b?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Phonk Nation Radio
+https://radio.mxnticek.eu/listen/phonk/128.mp3
 # 72FM: https://72fm.com/station/d28e2fc3-2b9e-4a56-a34c-ef139a9dffce?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Rádio Diana – Retro Club
 https://westradio.cz/radio/8000/radio.mp3
@@ -364,18 +364,18 @@ http://185.47.222.75:8750/
 # 72FM: https://72fm.com/station/6e24e63f-a100-4df7-bc25-bc9fa327ac07?source=m3u
 #EXTINF:-1 tvg-logo="https://jazz.rozhlas.cz/favicon.ico" group-title="Czechia" radio="true",Cesky Rozhlas Jazz
 https://rozhlas.stream/jazz_high.aac
-# 72FM: https://72fm.com/station/c9b32b22-7823-11e9-aa30-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",WebRadio Epigon
-http://ice3.abradio.cz/epigon128.mp3
 # 72FM: https://72fm.com/station/298bbb68-fb2b-43b4-b476-94a482458bbc?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Rádio Nostalgie
 https://icecast3.play.cz/radio-nostalgie128.mp3
-# 72FM: https://72fm.com/station/55e08718-a4de-49c3-958a-e8a8f4de21f6?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Čro Vltava Flac
-https://amp.cesnet.cz:8443/cro3.flac
+# 72FM: https://72fm.com/station/c9b32b22-7823-11e9-aa30-52543be04c81?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",WebRadio Epigon
+http://ice3.abradio.cz/epigon128.mp3
 # 72FM: https://72fm.com/station/578a673c-52d4-46bb-94e8-42b4469b55da?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio Prostor
 https://bcast.spmmedia.cz/prostor-mp3
+# 72FM: https://72fm.com/station/55e08718-a4de-49c3-958a-e8a8f4de21f6?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Čro Vltava Flac
+https://amp.cesnet.cz:8443/cro3.flac
 # 72FM: https://72fm.com/station/3963a7f3-d1cc-4fe1-831b-36499ca21b6f?source=m3u
 #EXTINF:-1 tvg-logo="https://api.play.cz/static/radio_logo/t200/crowave.png" group-title="Czechia" radio="true",ČRo Wave
 https://rozhlas.stream/wave_mp3_256.mp3
@@ -399,7 +399,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2.mp3
 https://playerservices.streamtheworld.com/api/livestream-redirect/EVROPA2AAC.aac
 # 72FM: https://72fm.com/station/10dc2cfb-5938-4336-bfa8-51231ad5e5b1?source=m3u
 #EXTINF:-1 tvg-logo="https://hitradiocity.cz/design/favicons/apple-icon-120x120.png" group-title="Czechia" radio="true",Hitrádio City 93.7 FM
-http://25443.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
+http://25503.live.streamtheworld.com:3690/HITRADIO_CITY_PRAHA_SC
 # 72FM: https://72fm.com/station/5f8ff326-922f-445d-a544-7e73d946da55?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio Sázava
 http://sc.ipip.cz:8224/;stream
@@ -415,12 +415,12 @@ http://ice.abradio.cz:8000/fmplus64.aac
 # 72FM: https://72fm.com/station/8214fbd9-51be-4222-b9a6-47aa0c6c71a0?source=m3u
 #EXTINF:-1 tvg-logo="https://casrock.cz/wp-content/themes/frontheme/assets/img/favicon/apple-touch-icon-120x120.png?v002=" group-title="Czechia" radio="true",Radio Cas Rock
 http://icecast6.play.cz/casrock128.mp3
-# 72FM: https://72fm.com/station/245b213b-e8c1-496b-a963-450286f216f8?source=m3u
-#EXTINF:-1 tvg-logo="https://retromusic.cz/wp-content/themes/swanxy/assets/images/favicon/favicon-32x32.png" group-title="Czechia" radio="true",Retro Music TV
-http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8
 # 72FM: https://72fm.com/station/3321ebec-e7f8-46bc-bf47-3a4de512ecf1?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Óčko Star
 https://ocko-live-dash.ssl.cdn.cra.cz/cra_live2/ocko_gold.stream.1.smil/playlist.m3u8
+# 72FM: https://72fm.com/station/245b213b-e8c1-496b-a963-450286f216f8?source=m3u
+#EXTINF:-1 tvg-logo="https://retromusic.cz/wp-content/themes/swanxy/assets/images/favicon/favicon-32x32.png" group-title="Czechia" radio="true",Retro Music TV
+http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w627639048.m3u8
 # 72FM: https://72fm.com/station/4b42896a-5fd7-4f9a-bc35-32d93ef650e3?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Rádio 7
 http://icecast8.play.cz/radio7-128.mp3
@@ -439,24 +439,24 @@ https://backend.fedstrapradio.com:8000/radio.mp3
 # 72FM: https://72fm.com/station/eb2c518f-2279-45df-beba-ce5293897479?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Óčko Expres
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist/cze/live_lq.m3u8
-# 72FM: https://72fm.com/station/9d87a8ad-edfc-41b3-9ca8-ad2bca01208c?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Radio Wave
-http://rozhlas.stream/wave_mp3_256.mp3
 # 72FM: https://72fm.com/station/1c2591b7-7f69-4144-a366-8e4c87f947a1?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio Helax
 http://ice.abradio.cz:8000/helax128.mp3?type=.mp3/;stream.mp3
-# 72FM: https://72fm.com/station/de4f53b1-3a55-447d-b3e8-29b9f09833a4?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",ČRo Olomouc
-https://rozhlas.stream/olomouc_low.aac
-# 72FM: https://72fm.com/station/a3566686-dace-4de3-9e62-67f1e56ec886?source=m3u
-#EXTINF:-1 tvg-logo="https://radia.cz/favicon.ico" group-title="Czechia" radio="true",COOP TIP Radio
-http://mp3stream4.abradio.cz:8000/coop128.mp3
-# 72FM: https://72fm.com/station/e843dbaf-4021-4594-ba0d-c3e85024954c?source=m3u
-#EXTINF:-1 tvg-logo="https://www.proglas.cz/res/images/og-default.png" group-title="Czechia" radio="true",Radio Proglas
-http://icecast1.play.cz/proglas96aac
+# 72FM: https://72fm.com/station/9d87a8ad-edfc-41b3-9ca8-ad2bca01208c?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio Wave
+http://rozhlas.stream/wave_mp3_256.mp3
 # 72FM: https://72fm.com/station/4a84dbc3-3203-4ef4-b5b6-4babd9ce4ae8?source=m3u
 #EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/95db039bf174984aa88b002e45148ee1603fce6d.svg" group-title="Czechia" radio="true",Rádio Koleda
 https://ice3.radia.cz/koleda_64.aac
+# 72FM: https://72fm.com/station/a3566686-dace-4de3-9e62-67f1e56ec886?source=m3u
+#EXTINF:-1 tvg-logo="https://radia.cz/favicon.ico" group-title="Czechia" radio="true",COOP TIP Radio
+http://mp3stream4.abradio.cz:8000/coop128.mp3
+# 72FM: https://72fm.com/station/de4f53b1-3a55-447d-b3e8-29b9f09833a4?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",ČRo Olomouc
+https://rozhlas.stream/olomouc_low.aac
+# 72FM: https://72fm.com/station/e843dbaf-4021-4594-ba0d-c3e85024954c?source=m3u
+#EXTINF:-1 tvg-logo="https://www.proglas.cz/res/images/og-default.png" group-title="Czechia" radio="true",Radio Proglas
+http://icecast1.play.cz/proglas96aac
 # 72FM: https://72fm.com/station/f84d4751-53b7-4a05-b838-5923740429aa?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",ELLIS
 http://stream.laut.fm/ellis
@@ -466,12 +466,12 @@ http://icecast7.play.cz/relax128.mp3
 # 72FM: https://72fm.com/station/811e935c-fc92-4a70-9eb8-f215059d446d?source=m3u
 #EXTINF:-1 tvg-logo="https://hitradiocontact.cz/design/favicons/apple-icon-120x120.png" group-title="Czechia" radio="true",Hitrádio Contact
 https://ice3.abradio.cz/hitradiocontact128.mp3
-# 72FM: https://72fm.com/station/04602093-2633-4f1a-9e22-c0007e9436af?source=m3u
-#EXTINF:-1 tvg-logo="https://wave.rozhlas.cz/sites/default/files/favicon_wave.ico" group-title="Czechia" radio="true",ČRo Wave
-https://rozhlas.stream/wave_mp3_128.mp3
 # 72FM: https://72fm.com/station/64059b8b-db39-4414-8f0c-fec635744cfc?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Óčko
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8
+# 72FM: https://72fm.com/station/04602093-2633-4f1a-9e22-c0007e9436af?source=m3u
+#EXTINF:-1 tvg-logo="https://wave.rozhlas.cz/sites/default/files/favicon_wave.ico" group-title="Czechia" radio="true",ČRo Wave
+https://rozhlas.stream/wave_mp3_128.mp3
 # 72FM: https://72fm.com/station/720e5547-8a01-4f5c-a404-e53dcc8a9c3c?source=m3u
 #EXTINF:-1 tvg-logo="https://radia.cz/favicon.ico" group-title="Czechia" radio="true",COOP TIP Radio
 http://ice4.abradio.cz/coop128.mp3
@@ -481,12 +481,12 @@ https://stream.sepia.sk/ceskyimpuls128.mp3
 # 72FM: https://72fm.com/station/48b6108e-3cf5-4985-843f-25a5380a494a?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio Beat 128 MP3
 http://icecast2.play.cz/radiobeat128.mp3
-# 72FM: https://72fm.com/station/29ff758e-ef10-48c8-af38-e50062301f37?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Radia.cz - Birds
-https://ice2.radia.cz/relax-morning-birds64.aac
 # 72FM: https://72fm.com/station/b371f892-5d45-413c-bd65-d6143c1245b5?source=m3u
 #EXTINF:-1 tvg-logo="https://www.mujrozhlas.cz/themes/mr_frontend/img/favicons/apple-touch-icon.png" group-title="Czechia" radio="true",CRo Vysocina
 https://rozhlas.stream/vysocina_high.aac
+# 72FM: https://72fm.com/station/29ff758e-ef10-48c8-af38-e50062301f37?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radia.cz - Birds
+https://ice2.radia.cz/relax-morning-birds64.aac
 # 72FM: https://72fm.com/station/27e1f1e4-7857-4ddf-bbb8-0604234c08e4?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Rádio Energic
 https://icecast9.play.cz/energic.mp3
@@ -496,117 +496,126 @@ http://amp.cesnet.cz:8000/cro-radio-junior-256.ogg
 # 72FM: https://72fm.com/station/573c39a8-734d-476c-8f64-df296527dd58?source=m3u
 #EXTINF:-1 tvg-logo="https://english.radio.cz/sites/all/themes/custom/e7/apple-touch-icon-precomposed-144x144.png" group-title="Czechia" radio="true",Radio Prague International
 https://rozhlas.stream/radio_prague_int_high.aac
-# 72FM: https://72fm.com/station/40b1f7b6-93da-4187-9f4b-76b1a9ba8f1c?source=m3u
-#EXTINF:-1 tvg-logo="https://api.play.cz/static/radio_logo/t200/seejay-radio.png" group-title="Czechia" radio="true",SeeJay Radio
-http://icecast6.play.cz/seejay128.mp3
 # 72FM: https://72fm.com/station/90762bd0-8a7f-4015-b00a-111c305699b2?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Rádio Dechovka 256 kbps
 http://37.46.208.57:8000/stream_cra_256.mp3
+# 72FM: https://72fm.com/station/40b1f7b6-93da-4187-9f4b-76b1a9ba8f1c?source=m3u
+#EXTINF:-1 tvg-logo="https://api.play.cz/static/radio_logo/t200/seejay-radio.png" group-title="Czechia" radio="true",SeeJay Radio
+http://icecast6.play.cz/seejay128.mp3
+# 72FM: https://72fm.com/station/65beccff-268e-401e-8dda-d8147a398c5a?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio Otava
+https://radiootava.trefcon.cz:8889/radio.mp3
 # 72FM: https://72fm.com/station/4bd6e6c3-6284-4a83-9d30-edbc7666265f?source=m3u
 #EXTINF:-1 tvg-logo="https://radiosazava.cz/porady/sazava_logo_vlnka.png" group-title="Czechia" radio="true",Rádio Sázava
 https://icecast8.play.cz/sazava192.mp3
 # 72FM: https://72fm.com/station/917790a4-3209-4d61-84b7-b2356ae78b61?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",ČRo Plus
 https://rozhlas.stream/plus_low.aac
-# 72FM: https://72fm.com/station/65beccff-268e-401e-8dda-d8147a398c5a?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Radio Otava
-https://radiootava.trefcon.cz:8889/radio.mp3
-# 72FM: https://72fm.com/station/c34f97eb-de1b-4164-9344-b9f0a4f9ac91?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",COLOR Music Radio
-https://icecast8.play.cz/color128.mp3
 # 72FM: https://72fm.com/station/1fa537a5-d0af-48b6-b2ed-bbbca5d238f5?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",ZUN rádio
 https://icecast9.play.cz/zun48.aac
+# 72FM: https://72fm.com/station/c34f97eb-de1b-4164-9344-b9f0a4f9ac91?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",COLOR Music Radio
+https://icecast8.play.cz/color128.mp3
+# 72FM: https://72fm.com/station/33d5e36b-7301-494c-b022-d7f3a304f72b?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Free Rádio 107,0 FM Brno
+http://icecast8.play.cz/freeradio128.mp3
 # 72FM: https://72fm.com/station/2111400a-69b3-4302-bee9-a80460b57bfd?source=m3u
 #EXTINF:-1 tvg-logo="https://radiofolk.cz/wp-content/uploads/2022/01/cropped-logo-folk-mensi-1.jpg" group-title="Czechia" radio="true",Radio Folk
 https://ice2.abradio.cz/folk64a.aac
 # 72FM: https://72fm.com/station/b74ae42b-9648-4caa-9a95-bd175294d0af?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",ČRO Radiožurnál sport AdHoc stream 2
 https://rozhlas.stream/radiozurnal_sport_adhoc_2_high.mp3
-# 72FM: https://72fm.com/station/380525e0-e2bb-4419-98ee-fc21c83f45c5?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",čro Radiožurnál Sport AdHoc stream 1
-https://rozhlas.stream/radiozurnal_sport_adhoc_1_high.mp3
-# 72FM: https://72fm.com/station/d20f94a0-4f9c-4a71-8957-bd1216e8e9c6?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",ČRO Radiožurnál sport Adhoc stream 2
-http://rozhlas.stream/radiozurnal_sport_adhoc_2_high.mp3
-# 72FM: https://72fm.com/station/33d5e36b-7301-494c-b022-d7f3a304f72b?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Free Rádio 107,0 FM Brno
-http://icecast8.play.cz/freeradio128.mp3
 # 72FM: https://72fm.com/station/638c4a10-d179-46d5-86bc-d8cb1f35013f?source=m3u
 #EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/9d6a0554f2f3fb7891748805e83c6030f5177074.svg" group-title="Czechia" radio="true",Hitrádio Osmdesátka
 https://27753.live.streamtheworld.com/HITRADIO_OSMDESATKA.aac
-# 72FM: https://72fm.com/station/ddaead89-3868-4d31-8934-29f254f198a1?source=m3u
-#EXTINF:-1 tvg-logo="https://slagr-radio.cz/logo-pisnicka.webp" group-title="Czechia" radio="true",Rádio Písnička
-https://stream.slagr-radio.cz/pisnicka
+# 72FM: https://72fm.com/station/d20f94a0-4f9c-4a71-8957-bd1216e8e9c6?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",ČRO Radiožurnál sport Adhoc stream 2
+http://rozhlas.stream/radiozurnal_sport_adhoc_2_high.mp3
+# 72FM: https://72fm.com/station/380525e0-e2bb-4419-98ee-fc21c83f45c5?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",čro Radiožurnál Sport AdHoc stream 1
+https://rozhlas.stream/radiozurnal_sport_adhoc_1_high.mp3
 # 72FM: https://72fm.com/station/033a539d-41b8-433c-908a-e74edbab1d91?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Rádio Samson
 https://icecast2.play.cz/samsonfm128aac
-# 72FM: https://72fm.com/station/d5b6be0e-7d96-4ac7-b310-2ef5bfcafd47?source=m3u
-#EXTINF:-1 tvg-logo="https://jc1.cz/templates/jc12_2022_v2/favicon.ico" group-title="Czechia" radio="true",JČ1 - Televize jižní Čechy
-https://stream.jc1.cz/hls/jc1.m3u8
-# 72FM: https://72fm.com/station/7f727b20-8a77-4978-8bec-b5101a1867cc?source=m3u
-#EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/c74730db0152b88c98e2e7d26dae3ab823128cf8.svg" group-title="Czechia" radio="true",Hitradio Zlín
-https://ice.radia.cz/radiozlin128.mp3
-# 72FM: https://72fm.com/station/a0c12bdc-290e-4121-b6f6-933dd1a24bac?source=m3u
-#EXTINF:-1 tvg-logo="https://worldradio.eu/wp-content/uploads/2023/11/worldradio_lopta_112.png" group-title="Czechia" radio="true",WorldRadio
-https://worldradio100.radioca.st/stream
+# 72FM: https://72fm.com/station/ddaead89-3868-4d31-8934-29f254f198a1?source=m3u
+#EXTINF:-1 tvg-logo="https://slagr-radio.cz/logo-pisnicka.webp" group-title="Czechia" radio="true",Rádio Písnička
+https://stream.slagr-radio.cz/pisnicka
 # 72FM: https://72fm.com/station/d16b9c34-86c0-4a5f-bce2-d981d1aeb56b?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Čro3 Vltava
 http://amp.cesnet.cz:8000/cro3-256.ogg
-# 72FM: https://72fm.com/station/60df337a-fd2d-435e-83ef-8cf6ae395779?source=m3u
-#EXTINF:-1 tvg-logo="https://imnau.cz/wp-content/uploads/2018/11/imnau_logo.png" group-title="Czechia" radio="true",Mňau TV
-https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
-# 72FM: https://72fm.com/station/ea3b7622-08e8-445e-8728-15043d4fdf6a?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radio.net/images/broadcasts/9a/fa/12747/2/c300.png" group-title="Czechia" radio="true",Hitrádio Černá Hora 128
-https://ice.abradio.cz/cernahora128.mp3
-# 72FM: https://72fm.com/station/84e39c40-439c-4b6b-911a-5f5086722434?source=m3u
-#EXTINF:-1 tvg-logo="https://budejovice.rozhlas.cz/favicon.ico" group-title="Czechia" radio="true",Radio Budweis
-https://rozhlas.stream/ceske_budejovice_high.aac
+# 72FM: https://72fm.com/station/7f727b20-8a77-4978-8bec-b5101a1867cc?source=m3u
+#EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/c74730db0152b88c98e2e7d26dae3ab823128cf8.svg" group-title="Czechia" radio="true",Hitradio Zlín
+https://ice.radia.cz/radiozlin128.mp3
+# 72FM: https://72fm.com/station/d5b6be0e-7d96-4ac7-b310-2ef5bfcafd47?source=m3u
+#EXTINF:-1 tvg-logo="https://jc1.cz/templates/jc12_2022_v2/favicon.ico" group-title="Czechia" radio="true",JČ1 - Televize jižní Čechy
+https://stream.jc1.cz/hls/jc1.m3u8
+# 72FM: https://72fm.com/station/a0c12bdc-290e-4121-b6f6-933dd1a24bac?source=m3u
+#EXTINF:-1 tvg-logo="https://worldradio.eu/wp-content/uploads/2023/11/worldradio_lopta_112.png" group-title="Czechia" radio="true",WorldRadio
+https://worldradio100.radioca.st/stream
 # 72FM: https://72fm.com/station/a7febd85-ca0f-400d-b209-bba3d59a67eb?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",BojlerRoom
 https://ice4.abradio.cz/bojler_room_128.aac
-# 72FM: https://72fm.com/station/bf1e3292-ec5e-499d-9d75-d00269f003d6?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Čas Rock Natvrdo
-https://stream.sepia.sk:8000/rnt128.mp3
 # 72FM: https://72fm.com/station/1bbe1a17-ce95-431f-a113-e8887ebb5326?source=m3u
 #EXTINF:-1 tvg-logo="https://www.radiobonton.cz/favicons/apple-touch-icon.png" group-title="Czechia" radio="true",Radio Bonton
 https://27753.live.streamtheworld.com/BONTONAAC.aac?tdsdk=js-2.9&swm=false&pname=TDSdk&pversion=2.9&banners=none&burst-time=15&sbmid=4ef04b1d-096f-4273-f8be-4c056d2bd182
+# 72FM: https://72fm.com/station/ea3b7622-08e8-445e-8728-15043d4fdf6a?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radio.net/images/broadcasts/9a/fa/12747/2/c300.png" group-title="Czechia" radio="true",Hitrádio Černá Hora 128
+https://ice.abradio.cz/cernahora128.mp3
+# 72FM: https://72fm.com/station/60df337a-fd2d-435e-83ef-8cf6ae395779?source=m3u
+#EXTINF:-1 tvg-logo="https://imnau.cz/wp-content/uploads/2018/11/imnau_logo.png" group-title="Czechia" radio="true",Mňau TV
+https://5ca49f2417d90.streamlock.net/mnau/livestream/playlist.m3u8
+# 72FM: https://72fm.com/station/bf1e3292-ec5e-499d-9d75-d00269f003d6?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Čas Rock Natvrdo
+https://stream.sepia.sk:8000/rnt128.mp3
+# 72FM: https://72fm.com/station/84e39c40-439c-4b6b-911a-5f5086722434?source=m3u
+#EXTINF:-1 tvg-logo="https://budejovice.rozhlas.cz/favicon.ico" group-title="Czechia" radio="true",Radio Budweis
+https://rozhlas.stream/ceske_budejovice_high.aac
 # 72FM: https://72fm.com/station/8e221247-8103-4209-a119-519b4bd9fb93?source=m3u
 #EXTINF:-1 tvg-logo="https://tv.plzen.cz/templates/theme3241/images/plzentv-icon.svg" group-title="Czechia" radio="true",Plzeň TV
 https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8
+# 72FM: https://72fm.com/station/ce32fdeb-3e90-49b7-b7da-5904cbd6798e?source=m3u
+#EXTINF:-1 tvg-logo="https://www.impuls.cz/images/200_200_4_941d1d797794f49eb932b8ea8b41a6d3.webp" group-title="Czechia" radio="true",Impuls Ráááádio
+https://stream.sepia.sk:8000/impuls128.mp3
 # 72FM: https://72fm.com/station/a86c3cb7-e0ae-4f12-afa7-264696e79d55?source=m3u
 #EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/1eec5dac28c0282256fb18500f58a51d468f5ec9.svg" group-title="Czechia" radio="true",Hitrádio Devadesátka
 https://ice2.radia.cz/hit90128.aac
 # 72FM: https://72fm.com/station/81deb949-4ceb-4c4a-b99f-435467508a34?source=m3u
 #EXTINF:-1 tvg-logo="https://www.slobodnaevropa.org/Content/responsive/RFE/sh-SH/img/logo.svg" group-title="Czechia" radio="true",Radio Slobodna Evropa
 https://n08.radiojar.com/bugesa4nn3quv?rj-ttl=5&rj-tok=AAABikFH4NsAib8tua7OjeefLg
-# 72FM: https://72fm.com/station/ab08ad62-1c48-41f9-ab09-3a87edb1486f?source=m3u
-#EXTINF:-1 tvg-logo="https://www.crazyradio.cz/templates/dd_club_39/favicon.ico" group-title="Czechia" radio="true",Crazy Rádio
-http://live.topradio.cz:8000/crazy128
 # 72FM: https://72fm.com/station/d328cbff-5cd6-49fc-bf14-2f020a1204d5?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Oldies radio
 https://ice.abradio.cz/oldiesradio128.mp3
 # 72FM: https://72fm.com/station/742cecbd-db1f-4515-9f28-0ee41b09a77b?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Black Hornet Radio
 http://icecast2.play.cz/bhradio-192.mp3
+# 72FM: https://72fm.com/station/ab08ad62-1c48-41f9-ab09-3a87edb1486f?source=m3u
+#EXTINF:-1 tvg-logo="https://www.crazyradio.cz/templates/dd_club_39/favicon.ico" group-title="Czechia" radio="true",Crazy Rádio
+http://live.topradio.cz:8000/crazy128
 # 72FM: https://72fm.com/station/bdb4026e-62a0-44f8-a5d2-0164aa4938f5?source=m3u
 #EXTINF:-1 tvg-logo="https://www.google.com/imgres?q=radio%20wave%20cz&imgurl=https%3A%2F%2Flookaside.fbsbx.com%2Flookaside%2Fcrawler%2Fmedia%2F%3Fmedia_id%3D124596689571&imgrefurl=https%3A%2F%2Fwww.facebook.com%2Fcroradiowave%2F&docid=2nm_8JxQcjiK4M&tbnid=fMNzx05xHoFe9M&vet=12ahUKEwiRkcWVm-KKAxUDHrkGHdqgK4QQM3oECEwQAA..i&w=250&h=250&hcb=2&ved=2ahUKEwiRkcWVm-KKAxUDHrkGHdqgK4QQM3oECEwQAA" group-title="Czechia" radio="true",Cro Radio Wave
 http://amp.cesnet.cz:8000/cro-radio-wave.flac
+# 72FM: https://72fm.com/station/a6d008c4-2085-4816-801c-9310f66c4fb0?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Rádio Samson
+http://icecast2.play.cz/samsonfm128aac
+# 72FM: https://72fm.com/station/f002d018-670f-4c11-8d9c-81828afee68e?source=m3u
+#EXTINF:-1 tvg-logo="https://sever.rozhlas.cz/sites/all/themes/custom/e7/images/logo/sever_colored-white.svg" group-title="Czechia" radio="true",ČRo Sever
+https://rozhlas.stream/sever_high.aac
 # 72FM: https://72fm.com/station/b744d69a-928e-4c04-a630-1076a2e586af?source=m3u
 #EXTINF:-1 tvg-logo="https://bikersradiodoupe.cz/favicon.png" group-title="Czechia" radio="true",BIKERS RADIO DOUPE
 https://icecast7.play.cz/bikersradiodoupe128.mp3
 # 72FM: https://72fm.com/station/ed401348-aa84-49d2-ba56-a506fc232cb7?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Fajn rock music
 http://icecast2.play.cz/fajnrock192.mp3
-# 72FM: https://72fm.com/station/a6d008c4-2085-4816-801c-9310f66c4fb0?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Rádio Samson
-http://icecast2.play.cz/samsonfm128aac
-# 72FM: https://72fm.com/station/ce32fdeb-3e90-49b7-b7da-5904cbd6798e?source=m3u
-#EXTINF:-1 tvg-logo="https://www.impuls.cz/images/200_200_4_941d1d797794f49eb932b8ea8b41a6d3.webp" group-title="Czechia" radio="true",Impuls Ráááádio
-https://stream.sepia.sk:8000/impuls128.mp3
-# 72FM: https://72fm.com/station/679e5c4f-740d-4c92-9d22-0d7948c5910d?source=m3u
-#EXTINF:-1 tvg-logo="https://stream.deecibel.com/rock_logo.png" group-title="Czechia" radio="true",Deecibel Rock Radio
-https://stream.deecibel.com/rock
+# 72FM: https://72fm.com/station/6972ced7-6ab8-4f15-8a26-d02a758fb15e?source=m3u
+#EXTINF:-1 tvg-logo="https://www.kiss.cz/assets/favicon/apple-touch-icon.png" group-title="Czechia" radio="true",RADIO KISS
+https://stream.rcs.revma.com/asn0cmvb938uv
+# 72FM: https://72fm.com/station/08e42861-11f7-48f1-81ee-4934af12b6d9?source=m3u
+#EXTINF:-1 tvg-logo="https://stream.deecibel.com/one_logo.png" group-title="Czechia" radio="true",Deecibel One Radio
+https://stream.deecibel.com/one
+# 72FM: https://72fm.com/station/322ebb74-fa9f-4786-b7db-44fcb9d8c753?source=m3u
+#EXTINF:-1 tvg-logo="https://radia-online.com/files/styles/180/public/logo/cesky-rozhlas-hradec-kralove.jpg" group-title="Czechia" radio="true",Český rozhlas Hradec Králové
+https://rozhlas.stream/hradec_kralove.mp3
 # 72FM: https://72fm.com/station/b13ea46f-9a4e-4a42-a16f-0c5e3da82657?source=m3u
 #EXTINF:-1 tvg-logo="https://www.calimeroclub.eu/img/picture/192/logo-calimero.jpg" group-title="Czechia" radio="true",Calimeroclub Radio
 http://live.topradio.cz:8000/calimero192
@@ -616,186 +625,282 @@ https://icecast6.play.cz/jih32.mp3
 # 72FM: https://72fm.com/station/f0658213-b5f4-46b7-964d-795792601aed?source=m3u
 #EXTINF:-1 tvg-logo="https://slowdownradijo.cz/wp-content/uploads/2020/06/cropped-slow-down-radijo_logo_01-4-32x32.png" group-title="Czechia" radio="true",Slow Down Rádijo
 http://icecast9.play.cz/slowdown.mp3
-# 72FM: https://72fm.com/station/6972ced7-6ab8-4f15-8a26-d02a758fb15e?source=m3u
-#EXTINF:-1 tvg-logo="https://www.kiss.cz/assets/favicon/apple-touch-icon.png" group-title="Czechia" radio="true",RADIO KISS
-https://stream.rcs.revma.com/asn0cmvb938uv
-# 72FM: https://72fm.com/station/f002d018-670f-4c11-8d9c-81828afee68e?source=m3u
-#EXTINF:-1 tvg-logo="https://sever.rozhlas.cz/sites/all/themes/custom/e7/images/logo/sever_colored-white.svg" group-title="Czechia" radio="true",ČRo Sever
-https://rozhlas.stream/sever_high.aac
-# 72FM: https://72fm.com/station/322ebb74-fa9f-4786-b7db-44fcb9d8c753?source=m3u
-#EXTINF:-1 tvg-logo="https://radia-online.com/files/styles/180/public/logo/cesky-rozhlas-hradec-kralove.jpg" group-title="Czechia" radio="true",Český rozhlas Hradec Králové
-https://rozhlas.stream/hradec_kralove.mp3
-# 72FM: https://72fm.com/station/08e42861-11f7-48f1-81ee-4934af12b6d9?source=m3u
-#EXTINF:-1 tvg-logo="https://stream.deecibel.com/one_logo.png" group-title="Czechia" radio="true",Deecibel One Radio
-https://stream.deecibel.com/one
-# 72FM: https://72fm.com/station/b581783f-fe7c-4f4d-9aff-f22e04aead8a?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Ghost Rádios
-http://servidor39.brlogic.com:8252/live?type=.m3u
-# 72FM: https://72fm.com/station/4e75d7de-0d0e-4393-abf0-81b3e084b3b4?source=m3u
-#EXTINF:-1 tvg-logo="https://slagr-radio.cz/logo.webp" group-title="Czechia" radio="true",Šlágr Rádio
-https://stream.slagr-radio.cz/mp3
+# 72FM: https://72fm.com/station/679e5c4f-740d-4c92-9d22-0d7948c5910d?source=m3u
+#EXTINF:-1 tvg-logo="https://stream.deecibel.com/rock_logo.png" group-title="Czechia" radio="true",Deecibel Rock Radio
+https://stream.deecibel.com/rock
 # 72FM: https://72fm.com/station/c721d0bb-a343-4ef2-8b3d-27e317411628?source=m3u
 #EXTINF:-1 tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/584/radio-life-trance-fm.0acf6a9e.jpg" group-title="Czechia" radio="true",Radio Life Trance
 http://65.108.105.26:7709/stream
+# 72FM: https://72fm.com/station/b581783f-fe7c-4f4d-9aff-f22e04aead8a?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Ghost Rádios
+http://servidor39.brlogic.com:8252/live?type=.m3u
 # 72FM: https://72fm.com/station/5399e913-e898-4e39-b518-ffb7850307c4?source=m3u
 #EXTINF:-1 tvg-logo="https://gdppoqdqiuwrfvhindnu.supabase.co/storage/v1/object/public/bck/favicon.ico" group-title="Czechia" radio="true",HARDCORERADIO.CZ
 https://radio.hardcoreradio.cz/listen/hardcore_radio/radio.mp3
 # 72FM: https://72fm.com/station/9a8a6f92-c904-4586-ac23-15ccef1c2c41?source=m3u
 #EXTINF:-1 tvg-logo="https://radio7.cz/images/logo/r7_logo_transp_inv.png" group-title="Czechia" radio="true",Radio7
 http://icecast8.play.cz/radio7-32aac
-# 72FM: https://72fm.com/station/d66c7784-4846-4bb6-a4d7-5de9304f4ca9?source=m3u
-#EXTINF:-1 tvg-logo="https://astraradio.cz/favicon.png" group-title="Czechia" radio="true",Astra Radio
-https://icecast.astraradio.cz/192
-# 72FM: https://72fm.com/station/127cdcb3-bd7b-4a40-a5f1-3dcde612f223?source=m3u
-#EXTINF:-1 tvg-logo="https://www.cherry80.cz/images/logo.png" group-title="Czechia" radio="true",RADIO.IPIP.CZ: Cherry80
-https://icecast.beatzone.cz/radio/8630/cherry.mp3
-# 72FM: https://72fm.com/station/4837625e-7d95-42a1-8f13-3f796568d5f4?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Samson
-http://icecast2.play.cz:8000/samsonfm128aac
-# 72FM: https://72fm.com/station/12f79ab6-1e88-482a-8021-5e99c6f20f13?source=m3u
-#EXTINF:-1 tvg-logo="https://www.laradioplus.com/media/option/thumb/69x54_logo-laradioplus-88602.webp" group-title="Czechia" radio="true",LA RADIO PLUS ANNECY
-https://laradioplus.ice.infomaniak.ch/laradioplus-high.aac?i=96970
+# 72FM: https://72fm.com/station/4e75d7de-0d0e-4393-abf0-81b3e084b3b4?source=m3u
+#EXTINF:-1 tvg-logo="https://slagr-radio.cz/logo.webp" group-title="Czechia" radio="true",Šlágr Rádio
+https://stream.slagr-radio.cz/mp3
 # 72FM: https://72fm.com/station/12e7ad0f-e9a3-45d1-9056-7d5af606d401?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",RockZone
 https://icecast5.play.cz/rockzone.mp3
-# 72FM: https://72fm.com/station/8941361f-cba8-4c53-892a-446cc399a31d?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Classic Prague
-https://icecast8.play.cz/classic128.mp3
+# 72FM: https://72fm.com/station/4837625e-7d95-42a1-8f13-3f796568d5f4?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Samson
+http://icecast2.play.cz:8000/samsonfm128aac
+# 72FM: https://72fm.com/station/d66c7784-4846-4bb6-a4d7-5de9304f4ca9?source=m3u
+#EXTINF:-1 tvg-logo="https://astraradio.cz/favicon.png" group-title="Czechia" radio="true",Astra Radio
+https://icecast.astraradio.cz/192
+# 72FM: https://72fm.com/station/12f79ab6-1e88-482a-8021-5e99c6f20f13?source=m3u
+#EXTINF:-1 tvg-logo="https://www.laradioplus.com/media/option/thumb/69x54_logo-laradioplus-88602.webp" group-title="Czechia" radio="true",LA RADIO PLUS ANNECY
+https://laradioplus.ice.infomaniak.ch/laradioplus-high.aac?i=96970
+# 72FM: https://72fm.com/station/127cdcb3-bd7b-4a40-a5f1-3dcde612f223?source=m3u
+#EXTINF:-1 tvg-logo="https://www.cherry80.cz/images/logo.png" group-title="Czechia" radio="true",RADIO.IPIP.CZ: Cherry80
+https://icecast.beatzone.cz/radio/8630/cherry.mp3
 # 72FM: https://72fm.com/station/9ea7fc99-28c9-4819-b615-e29acb4a1ab8?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Gold Impuls
 https://stream.sepia.sk/gold128.mp3
-# 72FM: https://72fm.com/station/c9323802-ed08-433d-b777-a5a05a7dd240?source=m3u
-#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/573/luc-radio.272c4417.png" group-title="Czechia" radio="true",Luc Radio
-https://cast1.torontocast.com:3800/stream
-# 72FM: https://72fm.com/station/02c6e041-e8fb-4734-92fb-f22250073044?source=m3u
-#EXTINF:-1 tvg-logo="https://api.play.cz/static/radio_logo/t200/croddur.png" group-title="Czechia" radio="true",ČRo D-dur
-https://rozhlas.stream/ddur.mp3
-# 72FM: https://72fm.com/station/9ce72bf9-ceb0-4196-8ba9-9d1ec42154fc?source=m3u
-#EXTINF:-1 tvg-logo="https://airevival.eu/radio-icon-512.png" group-title="Czechia" radio="true",AI REVIVAL Radio
-https://stream.airevival.eu/radio.mp3
-# 72FM: https://72fm.com/station/d062112c-fffb-4eea-95d6-0f02ea8673af?source=m3u
-#EXTINF:-1 tvg-logo="https://api.play.cz/static/radio_logo/t200/crojazz.png" group-title="Czechia" radio="true",ČRo Jazz
-https://rozhlas.stream/jazz.mp3
-# 72FM: https://72fm.com/station/cc5d7674-3c52-495c-becc-7e2cd4cf6f55?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Rádio Povádka
-https://ice3.radia.cz/povidka128.mp3
-# 72FM: https://72fm.com/station/9815961b-c3f7-4fca-b911-bd4ee63c2dfe?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",NONSTOPRADIO CZ
-http://stream.nonstopradio.cz:8080/
-# 72FM: https://72fm.com/station/4f6c6980-ecb1-439b-95f8-cf74abfc60e6?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",CrazyRadio.cz
-https://stream.rcast.net/72851
-# 72FM: https://72fm.com/station/9d1ae637-b524-4282-916a-a358adb30f4e?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radioo106.cz/favicon.ico" group-title="Czechia" radio="true",Radio O106
-https://listen.radioking.com/radio/442799/stream/497147
 # 72FM: https://72fm.com/station/f3456c06-efcd-4acd-90eb-c99cd5563455?source=m3u
 #EXTINF:-1 tvg-logo="https://praha.rozhlas.cz/sites/default/files/favicon_regina.ico" group-title="Czechia" radio="true",Rádio Praha
 https://rozhlas.stream/radio_dab_praha_high.aac
+# 72FM: https://72fm.com/station/8941361f-cba8-4c53-892a-446cc399a31d?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Classic Prague
+https://icecast8.play.cz/classic128.mp3
+# 72FM: https://72fm.com/station/c9323802-ed08-433d-b777-a5a05a7dd240?source=m3u
+#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/573/luc-radio.272c4417.png" group-title="Czechia" radio="true",Luc Radio
+https://cast1.torontocast.com:3800/stream
+# 72FM: https://72fm.com/station/9ce72bf9-ceb0-4196-8ba9-9d1ec42154fc?source=m3u
+#EXTINF:-1 tvg-logo="https://airevival.eu/radio-icon-512.png" group-title="Czechia" radio="true",AI REVIVAL Radio
+https://stream.airevival.eu/radio.mp3
+# 72FM: https://72fm.com/station/9815961b-c3f7-4fca-b911-bd4ee63c2dfe?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",NONSTOPRADIO CZ
+http://stream.nonstopradio.cz:8080/
+# 72FM: https://72fm.com/station/cc5d7674-3c52-495c-becc-7e2cd4cf6f55?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Rádio Povádka
+https://ice3.radia.cz/povidka128.mp3
+# 72FM: https://72fm.com/station/02c6e041-e8fb-4734-92fb-f22250073044?source=m3u
+#EXTINF:-1 tvg-logo="https://api.play.cz/static/radio_logo/t200/croddur.png" group-title="Czechia" radio="true",ČRo D-dur
+https://rozhlas.stream/ddur.mp3
+# 72FM: https://72fm.com/station/d062112c-fffb-4eea-95d6-0f02ea8673af?source=m3u
+#EXTINF:-1 tvg-logo="https://api.play.cz/static/radio_logo/t200/crojazz.png" group-title="Czechia" radio="true",ČRo Jazz
+https://rozhlas.stream/jazz.mp3
+# 72FM: https://72fm.com/station/9d1ae637-b524-4282-916a-a358adb30f4e?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radioo106.cz/favicon.ico" group-title="Czechia" radio="true",Radio O106
+https://listen.radioking.com/radio/442799/stream/497147
+# 72FM: https://72fm.com/station/4f6c6980-ecb1-439b-95f8-cf74abfc60e6?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",CrazyRadio.cz
+https://stream.rcast.net/72851
+# 72FM: https://72fm.com/station/28bf6c75-4377-4488-a898-c44ee1152803?source=m3u
+#EXTINF:-1 tvg-logo="https://www.funkstar.eu/wp-content/uploads/2018/12/FS_144-144.png" group-title="Czechia" radio="true",Funkstar Radio
+https://funkstar.radioca.st/stream
+# 72FM: https://72fm.com/station/ff45409c-eb15-4b53-8a21-49ca1c6624e1?source=m3u
+#EXTINF:-1 tvg-logo="https://portal.rozhlas.cz/sites/default/files/logoikona/podcast-strednicechy.jpg" group-title="Czechia" radio="true",Český rozhlas Střední Čechy
+https://rozhlas.stream/region.mp3
 # 72FM: https://72fm.com/station/0e8e5dec-9bac-40d4-8f60-163e6aa4b10e?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Chat Rádio
 https://radio.chatujme.cz:8000/chatradio
-# 72FM: https://72fm.com/station/628ae621-9cdf-4f69-b638-8f40d69e8fc2?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",PowerPonies Radio
-http://powerponies.cz:8000/;stream.mp3
 # 72FM: https://72fm.com/station/511c1130-53b9-478c-8ec7-29d36f7e90aa?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Radio Fonlord
 https://a5.asurahosting.com:6530/radio.mp3
+# 72FM: https://72fm.com/station/628ae621-9cdf-4f69-b638-8f40d69e8fc2?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",PowerPonies Radio
+http://powerponies.cz:8000/;stream.mp3
 # 72FM: https://72fm.com/station/ca6353a3-fb85-4277-8490-7afabc388cf2?source=m3u
 #EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/1eec5dac28c0282256fb18500f58a51d468f5ec9.svg" group-title="Czechia" radio="true",Hitrádio Devadesátka
 https://radia.cz/spa/assets/c8516a638fbaff4ae963.mp3
 # 72FM: https://72fm.com/station/3f524350-ef10-498d-a2a9-cf17af19adc8?source=m3u
 #EXTINF:-1 tvg-logo="https://cdb.radia.cz/design/img/thumbnails/no-artwork-image(image200).png" group-title="Czechia" radio="true",Rádio Pohádka
 https://ice3.radia.cz/pohadka128.mp3
-# 72FM: https://72fm.com/station/dfd8fd13-bc8c-4f89-96c3-2c13a1e72b6e?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Rock Radio Metalomanie
-https://ice2.radia.cz/metalomanie128.aac
-# 72FM: https://72fm.com/station/0bb33c92-8e4f-42aa-9e08-32e14fafd928?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Radio Zeitung
-https://stream.radiojar.com/2h1bhm7zhxquv
-# 72FM: https://72fm.com/station/db636ad1-2070-4079-b5cd-938bad5f6e4a?source=m3u
-#EXTINF:-1 tvg-logo="https://olomouc.rozhlas.cz/sites/default/files/favicon_olomouc.ico" group-title="Czechia" radio="true",ČRo Olomouc
-https://rozhlas.stream/radiozurnal_sport_high.aac
+# 72FM: https://72fm.com/station/f45899ad-b772-4834-af57-44573317e3b2?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",ABradio Depeche Mode
+https://ice4.abradio.cz/depeche128.mp3
 # 72FM: https://72fm.com/station/a4e768c5-118e-4bf3-96b8-b7bff791dd67?source=m3u
 #EXTINF:-1 tvg-logo="https://portal.rozhlas.cz/sites/default/files/logoikona/podcast-kv.jpg" group-title="Czechia" radio="true",Český rozhlas Karlovy Vary
 https://rozhlas.stream/karlovy_vary.mp3
-# 72FM: https://72fm.com/station/ff45409c-eb15-4b53-8a21-49ca1c6624e1?source=m3u
-#EXTINF:-1 tvg-logo="https://portal.rozhlas.cz/sites/default/files/logoikona/podcast-strednicechy.jpg" group-title="Czechia" radio="true",Český rozhlas Střední Čechy
-https://rozhlas.stream/region.mp3
-# 72FM: https://72fm.com/station/192e541a-dc73-405b-9a00-c3a4f0505a30?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Radia.cz - Train
-https://ice2.radia.cz/relax-train64.aac
-# 72FM: https://72fm.com/station/e0f8233c-0c5b-4aaf-bbc5-0b0c2b38fa62?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radiob.cz//assets/favicon/favicon-32x32.png" group-title="Czechia" radio="true",RadioB
-https://stream.radiojar.com/9nayamd31tzuv
 # 72FM: https://72fm.com/station/226a2b5b-2145-4291-814e-9b4854ec1a9b?source=m3u
 #EXTINF:-1 tvg-logo="https://jazz.rozhlas.cz/favicon.ico" group-title="Czechia" radio="true",CRO Jazz
 https://amp.cesnet.cz:8443/cro-jazz.flac
-# 72FM: https://72fm.com/station/e95f6195-0adf-40d8-b9e8-e630adc1b561?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Rádio G6
-http://mpc1.mediacp.eu:8098/stream
-# 72FM: https://72fm.com/station/d9b2425b-7ab7-4c91-b20c-2af7a11a726d?source=m3u
-#EXTINF:-1 tvg-logo="https://slymacks.com/wp-content/uploads/2023/04/cropped-slymacks.text_black-green_up2-final-scaled-1-270x270.jpg" group-title="Czechia" radio="true",Slymacks Radio
-https://stream.slymacks.com/
-# 72FM: https://72fm.com/station/6059930f-7ddb-480b-8cdd-fdcc472c1b33?source=m3u
-#EXTINF:-1 tvg-logo="https://genwave-radio.com/static/uploads/browser_icon/192.1766877076.png" group-title="Czechia" radio="true",GenWave Radio
-https://genwave-radio.com/listen/genwave/radio.mp3
-# 72FM: https://72fm.com/station/17b54d6e-8e12-41e5-a3f7-9fd4c5f15e88?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Radia.cz - Sea
-https://ice2.radia.cz/relax-sea64.aac
-# 72FM: https://72fm.com/station/ebc7ae7c-c07a-4968-9b08-775da44c7612?source=m3u
-#EXTINF:-1 tvg-logo="https://radio.ihypnosis.org.uk/static/radio-love-it-social-v1.png" group-title="Czechia" radio="true",Radio Love-it
-https://radio.ihypnosis.org.uk/stream
+# 72FM: https://72fm.com/station/0bb33c92-8e4f-42aa-9e08-32e14fafd928?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio Zeitung
+https://stream.radiojar.com/2h1bhm7zhxquv
+# 72FM: https://72fm.com/station/68a51be0-50b5-488f-af0b-1512851ee134?source=m3u
+#EXTINF:-1 tvg-logo="https://hvezda.info/assets/logo_256px-2x.png" group-title="Czechia" radio="true",Stanice Hvězda
+https://live.hvezda.info/
+# 72FM: https://72fm.com/station/e0f8233c-0c5b-4aaf-bbc5-0b0c2b38fa62?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radiob.cz//assets/favicon/favicon-32x32.png" group-title="Czechia" radio="true",RadioB
+https://stream.radiojar.com/9nayamd31tzuv
+# 72FM: https://72fm.com/station/dfd8fd13-bc8c-4f89-96c3-2c13a1e72b6e?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Rock Radio Metalomanie
+https://ice2.radia.cz/metalomanie128.aac
+# 72FM: https://72fm.com/station/db636ad1-2070-4079-b5cd-938bad5f6e4a?source=m3u
+#EXTINF:-1 tvg-logo="https://olomouc.rozhlas.cz/sites/default/files/favicon_olomouc.ico" group-title="Czechia" radio="true",ČRo Olomouc
+https://rozhlas.stream/radiozurnal_sport_high.aac
+# 72FM: https://72fm.com/station/14fb6841-e5b3-4934-907b-7a9b0b92265c?source=m3u
+#EXTINF:-1 tvg-logo="https://www.ifolklor.cz/ifolklor_icon_512px.png" group-title="Czechia" radio="true",iFolklor rádio
+https://radio.ifolklor.cz/listen/ifolklor_radio/radio.mp3
+# 72FM: https://72fm.com/station/192e541a-dc73-405b-9a00-c3a4f0505a30?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radia.cz - Train
+https://ice2.radia.cz/relax-train64.aac
 # 72FM: https://72fm.com/station/3f81a106-2835-4766-aa3b-b7f361f3d23e?source=m3u
 #EXTINF:-1 tvg-logo="https://radiomb.cz/wp-content/uploads/2026/06/Logo-MB.jpg" group-title="Czechia" radio="true",Radio MB
 https://ice3.abradio.cz/radiomb128.mp3
-# 72FM: https://72fm.com/station/8ac43f10-34c1-4435-a8c9-813272aa36f2?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radioorlicko.cz/" group-title="Czechia" radio="true",Rádio Orlicko
-https://mediaservice.radioorlicko.cz/stream192.mp3
-# 72FM: https://72fm.com/station/9c2feb99-b67f-4e7c-b50e-8fb9b34c89bc?source=m3u
-#EXTINF:-1 tvg-logo="https://radikombinator.github.io/r-k/" group-title="Czechia" radio="true",Shinto
-https://s49.myradiostream.com/8142/listen.mp3
-# 72FM: https://72fm.com/station/15de457c-67d9-4153-9bce-c70cbeb7adf2?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Radia.cz - Fire
-https://ice2.radia.cz/relax-fire64.aac
-# 72FM: https://72fm.com/station/f1ca7a56-307a-445f-8331-47f7d769e7d2?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Rock Radio Stage:
-https://ice2.radia.cz/rockzabava128.aac?1
-# 72FM: https://72fm.com/station/5a184df3-6c4a-4ed9-a172-19ec43466ddd?source=m3u
-#EXTINF:-1 tvg-logo="https://www.radio1.cz/wp-content/uploads/2021/02/radio1-logo.png" group-title="Czechia" radio="true",RADIO 1
-https://stream.rcs.revma.com/stk8hrvb938uv
 # 72FM: https://72fm.com/station/fa27689e-d0fb-4cdd-bd01-53d334b16c97?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Rock Radio Alternative Rock
 https://ice2.radia.cz/znamkapunku128.aac
-# 72FM: https://72fm.com/station/28bf6c75-4377-4488-a898-c44ee1152803?source=m3u
-#EXTINF:-1 tvg-logo="https://www.funkstar.eu/wp-content/uploads/2018/12/FS_144-144.png" group-title="Czechia" radio="true",Funkstar Radio
-https://funkstar.radioca.st/stream
-# 72FM: https://72fm.com/station/2b24a3e9-a8a8-43a3-8299-8534b474bd74?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Josef Bochníček
-https://www.aspiraradio.cz/radio/8000/radio.mp3
+# 72FM: https://72fm.com/station/5a184df3-6c4a-4ed9-a172-19ec43466ddd?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radio1.cz/wp-content/uploads/2021/02/radio1-logo.png" group-title="Czechia" radio="true",RADIO 1
+https://stream.rcs.revma.com/stk8hrvb938uv
+# 72FM: https://72fm.com/station/f1ca7a56-307a-445f-8331-47f7d769e7d2?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Rock Radio Stage:
+https://ice2.radia.cz/rockzabava128.aac?1
+# 72FM: https://72fm.com/station/43193bda-418d-41c4-ad53-402a26f529a0?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio Cesky Jukebox
+http://sc.ipip.cz:8046/
+# 72FM: https://72fm.com/station/c33e9137-5f47-4ca2-80d5-698b0cad8346?source=m3u
+#EXTINF:-1 tvg-logo="https://radio-most.cz/media/logo_6a09b32d77fbf.png" group-title="Czechia" radio="true",Rádio Most
+https://live.topradio.cz:8443/radiomost128
+# 72FM: https://72fm.com/station/0395535a-6dc8-4ec8-a17f-4ee82db0e161?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",AB Radio Humor
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_HUMOR_128.mp3
+# 72FM: https://72fm.com/station/d84dda70-f54b-4ba8-b31f-96077e02a355?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Český rozhlas Pohoda
+https://rozhlas.stream/pohoda.mp3
+# 72FM: https://72fm.com/station/6a9b9244-4e6c-481f-8402-b6a6565ca08a?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Hitradio Oldies
+https://hitradiooldies.stream.laut.fm/hitradiooldies?uuid=d06335b4-a913-0945-1e41-681dfd029c12&t302=2026-12-01_13-07-33
 # 72FM: https://72fm.com/station/4e6be1e3-5018-4a7c-b47e-3f55900e4212?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Phonk Nation Radio
 https://radio.mxnticek.eu/listen/phonk/64.mp3
-# 72FM: https://72fm.com/station/684c64d4-9c62-40cf-b330-5637be5f838f?source=m3u
-#EXTINF:-1 tvg-logo="https://chatradio.cz/assets/img/chat-radio-circle-512x512.png" group-title="Czechia" radio="true",Chat R�dio
-https://radio.chatradio.cz/chatradio
-# 72FM: https://72fm.com/station/a075e70f-2177-487e-87de-9a76a71bbbee?source=m3u
-#EXTINF:-1 tvg-logo="https://musicboxclassic.com/music_box_classic_logo.png" group-title="Czechia" radio="true",MUSIC BOX CLASSIC
-https://dash2.antik.sk/live/mb_classic/index.m3u8
-# 72FM: https://72fm.com/station/4e53a730-c4b6-4a36-8745-b5912044e456?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Rock Radio - Legend of Rock
-https://ice2.radia.cz/legends_of_rock_128.aac
-# 72FM: https://72fm.com/station/9f6cac8e-b612-426e-85ec-378d9a2ed322?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",Aspira Radio
-https://www.aspiraradio.cz/radio/8000/radio.mp3?aspira
-# 72FM: https://72fm.com/station/8b2b26b2-eb52-4207-b0ed-6d875998e15d?source=m3u
-#EXTINF:-1 group-title="Czechia" radio="true",MOBILE ONE
-https://mobile-one-audio-staging.up.railway.app/live/mobile-one/index.m3u8
+# 72FM: https://72fm.com/station/15de457c-67d9-4153-9bce-c70cbeb7adf2?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radia.cz - Fire
+https://ice2.radia.cz/relax-fire64.aac
+# 72FM: https://72fm.com/station/b641afbb-fb33-4112-866e-f592db69bb4a?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Rádio Nekonečný Šum
+https://evcast.mediacp.eu:1925/stream
+# 72FM: https://72fm.com/station/55195bcd-41cf-47ff-b2a1-4eef2515bb46?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Český rozhlas Liberec
+https://rozhlas.stream/liberec.mp3
+# 72FM: https://72fm.com/station/b75923ef-291e-4c1c-aaf9-aa652a1ff7ff?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Český rozhlas Plzeň
+https://rozhlas.stream/plzen.mp3
+# 72FM: https://72fm.com/station/8e7566f2-5cd0-42ad-be58-0a123f03635d?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Club
+http://sc.ipip.cz:7996/stream
+# 72FM: https://72fm.com/station/6059930f-7ddb-480b-8cdd-fdcc472c1b33?source=m3u
+#EXTINF:-1 tvg-logo="https://genwave-radio.com/static/uploads/browser_icon/192.1766877076.png" group-title="Czechia" radio="true",GenWave Radio
+https://genwave-radio.com/listen/genwave/radio.mp3
+# 72FM: https://72fm.com/station/ce2e291e-9a2f-409b-8e6f-b2b6b744270a?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Ostravské Radio Čas
+https://icecast6.play.cz/casradio128.mp3
+# 72FM: https://72fm.com/station/11674dc4-fa64-4c42-a716-a1c22bb71dee?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio 66
+https://ice3.abradio.cz/route128.mp3?type=mp3
+# 72FM: https://72fm.com/station/061f32ec-2e4e-4416-9faf-cb06c2a8ef95?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Rádio Benešov City
+https://ice6.abradio.cz/benesov128.mp3
+# 72FM: https://72fm.com/station/ebc7ae7c-c07a-4968-9b08-775da44c7612?source=m3u
+#EXTINF:-1 tvg-logo="https://radio.ihypnosis.org.uk/static/radio-love-it-social-v1.png" group-title="Czechia" radio="true",Radio Love-it
+https://radio.ihypnosis.org.uk/stream
+# 72FM: https://72fm.com/station/fe0ea3a8-aeb2-48ed-8b41-1d74fc3991dc?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio Oldies Rock
+https://ice4.abradio.cz/oldiesrock128.mp3
+# 72FM: https://72fm.com/station/8ac43f10-34c1-4435-a8c9-813272aa36f2?source=m3u
+#EXTINF:-1 tvg-logo="https://www.radioorlicko.cz/" group-title="Czechia" radio="true",Rádio Orlicko
+https://mediaservice.radioorlicko.cz/stream192.mp3
+# 72FM: https://72fm.com/station/be239ab1-0698-41f3-bf42-23b35ddbba2e?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio Relax
+http://icecast3.play.cz/relax64.mp3
+# 72FM: https://72fm.com/station/705c6170-fc55-4b4c-95da-7fc19520e5ce?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Relaxace - Jedoucí Vlak
+https://ice6.abradio.cz/relax-train128.mp3
+# 72FM: https://72fm.com/station/2b598541-f325-421b-a9b5-f6164d3e0d10?source=m3u
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/87e5c4_1f3d65e4e18b4d7187b4941303ebf461~mv2.png" group-title="Czechia" radio="true",Roma Rádio
+https://ice5.radia.cz/romaradio128.mp3
+# 72FM: https://72fm.com/station/9c2feb99-b67f-4e7c-b50e-8fb9b34c89bc?source=m3u
+#EXTINF:-1 tvg-logo="https://radikombinator.github.io/r-k/" group-title="Czechia" radio="true",Shinto
+https://s49.myradiostream.com/8142/listen.mp3
+# 72FM: https://72fm.com/station/d9b2425b-7ab7-4c91-b20c-2af7a11a726d?source=m3u
+#EXTINF:-1 tvg-logo="https://slymacks.com/wp-content/uploads/2023/04/cropped-slymacks.text_black-green_up2-final-scaled-1-270x270.jpg" group-title="Czechia" radio="true",Slymacks Radio
+https://stream.slymacks.com/
+# 72FM: https://72fm.com/station/17b54d6e-8e12-41e5-a3f7-9fd4c5f15e88?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radia.cz - Sea
+https://ice2.radia.cz/relax-sea64.aac
+# 72FM: https://72fm.com/station/e95f6195-0adf-40d8-b9e8-e630adc1b561?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Rádio G6
+http://mpc1.mediacp.eu:8098/stream
 # 72FM: https://72fm.com/station/6f7fbb27-d7ec-445a-a6d5-91c822fb00d2?source=m3u
 #EXTINF:-1 tvg-logo="https://radio-relax.cz/new/wp-content/uploads/2021/12/LOGO-RELAX-192x80-1.png" group-title="Czechia" radio="true",Radio Relax - Kladno
 https://icecast7.play.cz/relax128.mp3
 # 72FM: https://72fm.com/station/7d80ec27-c20e-44f7-bc6b-68981f289b5f?source=m3u
 #EXTINF:-1 group-title="Czechia" radio="true",Raduo Proglas
 http://icecast1.play.cz/proglas32aac
+# 72FM: https://72fm.com/station/1867ef07-a06d-4c03-a2ce-f8a8a14a703a?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Free
+https://icecast6.play.cz/freeradio64.mp3
+# 72FM: https://72fm.com/station/e3b3a6db-46d8-41c7-bcb3-f673314a70a3?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Hitrádio North Music
+https://ice.abradio.cz/hitradiofm128.mp3
+# 72FM: https://72fm.com/station/a075e70f-2177-487e-87de-9a76a71bbbee?source=m3u
+#EXTINF:-1 tvg-logo="https://musicboxclassic.com/music_box_classic_logo.png" group-title="Czechia" radio="true",MUSIC BOX CLASSIC
+https://dash2.antik.sk/live/mb_classic/index.m3u8
+# 72FM: https://72fm.com/station/9ce59547-ebe7-4435-b098-e1e35989ba11?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",ALTERNATIVE TIMES RADIO
+https://ice3.abradio.cz/alternative128.mp3
+# 72FM: https://72fm.com/station/684c64d4-9c62-40cf-b330-5637be5f838f?source=m3u
+#EXTINF:-1 tvg-logo="https://chatradio.cz/assets/img/chat-radio-circle-512x512.png" group-title="Czechia" radio="true",Chat R�dio
+https://radio.chatradio.cz/chatradio
+# 72FM: https://72fm.com/station/74753dec-d95a-41ce-8c92-f1f16477c8c2?source=m3u
+#EXTINF:-1 tvg-logo="https://www.impuls.cz/images/orig_null_null_b3c6820f13004e55cea109c057394a66.png" group-title="Czechia" radio="true",HOT Impuls
+https://stream.sepia.sk:8000/hot128.mp3
+# 72FM: https://72fm.com/station/ca6777d2-f0d3-4921-815d-13d0ddc942ab?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio Expres
+https://icecast5.play.cz/expres128mp3
+# 72FM: https://72fm.com/station/cd624de8-af1a-4271-92ca-edefe1b9e10d?source=m3u
+#EXTINF:-1 tvg-logo="https://radiorokec.cz/media/logo_6a09b9a9aa950.png" group-title="Czechia" radio="true",Rádio Rokec
+https://live.topradio.cz:8443/rokec128
+# 72FM: https://72fm.com/station/ebe474a2-6aea-4c92-9ea7-fac42daff4ad?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",ZFK radio
+https://stream.zeno.fm/ere0xqyp5tzuv
+# 72FM: https://72fm.com/station/9f6cac8e-b612-426e-85ec-378d9a2ed322?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Aspira Radio
+https://www.aspiraradio.cz/radio/8000/radio.mp3?aspira
+# 72FM: https://72fm.com/station/480029c8-aa31-463f-a6a3-fefbbfeff1d1?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Bikers Radio Doupě
+http://icecast7.play.cz/bikersradiodoupe128.mp3
+# 72FM: https://72fm.com/station/b4718ab0-f0ed-4e54-a942-645ba9414317?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",České rádio pasov
+https://stream.laut.fm/ceske-radio-pasov
+# 72FM: https://72fm.com/station/266feefb-dc23-4177-9686-e390a8a2854e?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",FRED FILM RADIO
+https://s10.webradio-hosting.com/proxy/fredradiocz/stream/
+# 72FM: https://72fm.com/station/47106c31-9048-4934-afd4-b901cd7148ec?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Halloradio Hultschin
+http://live.halloradiohultschin.cz:8000/halloradio.mp3?type=mp3
+# 72FM: https://72fm.com/station/c29fa400-62ed-4b76-abc5-e95d367ac6a0?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Hip Hop Vibes
+https://ice4.abradio.cz/hiphopvibes128.mp3
+# 72FM: https://72fm.com/station/8a95e95e-a4b6-4836-a742-8f37322ee3cf?source=m3u
+#EXTINF:-1 tvg-logo="https://www.impuls.cz/images/orig_null_null_3ccdcd90057b8e2f60c3d07589d95171.png" group-title="Czechia" radio="true",KEMP Impuls
+https://stream.sepia.sk:8000/kemp128.mp3
+# 72FM: https://72fm.com/station/136a0e3e-ea3b-4901-a1de-520b76c45f2d?source=m3u
+#EXTINF:-1 tvg-logo="https://musicdreamer.cz/assets/img/apple-touch-icon.png" group-title="Czechia" radio="true",Music Dreamer
+https://icecast9.play.cz/music-dreamer.mp3
+# 72FM: https://72fm.com/station/66a60aac-af73-420d-acaf-f6199bd37e56?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",no name
+http://12901.cloudrad.io:9306/live
+# 72FM: https://72fm.com/station/ace2c8dd-1820-40ff-979f-db279cd774a5?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",RADIO BEST OF ROCK
+https://ice4.abradio.cz/bestofrock128.mp3
+# 72FM: https://72fm.com/station/35abfd3f-c0d4-4bf3-99e6-930ced053888?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio Chillout
+https://ice4.abradio.cz/chillout128.mp3
+# 72FM: https://72fm.com/station/1846fbb2-f95c-4852-b7cb-bf830a53c914?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Radio Dechovka
+http://37.46.208.57:8000/stream-128.mp3
+# 72FM: https://72fm.com/station/7d6cd39f-fe7f-42b4-ad40-a04c22aab172?source=m3u
+#EXTINF:-1 group-title="Czechia" radio="true",Rádio Krokodýl FM
+https://icecast4.play.cz/krokodyl128.mp3
 # 72FM: https://72fm.com/station/ab5960c0-aa0e-4b8c-bd96-a9dc69142b48?source=m3u
 #EXTINF:-1 tvg-logo="https://p.53326.com/png/bigpic/202211/electronics/radio_PNG91620.jpg" group-title="Czechia" radio="true",StreamCP Demo FM
 https://streamcp.eu/assets/demo.mp3

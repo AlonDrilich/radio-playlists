@@ -1,12 +1,15 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 5
+ stream_data: 8
  stream_data[0]: "http://s1.radio.lclhst.net:1437/r1|LCLHST R1|Electro sets|ENG|128|0"
  stream_data[1]: "http://s1.radio.lclhst.net:1437/r2|LCLHST R2|Electro sets|ENG|128|0"
  stream_data[2]: "https://s2.reliastream.com/proxy/rumcayme?mp=/stream|Bahamianor Nuttin 92.5 FM|Caribbean|ENG|128|0"
  stream_data[3]: "http://radio.lclhst.net:1337/r2|Minimal, Techno, Electro Sets @ http://radio.lclhst.net/|Various|BS|128|0"
  stream_data[4]: "https://stream.radiojar.com/01d8c449cyduv|103 The Beat|Pop|ENG|128|0"
+ stream_data[5]: "https://bahamas.radioantennaweb.com/Freeport|AW Freeport|Bahamas|ENG|320|0"
+ stream_data[6]: "https://stream.zeno.fm/51m7pxn8508uv|Vogue Play BHS|Bahamas|ENG|128|0"
+ stream_data[7]: "https://morefmbahamas.radioca.st/stream|MORE 94 FM|Bahamas|ENG|320|0"
 }
 
 }

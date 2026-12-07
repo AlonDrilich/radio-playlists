@@ -112,12 +112,12 @@ https://stream2.datacenter.by/mvradio
 # 72FM: https://72fm.com/station/b78384bb-d173-47b4-9886-2d447759afdb?source=m3u
 #EXTINF:-1 tvg-logo="https://www.prfm.ru/logo/radio-stalitsa-130.jpg" group-title="Belarus" radio="true",Радыё Сталiца
 https://media2.datacenter.by/stream/stalica/stream
-# 72FM: https://72fm.com/station/3676db62-4923-44d2-80c3-9e7e423cec6d?source=m3u
-#EXTINF:-1 tvg-logo="https://www.phonostar.de/images/auto_created/zefir_fm184x184.png" group-title="Belarus" radio="true",Zefir FM
-https://stream2.datacenter.by/zefirfm
 # 72FM: https://72fm.com/station/41363e63-9606-40cd-a52a-3689527ead6b?source=m3u
 #EXTINF:-1 group-title="Belarus" radio="true",Radio Unistar
 https://edge2.usp.unistar.by/hls/unistar_main/96k.m3u8
+# 72FM: https://72fm.com/station/3676db62-4923-44d2-80c3-9e7e423cec6d?source=m3u
+#EXTINF:-1 tvg-logo="https://www.phonostar.de/images/auto_created/zefir_fm184x184.png" group-title="Belarus" radio="true",Zefir FM
+https://stream2.datacenter.by/zefirfm
 # 72FM: https://72fm.com/station/88982b08-115b-47dc-8734-4d52386be75b?source=m3u
 #EXTINF:-1 tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/854/monte-carlo-lounge.e897c07c.png" group-title="Belarus" radio="true",Radio Monte Carlo Lounge
 https://strw3.openstream.co/344?aw_0_1st.collectionid%3D7411%26stationId%3D7411%26publisherId%3D164%26k%3D1769798199
@@ -127,18 +127,18 @@ http://de1.internet-radio.com:8173/stream
 # 72FM: https://72fm.com/station/2161c4eb-2d8d-42b0-a480-40b076593332?source=m3u
 #EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/wgfm.png" group-title="Belarus" radio="true",WGFM-Trance
 https://sv.netradio.by/1/128
-# 72FM: https://72fm.com/station/a4dbc173-c863-462a-9707-d28b3dfae714?source=m3u
-#EXTINF:-1 group-title="Belarus" radio="true",Aplus Beat
-http://107.173.210.247:9000/aplus_beat_128
-# 72FM: https://72fm.com/station/c482e799-0794-42f3-b740-acdbb813f19d?source=m3u
-#EXTINF:-1 tvg-logo="https://radioslovo.net/assets/css/img/favicon.ico" group-title="Belarus" radio="true",Открытое Слово Инструментальная музыка
-https://rt.radioslovo.net:4275/stream
-# 72FM: https://72fm.com/station/5c2703d9-2b15-40c9-8805-ff0dd5ddb598?source=m3u
-#EXTINF:-1 group-title="Belarus" radio="true",http://ice-the.musicradio.com/CapitalXTRANationalM
-http://ice-the.musicradio.com/CapitalXTRANationalMP3
 # 72FM: https://72fm.com/station/7239d1b3-2f62-416a-a709-3f69236482d9?source=m3u
 #EXTINF:-1 group-title="Belarus" radio="true",Чайная роза радио
 https://s05.volnorez.com/live-app/788219
+# 72FM: https://72fm.com/station/a4dbc173-c863-462a-9707-d28b3dfae714?source=m3u
+#EXTINF:-1 group-title="Belarus" radio="true",Aplus Beat
+http://107.173.210.247:9000/aplus_beat_128
+# 72FM: https://72fm.com/station/5c2703d9-2b15-40c9-8805-ff0dd5ddb598?source=m3u
+#EXTINF:-1 group-title="Belarus" radio="true",http://ice-the.musicradio.com/CapitalXTRANationalM
+http://ice-the.musicradio.com/CapitalXTRANationalMP3
+# 72FM: https://72fm.com/station/c482e799-0794-42f3-b740-acdbb813f19d?source=m3u
+#EXTINF:-1 tvg-logo="https://radioslovo.net/assets/css/img/favicon.ico" group-title="Belarus" radio="true",Открытое Слово Инструментальная музыка
+https://rt.radioslovo.net:4275/stream
 # 72FM: https://72fm.com/station/29620844-d3b6-48bf-8a61-02554c6cb5d1?source=m3u
 #EXTINF:-1 tvg-logo="https://radioslovo.net/assets/css/img/favicon.ico" group-title="Belarus" radio="true",Открытое Слово Братские встречи
 https://rt.radioslovo.net:4135/stream
@@ -157,9 +157,15 @@ https://radio.anothermusicproject.com:8443/idm
 # 72FM: https://72fm.com/station/82e3af82-7e7e-4009-846b-e3aea9124315?source=m3u
 #EXTINF:-1 group-title="Belarus" radio="true",Aplus.FM Rock
 https://shoutcast.aplus.fm/aplus_rock_256
+# 72FM: https://72fm.com/station/2ac6aada-0800-4fa6-99f3-d5f49fc5b601?source=m3u
+#EXTINF:-1 group-title="Belarus" radio="true",Radio Alesia
+http://hls.alesia.live/alesia/aac_hifi.m3u8
 # 72FM: https://72fm.com/station/f8ed75ce-7b99-46a9-8718-d73ba6ba0283?source=m3u
 #EXTINF:-1 tvg-logo="https://roks.by/assets/logo.svg" group-title="Belarus" radio="true",Radio ROKS
 https://stream.roks.com:8443/live256
+# 72FM: https://72fm.com/station/143b2790-3617-4f8f-a66c-c75c03068700?source=m3u
+#EXTINF:-1 group-title="Belarus" radio="true",Radio Alesia
+https://hls.alesia.live/alesia/aac_hifi.m3u8
 # 72FM: https://72fm.com/station/e994e638-ec90-47fc-8386-4e7af513b614?source=m3u
 #EXTINF:-1 tvg-logo="https://rossard.eu/wp-content/uploads/2026/06/icon-192x192-1.png" group-title="Belarus" radio="true",Radio R
 https://radio.rossard.eu/listen/radio_r/radio.aac
@@ -169,12 +175,6 @@ https://air.alesia.live/alesia
 # 72FM: https://72fm.com/station/945b1b81-44b2-4249-a9ac-865a5e4f28c9?source=m3u
 #EXTINF:-1 group-title="Belarus" radio="true",Pilot FM
 https://edge2.usp.unistar.by/hls/unistar_pilotfm/96k.m3u8?session_id=60c1fba2-77d4-4180-ab07-4f162b47f3fc
-# 72FM: https://72fm.com/station/2ac6aada-0800-4fa6-99f3-d5f49fc5b601?source=m3u
-#EXTINF:-1 group-title="Belarus" radio="true",Radio Alesia
-http://hls.alesia.live/alesia/aac_hifi.m3u8
-# 72FM: https://72fm.com/station/143b2790-3617-4f8f-a66c-c75c03068700?source=m3u
-#EXTINF:-1 group-title="Belarus" radio="true",Radio Alesia
-https://hls.alesia.live/alesia/aac_hifi.m3u8
 # 72FM: https://72fm.com/station/d651e0ed-3fa6-4af7-96df-6cbddd170aee?source=m3u
 #EXTINF:-1 group-title="Belarus" radio="true",Radio Grodno 101.2 FM
 http://live.alpha.by:7000/tuner_grodno

@@ -34,10 +34,10 @@
     <streamingInternetRadio href="https://cast.savonaallot.fi/savonaallot" />
     <!-- Järviradio -->
     <streamingInternetRadio href="https://jarviradio.radiotaajuus.fi:9000/jr" />
-    <!-- Radioverkko -->
-    <streamingInternetRadio href="http://kuuntele.radioverkko.fi:8000/live" />
     <!-- Kaaos Radio 24h Chill -->
     <streamingInternetRadio href="http://stream.kaaosradio.fi:8000/chill" />
+    <!-- Radioverkko -->
+    <streamingInternetRadio href="http://kuuntele.radioverkko.fi:8000/live" />
     <!-- Radio Dei Kristiinankaupunki -->
     <streamingInternetRadio href="http://isojako.radiodei.fi:8000/kristiinankaupunki" />
     <!-- Radio Patmos -->
@@ -54,10 +54,10 @@
     <streamingInternetRadio href="https://s3.myradiostream.com/4976/listen.mp3" />
     <!-- Radio Dei Pohjanmaa -->
     <streamingInternetRadio href="http://isojako.radiodei.fi:8000/lapua" />
-    <!-- Radio Dei Oulu -->
-    <streamingInternetRadio href="http://isojako.radiodei.fi:8000/oulu" />
     <!-- Radio City -->
     <streamingInternetRadio href="https://streaming.radioplay.fi/fi_radiocity_128.mp3" />
+    <!-- Radio Dei Oulu -->
+    <streamingInternetRadio href="http://isojako.radiodei.fi:8000/oulu" />
     <!-- Radio 957 -->
     <streamingInternetRadio href="https://stream-redirect.bauermedia.fi/radio957/radio957_128.mp3?aw_0_1st.bauer_loggedin=false&amp;aw_0_1st.playerid=BMUK_tunein" />
     <!-- Radio Dei Rovaniemi -->
@@ -76,48 +76,48 @@
     <streamingInternetRadio href="https://stream.dei.fi:8443/lahti" />
     <!-- Radio Sandels -->
     <streamingInternetRadio href="https://radiosandels.radiotaajuus.fi:9050/radio" />
-    <!-- Radio Tempo -->
-    <streamingInternetRadio href="https://cast.radiotempo.fi/radiotempo" />
     <!-- HYPR demoscene radio -->
     <streamingInternetRadio href="https://hypr.website/hypr.mp3" />
+    <!-- Radio Tempo -->
+    <streamingInternetRadio href="https://cast.radiotempo.fi/radiotempo" />
     <!-- DOUBLECLAP RADIO -->
     <streamingInternetRadio href="https://s3.radio.co/scfd7273b2/low" />
+    <!-- Radio Helsinki -->
+    <streamingInternetRadio href="https://stream.radiohelsinki.fi/stream" />
     <!-- NinjaBox 24/7 -->
     <streamingInternetRadio href="https://djuplink.com/ninjabox.mp3" />
     <!-- REPLAY NEWS - Suomi -->
     <streamingInternetRadio href="https://replaynewsfi.ice.infomaniak.ch/replaynewsfi-128.mp3" />
-    <!-- Radio Ramona -->
-    <streamingInternetRadio href="https://stream.protonbroadcast.com:8443/ramona.mp3" />
     <!-- Radio Sun -->
     <streamingInternetRadio href="https://st.downtime.fi/sun.mp3" />
-    <!-- Radio Kaakko -->
-    <streamingInternetRadio href="https://wr2.downtime.fi/kaakko.mp3" />
-    <!-- Radio Helsinki -->
-    <streamingInternetRadio href="https://stream.radiohelsinki.fi/stream" />
     <!-- FugeFM -->
     <streamingInternetRadio href="https://streaming.broadcast.radio/fugefm" />
-    <!-- Radio Classic -->
-    <streamingInternetRadio href="https://streaming.radioplay.fi/fi_classic_128.mp3" />
+    <!-- Radio Ramona -->
+    <streamingInternetRadio href="https://stream.protonbroadcast.com:8443/ramona.mp3" />
+    <!-- Radio Kaakko -->
+    <streamingInternetRadio href="https://wr2.downtime.fi/kaakko.mp3" />
     <!-- FinnRadio -->
     <streamingInternetRadio href="https://servidor39-5.brlogic.com:7076/live" />
+    <!-- Radio Classic -->
+    <streamingInternetRadio href="https://streaming.radioplay.fi/fi_classic_128.mp3" />
     <!-- Kerhoradio -->
     <streamingInternetRadio href="https://c40.radioboss.fm:8056/stream" />
-    <!-- Kesäseuraradio -->
-    <streamingInternetRadio href="https://kesaseuraradio.out.airtime.pro/kesaseuraradio_b" />
     <!-- Radio Moreeni -->
     <streamingInternetRadio href="https://moreenistream.tuni.fi/moreeni.mp3" />
+    <!-- Kesäseuraradio -->
+    <streamingInternetRadio href="https://kesaseuraradio.out.airtime.pro/kesaseuraradio_b" />
     <!-- Radio Vaasa -->
     <streamingInternetRadio href="https://stream.protonbroadcast.com:8443/radiovaasa.mp3" />
     <!-- RollFM -->
     <streamingInternetRadio href="https://rollfm.online/" />
-    <!-- Radio W&M -->
-    <streamingInternetRadio href="https://stream.zeno.fm/qgeotx9vzpluv" />
-    <!-- Radio Boofi -->
-    <streamingInternetRadio href="https://radio.iranian.fi/listen/vip/radio.mp3" />
-    <!-- Radio Mega -->
-    <streamingInternetRadio href="https://streaming.radioplay.fi/fi_radiomega_128.mp3" />
     <!-- Radio Musa -->
     <streamingInternetRadio href="http://n09.radiojar.com/n6yg5q0z8vzuv.m4a" />
+    <!-- Radio Boofi -->
+    <streamingInternetRadio href="https://radio.iranian.fi/listen/vip/radio.mp3" />
+    <!-- Radio W&M -->
+    <streamingInternetRadio href="https://stream.zeno.fm/qgeotx9vzpluv" />
+    <!-- Radio Mega -->
+    <streamingInternetRadio href="https://streaming.radioplay.fi/fi_radiomega_128.mp3" />
     <!-- Pride Radio -->
     <streamingInternetRadio href="https://streaming.radioplay.fi/fi_pride_128.mp3" />
     <!-- Radio Auran Aallot -->
@@ -132,6 +132,20 @@
     <streamingInternetRadio href="https://stream.haul.fm/haulmpfm.mp3" />
     <!-- Radio City Kiekkoradio -->
     <streamingInternetRadio href="https://wr2.downtime.fi/kiekko.mp3" />
+    <!-- Radio Smeagol -->
+    <streamingInternetRadio href="https://radio-smeagol.top/live.mp3" />
     <!-- Fin Est FM -->
     <streamingInternetRadio href="https://shoutcast.finestfm.fi/;" />
+    <!-- MOI Web Radio -->
+    <streamingInternetRadio href="https://everestcast.streams.ovh/MOIWebRadio" />
+    <!-- Utajärven seurakunnan Kirkkoradio -->
+    <streamingInternetRadio href="https://listen.radioking.com/radio/486611/stream/543311" />
+    <!-- Radio Kempele -->
+    <streamingInternetRadio href="https://listen.radioking.com/radio/283663/stream/329548" />
+    <!-- Radio SuomiRock -->
+    <streamingInternetRadio href="https://live-bauerfi.sharp-stream.com/fi_suomirock_128.mp3?direct=true" />
+    <!-- ReggaeNord -->
+    <streamingInternetRadio href="https://a10.asurahosting.com:7700/radio.mp3" />
+    <!-- RQL -->
+    <streamingInternetRadio href="https://a8.asurahosting.com:8140/radio.mp3" />
 </streamingInternetRadios>

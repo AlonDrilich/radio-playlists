@@ -1,7 +1,7 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 16
+ stream_data: 18
  stream_data[0]: "http://66.248.205.220:8400/stream|sham fm|Various|ARA|128|0"
  stream_data[1]: "http://usa6.fastcast4u.com:5109/live|\xd9\x82\xd8\xaf\xd9\x8a\xd9\x85 FM|Classical|SY|96|0"
  stream_data[2]: "http://edge.mixlr.com/channel/qtgru|Arta Radio|Various|ARA|128|0"
@@ -14,10 +14,12 @@ live_stream_def : .live_streams {
  stream_data[9]: "https://stream-156.zeno.fm/4luag56o066uv|Emaar FM Radio|Various|ARA|128|0"
  stream_data[10]: "https://asima.out.airtime.pro/asima_a|AlAsemeh Radio|Various|ARA|128|0"
  stream_data[11]: "http://ormanland.no-ip.info:8200/mp3|Orman Radio Jabal Alarab|Various|ARA|128|0"
- stream_data[12]: "https://stream.damasradio.fm/radio|Damascus Radio \xd8\xa7\xd9\x95\xd8\xb0\xd8\xa7\xd8\xb9\xd8\xa9 \xd8\xaf\xd9\x85\xd8\xb4\xd9\x82|Various|ARA|128|0"
- stream_data[13]: "https://radio.farah.fm/|Farah FM|Various|SY|96|0"
- stream_data[14]: "http://149.255.60.194:8008/stream|Radio Yeraz|Armenian|ARM|128|0"
- stream_data[15]: "https://stream.zeno.fm/sq7ntk6zlaquv|\xd8\xb9\xd8\xa8\xd8\xaf \xd8\xa7\xd9\x84\xd9\x84\xd9\x87 \xd8\xb3\xd8\xb1\xd8\xa7\xd8\xac \xd8\xa7\xd9\x84\xd8\xaf\xd9\x8a\xd9\x86|Various|SY|128|0"
+ stream_data[12]: "https://radio.farah.fm/|Farah FM|Various|SY|96|0"
+ stream_data[13]: "http://149.255.60.194:8008/stream|Radio Yeraz|Armenian|ARM|128|0"
+ stream_data[14]: "https://stream.zeno.fm/sq7ntk6zlaquv|\xd8\xb9\xd8\xa8\xd8\xaf \xd8\xa7\xd9\x84\xd9\x84\xd9\x87 \xd8\xb3\xd8\xb1\xd8\xa7\xd8\xac \xd8\xa7\xd9\x84\xd8\xaf\xd9\x8a\xd9\x86|Various|SY|128|0"
+ stream_data[15]: "https://stream.zeno.fm/sb6wmu58938uv|Middle East Agape Radio - \xd8\xb5\xd9\x88\xd8\xaa \xd8\xa7\xd9\x84\xd9\x85\xd8\xad\xd8\xa8\xd8\xa9 \xd8\xa7\xd9\x84\xd8\xb4\xd8\xb1\xd9\x82 \xd8\xa7\xd9\x84\xd8\xa7\xd9\x94\xd9\x88\xd8\xb3\xd8\xb7|Middle-east|ARA|128|0"
+ stream_data[16]: "https://stream.radiojar.com/x80daa284bkvv|Djinni Radio|Middle-east|ARA|128|0"
+ stream_data[17]: "https://stream.zeno.fm/4luag56o066uv|EmaarFM|Middle-east|ARA|128|0"
 }
 
 }

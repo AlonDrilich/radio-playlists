@@ -103,36 +103,36 @@ https://cdn.istoikona.com/politis/live/icecast.audio
 # 72FM: https://72fm.com/station/5c8ec37e-f584-4af2-93d7-d942ae6bf41c?source=m3u
 #EXTINF:-1 tvg-logo="https://kissfm.com.cy/wp-content/uploads/2016/04/Untitled-5.png" group-title="Cyprus" radio="true",KISS FM 89.0 - 88.5
 https://securestreams3.autopo.st:1417/89FM
-# 72FM: https://72fm.com/station/971985c2-f082-4513-8e65-715c988a0ced?source=m3u
-#EXTINF:-1 tvg-logo="https://logosradio.com.cy/assets/images/o-alithinos-logos-1.png" group-title="Cyprus" radio="true",Ο Αληθινός Λόγος 93.3 Λευκωσία - Ιερά Αρχιεπισκοπή Κύπρου
-http://r1.cloudskep.com/radio/agiosdemetrios/icecast.audio
 # 72FM: https://72fm.com/station/f755cfdd-7d89-409d-84b7-a7fa8158589d?source=m3u
 #EXTINF:-1 group-title="Cyprus" radio="true",VIVA FM 104.3
 https://stream1.themediasite.co.uk/8060/stream
+# 72FM: https://72fm.com/station/971985c2-f082-4513-8e65-715c988a0ced?source=m3u
+#EXTINF:-1 tvg-logo="https://logosradio.com.cy/assets/images/o-alithinos-logos-1.png" group-title="Cyprus" radio="true",Ο Αληθινός Λόγος 93.3 Λευκωσία - Ιερά Αρχιεπισκοπή Κύπρου
+http://r1.cloudskep.com/radio/agiosdemetrios/icecast.audio
 # 72FM: https://72fm.com/station/a217bafc-5165-46cf-9d78-142809f9efe8?source=m3u
 #EXTINF:-1 tvg-logo="https://resources.live24.gr/resources/images/stations/c69cf970-f33b-4c0e-ac4e-5a5ab8d17c81.png" group-title="Cyprus" radio="true",Ναυάγιο
 https://radio-navagio.com/stream
-# 72FM: https://72fm.com/station/83f965c4-a71d-439e-949b-45621908dd8b?source=m3u
-#EXTINF:-1 tvg-logo="https://rockfmcyprus.com/wp-content/uploads/2019/06/rock-fm-cyprus-logo-gold-retina.webp" group-title="Cyprus" radio="true",Rock FM Cyprus
-https://live3.istoikona.net/proxy/rockfm/stream
 # 72FM: https://72fm.com/station/46927910-5bd1-4142-aac9-73e12942e9d3?source=m3u
 #EXTINF:-1 tvg-logo="https://sport-fm.com.cy/wp-content/uploads/2024/06/cropped-cropped-cropped-logo.png" group-title="Cyprus" radio="true",Super Sport FM
 https://r1.cloudskep.com/radio3/supersportfm/icecast.audio
+# 72FM: https://72fm.com/station/83f965c4-a71d-439e-949b-45621908dd8b?source=m3u
+#EXTINF:-1 tvg-logo="https://rockfmcyprus.com/wp-content/uploads/2019/06/rock-fm-cyprus-logo-gold-retina.webp" group-title="Cyprus" radio="true",Rock FM Cyprus
+https://live3.istoikona.net/proxy/rockfm/stream
 # 72FM: https://72fm.com/station/4ca94892-4423-4e82-80c9-e9170f6f582d?source=m3u
 #EXTINF:-1 group-title="Cyprus" radio="true",Lugaradio
 http://91.200.41.23:8000/192.mp3
 # 72FM: https://72fm.com/station/90a9493d-1735-45a4-bf6b-4d85eac05066?source=m3u
 #EXTINF:-1 group-title="Cyprus" radio="true",Enerji
 https://live.enerjiplay.com/stream/enerji
+# 72FM: https://72fm.com/station/97e7c7c1-713e-4998-9f91-66e83460c803?source=m3u
+#EXTINF:-1 tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" radio="true",Jujube Radio Chinese Classics
+https://jujuberadio.com/chinese
 # 72FM: https://72fm.com/station/552fde98-3aab-4433-b48b-69725b0fcbf9?source=m3u
 #EXTINF:-1 tvg-logo="https://www.mixfmradio.com/upload/design/66e7d8af577fa9.28585462.png" group-title="Cyprus" radio="true",MIX FM Cyprus
 https://strm.mixlive.eu/mixfm/index.m3u8
 # 72FM: https://72fm.com/station/79a6c099-452c-42f3-88c3-6cfa563a7c2b?source=m3u
 #EXTINF:-1 tvg-logo="https://www.imlemesou.org/images/logo3.png" group-title="Cyprus" radio="true",Ι.Μ.Λεμεσού
 http://194.154.128.242:9090/stream.mp3
-# 72FM: https://72fm.com/station/97e7c7c1-713e-4998-9f91-66e83460c803?source=m3u
-#EXTINF:-1 tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" radio="true",Jujube Radio Chinese Classics
-https://jujuberadio.com/chinese
 # 72FM: https://72fm.com/station/7e738aa1-e7af-4e4f-81f4-c1bcd0668e22?source=m3u
 #EXTINF:-1 tvg-logo="https://i.ibb.co/PvF4MK0D/20260919-231600.jpg" group-title="Cyprus" radio="true",Greek Laika Nonstop Radio
 https://radio.greeklaika.com/listen/greek_laika_nonstop_radio/radio.mp3
@@ -145,45 +145,111 @@ https://server.streamcasthd.com:7092/;
 # 72FM: https://72fm.com/station/2e1501dc-dbb8-47d2-bca6-e848107d22c4?source=m3u
 #EXTINF:-1 tvg-logo="https://radioturbo21.com/favicon.ico" group-title="Cyprus" radio="true",Radio Turbo21
 https://radioturbo21.com/radio/stream
-# 72FM: https://72fm.com/station/1064b224-2700-4d55-979f-b1a570211289?source=m3u
-#EXTINF:-1 group-title="Cyprus" radio="true",Radio T.O.A
-https://live3.istoikona.net/proxy/radiotoa/stream
 # 72FM: https://72fm.com/station/8b7436cc-4503-4de5-8db1-d6368eb23a7e?source=m3u
 #EXTINF:-1 tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" radio="true",Jujube Radio Classic Rock
 https://jujuberadio.com/classicrock
-# 72FM: https://72fm.com/station/41660c82-d479-4e59-a64c-dc616927c237?source=m3u
-#EXTINF:-1 tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" radio="true",Jujube Radio Dance Hits
-https://jujuberadio.com/dance
+# 72FM: https://72fm.com/station/1064b224-2700-4d55-979f-b1a570211289?source=m3u
+#EXTINF:-1 group-title="Cyprus" radio="true",Radio T.O.A
+https://live3.istoikona.net/proxy/radiotoa/stream
+# 72FM: https://72fm.com/station/c8129e5e-b525-4fd8-b387-db23d138baaf?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=BFBS+Cyprus&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",BFBS Cyprus
+https://listen-ssvcbfbs.sharp-stream.com/ssvcbfbs8.aac
+# 72FM: https://72fm.com/station/69cacf81-afe6-4e8c-b35b-6cfdbc11abc4?source=m3u
+#EXTINF:-1 group-title="Cyprus" radio="true",ANT1 Cyprus
+https://r1.cloudskep.com/radio2/ant1fm/icecast.audio
 # 72FM: https://72fm.com/station/f4277c57-b4af-4bfb-8d7a-3c043bd9aa2c?source=m3u
 #EXTINF:-1 tvg-logo="https://lradio.in/img/lugaradio_logo.jpg" group-title="Cyprus" radio="true",Lugaradio
 https://91.200.41.23:8443/192/stream
-# 72FM: https://72fm.com/station/860bed25-d8b1-4266-8d82-a33965242a61?source=m3u
-#EXTINF:-1 group-title="Cyprus" radio="true",CYBC 1
-https://r1.cloudskep.com/cybcr/cybc1/playlist.m3u8
-# 72FM: https://72fm.com/station/7022dcf0-2e31-42e8-a24e-dc4edab9106e?source=m3u
-#EXTINF:-1 group-title="Cyprus" radio="true",Jujube Radio Hits
-https://jujuberadio.com/live
+# 72FM: https://72fm.com/station/41660c82-d479-4e59-a64c-dc616927c237?source=m3u
+#EXTINF:-1 tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" radio="true",Jujube Radio Dance Hits
+https://jujuberadio.com/dance
 # 72FM: https://72fm.com/station/1439b51e-70dc-4335-92c5-d100609ce81c?source=m3u
 #EXTINF:-1 tvg-logo="https://jujuberadio.com/favicon.ico" group-title="Cyprus" radio="true",Jujube Radio Party Classics
 https://jujuberadio.com/partyclassics
-# 72FM: https://72fm.com/station/5410588b-6614-48e6-9b88-8f372f8512f8?source=m3u
-#EXTINF:-1 tvg-logo="https://api.enerjiplay.com/uploads/images/file-1779347508013-389877087.jpg" group-title="Cyprus" radio="true",Capital Radio
-https://radyo1.radyo-dinle.tc/8256/stream
-# 72FM: https://72fm.com/station/1ed3fcdb-1931-49c2-b99b-012e82bdc0b5?source=m3u
-#EXTINF:-1 tvg-logo="https://api.enerjiplay.com/uploads/images/file-1776357457113-57733641.jpg" group-title="Cyprus" radio="true",Radyo Sim
-https://live.enerjiplay.com/stream/radyosim
-# 72FM: https://72fm.com/station/4b8bfd19-d718-4ebc-b306-e389cab6b70c?source=m3u
-#EXTINF:-1 group-title="Cyprus" radio="true",CYBC 3
-https://r1.cloudskep.com/cybcr/cybc3/playlist.m3u8
-# 72FM: https://72fm.com/station/c71f6771-1962-478c-b373-668d418fe08f?source=m3u
-#EXTINF:-1 tvg-logo="https://barkingcats.live/wp-content/uploads/2021/01/logo-circle.png" group-title="Cyprus" radio="true",Barking Cats
-https://stream.radiojar.com/metdnagugs8uv
+# 72FM: https://72fm.com/station/7022dcf0-2e31-42e8-a24e-dc4edab9106e?source=m3u
+#EXTINF:-1 group-title="Cyprus" radio="true",Jujube Radio Hits
+https://jujuberadio.com/live
+# 72FM: https://72fm.com/station/860bed25-d8b1-4266-8d82-a33965242a61?source=m3u
+#EXTINF:-1 group-title="Cyprus" radio="true",CYBC 1
+https://r1.cloudskep.com/cybcr/cybc1/playlist.m3u8
 # 72FM: https://72fm.com/station/5309c12b-ef84-43a2-8e6b-1d9d994bea01?source=m3u
 #EXTINF:-1 tvg-logo="https://api.enerjiplay.com/uploads/images/file-1779347661585-346247390.jpg" group-title="Cyprus" radio="true",Capital Turk
 https://radyo1.radyo-dinle.tc/8210/stream
+# 72FM: https://72fm.com/station/0c7e55ed-4b05-4273-82b3-be67e08c0ada?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Butterfy+Radio+Greek&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Butterfy Radio Greek
+https://stream.zeno.fm/qq324f8k3uhvv
+# 72FM: https://72fm.com/station/5410588b-6614-48e6-9b88-8f372f8512f8?source=m3u
+#EXTINF:-1 tvg-logo="https://api.enerjiplay.com/uploads/images/file-1779347508013-389877087.jpg" group-title="Cyprus" radio="true",Capital Radio
+https://radyo1.radyo-dinle.tc/8256/stream
+# 72FM: https://72fm.com/station/8df8bbc1-cb2d-403d-ae46-a42413f47974?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=%CE%A0%CE%A1%CE%A9%CE%A4%CE%9F+LIVE&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",ΠΡΩΤΟ LIVE
+https://r1.cloudskep.com/cybcr/cybc1/icecast.audio
+# 72FM: https://72fm.com/station/29dc6d8b-7084-42ba-b6f3-e84a789fd61d?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Bayrak+Radyosu&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Bayrak Radyosu
+http://sc.brtk.net:8002/*.mp3
 # 72FM: https://72fm.com/station/f8e3a9e1-dd9b-42a7-a25c-18b2826791ac?source=m3u
 #EXTINF:-1 tvg-logo="https://api.enerjiplay.com/uploads/images/file-1779347545583-640839459.jpg" group-title="Cyprus" radio="true",Play FM
 https://radyo.playfm.com.tr/listen/playfm/playfm.mp3
-# 72FM: https://72fm.com/station/179c916e-99eb-4b1d-879f-222342a4d442?source=m3u
-#EXTINF:-1 tvg-logo="https://api.enerjiplay.com/uploads/images/file-1779347445479-770896593.jpg" group-title="Cyprus" radio="true",Radyo Juke
-https://stream.netradyom.com/listen/radyojuke/radio.mp3
+# 72FM: https://72fm.com/station/f8aceaee-6657-4c11-bf55-ef4ecd8ff419?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+RockLineWorld&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Radio RockLineWorld
+https://listen.radioking.com/radio/80332/stream/118495
+# 72FM: https://72fm.com/station/7f6ecc01-bf52-4122-9831-47f3bd993e32?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Yd%C3%BC+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Ydü FM
+https://live.enerjiplay.com/stream/campusydu
+# 72FM: https://72fm.com/station/e7adaae3-2916-4f67-8da2-8b870db180d4?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=%CE%A1%CE%AC%CE%B4%CE%B9%CE%BF+%CE%9D%CE%B1%CF%85%CE%AC%CE%B3%CE%B9%CE%BF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Ράδιο Ναυάγιο
+https://cast.loiz.org/radio/8000/stream.mp3
+# 72FM: https://72fm.com/station/a676be88-dc7f-4250-8e4f-9f951673ea47?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=AW+Radio+Larnaca&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",AW Radio Larnaca
+https://cyprus.radioantennaweb.com/Larnaca
+# 72FM: https://72fm.com/station/bb9c11bc-d15f-43f7-b3d1-63709db119f4?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=K%C4%B1br%C4%B1s+Sim+Radyo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Kıbrıs Sim Radyo
+http://88.255.211.12:8000/stream.mp3
+# 72FM: https://72fm.com/station/56a7a07f-34a1-4e7a-bf2a-46adff393ea4?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+%CE%94%CE%AF%CE%B5%CF%83%CE%B7+101.1+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Radio Δίεση 101.1 FM
+https://r1.cloudskep.com/radio/diesi/icecast.audio
+# 72FM: https://72fm.com/station/1ed3fcdb-1931-49c2-b99b-012e82bdc0b5?source=m3u
+#EXTINF:-1 tvg-logo="https://api.enerjiplay.com/uploads/images/file-1776357457113-57733641.jpg" group-title="Cyprus" radio="true",Radyo Sim
+https://live.enerjiplay.com/stream/radyosim
+# 72FM: https://72fm.com/station/209b07be-4df8-406b-83ba-aab6d300f2b5?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Astra+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Astra FM
+https://securestreams2.autopo.st:1106/stream
+# 72FM: https://72fm.com/station/6796f66a-731e-44ae-b695-52650e42ff95?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Astra+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Astra FM
+http://radio.dialogos.com.cy:8000/stream
+# 72FM: https://72fm.com/station/c71f6771-1962-478c-b373-668d418fe08f?source=m3u
+#EXTINF:-1 tvg-logo="https://barkingcats.live/wp-content/uploads/2021/01/logo-circle.png" group-title="Cyprus" radio="true",Barking Cats
+https://stream.radiojar.com/metdnagugs8uv
+# 72FM: https://72fm.com/station/9e7137f7-f6e4-42ad-8973-97be894b5ff0?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Butterfly+Radio+Cyprus&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Butterfly Radio Cyprus
+https://stream.zeno.fm/5a5phs9qkkhvv
+# 72FM: https://72fm.com/station/0217587d-5907-4904-9e7c-481116de4ea2?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=CyprusFunkStation&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",CyprusFunkStation
+http://philae.shoutca.st:8201/stream
+# 72FM: https://72fm.com/station/97324128-10fc-4dda-bf6b-508db2e15d96?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Guaba+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Guaba Radio
+https://eco.onestreaming.com/proxy/guaba/stream
+# 72FM: https://72fm.com/station/53ecfee4-3845-4671-880e-dfc920ee43d6?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Habibi+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Habibi FM
+https://stream.zeno.fm/3mpx1mjmusctv
+# 72FM: https://72fm.com/station/796261f2-4a78-4da4-bc4d-7a3114346515?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Kanali+7&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Kanali 7
+http://live.kanali7.com:4012/stream.mp3
+# 72FM: https://72fm.com/station/9cba86e7-e0f7-4d05-bf66-76ccc02dfa1d?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=NRG+T%C3%BCrk%C3%A7e+Rap&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",NRG Türkçe Rap
+https://live.nrgplay.com/stream/turkcerap
+# 72FM: https://72fm.com/station/fe9b2608-0f47-4923-bcb3-47850b0278a3?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Sfera&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Radio Sfera
+https://netradio.live24.gr/sfera4132
+# 72FM: https://72fm.com/station/c02e32cc-d603-43e3-ab80-10abce502af5?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=RadioSama&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",RadioSama
+https://radio.radiosama.org/sama_64
+# 72FM: https://72fm.com/station/2515ef26-10e2-45b9-aa40-896069c6621f?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Studio64+%CE%A1%CE%B1%CE%B4%CE%B9%CF%8C%CF%86%CF%89%CE%BD%CE%BF&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Studio64 Ραδιόφωνο
+https://c16.radioboss.fm:8459/stream
+# 72FM: https://72fm.com/station/4b8bfd19-d718-4ebc-b306-e389cab6b70c?source=m3u
+#EXTINF:-1 group-title="Cyprus" radio="true",CYBC 3
+https://r1.cloudskep.com/cybcr/cybc3/playlist.m3u8
+# 72FM: https://72fm.com/station/7d7e2375-ed6b-42d7-961b-874aacaf6c2c?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Old+Town+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Cyprus" radio="true",Old Town Radio
+https://stream.radiojar.com/3emwf2xgam8uv

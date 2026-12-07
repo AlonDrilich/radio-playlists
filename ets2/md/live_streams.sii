@@ -1,7 +1,7 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 20
+ stream_data: 29
  stream_data[0]: "http://93.115.137.75:8000/aquarellefm.mp3|Aquarelle FM|Various|ROM|128|0"
  stream_data[1]: "http://live.prodjradio.net:8000/;|LOVE PRO Dj Radio Chisinau|Pop|ROM|320|0"
  stream_data[2]: "http://radiolive.studentus.md:8000/live|Radio Studentus|Hits|MOL|128|0"
@@ -9,19 +9,28 @@ live_stream_def : .live_streams {
  stream_data[4]: "https://asculta.radiorfi.ro/live.mp3|Radio RFI Moldova|Various|ENG|128|0"
  stream_data[5]: "https://cdn.cybercdn.live/Pervoia/Audio/icecast.audio|\xd0\x9f\xd0\xb5\xd1\x80\xd0\xb2\xd0\xbe\xd0\xb5 \xd1\x80\xd0\xb0\xd0\xb4\xd0\xb8\xd0\xbe \xd0\xb2 \xd0\xb2\xd0\xb0\xd1\x88\xd0\xb5\xd0\xbc \xd0\xbc\xd0\xbe\xd0\xb1\xd0\xb8\xd0\xbb\xd1\x8c\xd0\xbd\xd0\xbe\xd0\xbc|Various|MD|128|0"
  stream_data[6]: "https://stream-151.zeno.fm/ttofovumhg1vv?zs=3vmFlLhiROOIFik2GUoxgw|Radio Fresh MD|Pop|MD|128|0"
- stream_data[7]: "http://radiolive.trm.md:8000/RM-muzical-256|Radio Moldova Muzical|Folk|ENG|256|0"
- stream_data[8]: "https://stream.radioplai.md/live|Radio Plai|Folk|ROM|128|0"
+ stream_data[7]: "https://stream.radioplai.md/live|Radio Plai|Folk|ROM|128|0"
+ stream_data[8]: "http://radiolive.trm.md:8000/RM-muzical-256|Radio Moldova Muzical|Folk|ENG|256|0"
  stream_data[9]: "http://radiolive.trm.md:8000/RC-Actualitati|Radio Moldova|Folk|ROM|320|0"
- stream_data[10]: "http://s02.radio-tochka.com:8020/radio?type=.mp3|Haliz Gagauz Radiosu - GRT|Folk|GAG|96|0"
- stream_data[11]: "https://a3.asurahosting.com/listen/dance_house_hits/radio-192.mp3%20(320kbps%20MP3)|DeepNova Radio - DanceNova|Club hits|MD|192|0"
+ stream_data[10]: "https://a3.asurahosting.com/listen/dance_house_hits/radio-192.mp3%20(320kbps%20MP3)|DeepNova Radio - DanceNova|Club hits|MD|192|0"
+ stream_data[11]: "http://s02.radio-tochka.com:8020/radio?type=.mp3|Haliz Gagauz Radiosu - GRT|Folk|GAG|96|0"
  stream_data[12]: "https://aiciascult.eu/radio|Focul din Vatra|Dance|MD|192|0"
  stream_data[13]: "https://radio4.dixi.md/listen/hit_fm_latino_hits/radio.mp3|HIT FM Latino Hits|Latin|POR|128|0"
- stream_data[14]: "https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1|Glowwave-FM|Various|MD|320|0"
- stream_data[15]: "http://myradio24.org/donsergio|Nebula-Radio|Various|MD|128|0"
+ stream_data[14]: "http://myradio24.org/donsergio|Nebula-Radio|Various|MD|128|0"
+ stream_data[15]: "https://wavehub.uk/api/functions/stationStream?uuid=1cf33481-5bc1-4e66-a95f-9d5278542df1|Glowwave-FM|Various|MD|320|0"
  stream_data[16]: "https://radio.realitatea.group/realitatea|Realitatea FM|Oldies|MD|320|0"
  stream_data[17]: "https://ssl.omegahost.ro/9998/stream|RadioBEAT|Pop|MD|128|0"
- stream_data[18]: "https://radiodar.md/stream.php|Radio Dar|Folk|ROM|128|0"
- stream_data[19]: "https://radio-soundads.webdelo.com/listen/soundads/radio.mp3|SoundAds|Various|MD|192|0"
+ stream_data[18]: "https://stream.noroc.tv/radionoroc_128|Radio Noroc|Eastern-europe|ROM|128|0"
+ stream_data[19]: "http://217.26.167.180:8081/broadwave.mp3|Europa Plus Moldova|Eastern-europe|ROM|128|0"
+ stream_data[20]: "https://radiodar.md/stream.php|Radio Dar|Folk|ROM|128|0"
+ stream_data[21]: "https://stream.newradio.md/stream|\xd0\x9d\xd0\xbe\xd0\xb2\xd0\xbe\xd0\xb5 \xd0\xa0\xd0\xb0\xd0\xb4\xd0\xb8\xd0\xbe|Eastern-europe|ROM|192|0"
+ stream_data[22]: "https://radio-srv1.11one.ru/xradio.mp3|xTream Dance|Eastern-europe|ROM|192|0"
+ stream_data[23]: "https://stream.zeno.fm/z35nzzcnuqruv|xTream Radio|Eastern-europe|ROM|128|0"
+ stream_data[24]: "https://radio7.md/stream/mountr7.mp3|Radio 7|Eastern-europe|ROM|192|0"
+ stream_data[25]: "https://radio1.md/r1|Radio ONE|Eastern-europe|ROM|320|0"
+ stream_data[26]: "https://radio-soundads.webdelo.com/listen/soundads/radio.mp3|SoundAds|Various|MD|192|0"
+ stream_data[27]: "https://ruradio.md/ruradio|\xd0\x9b\xd1\x8e\xd0\xb1\xd0\xb8\xd0\xbc\xd0\xbe\xd0\xb5 \xd0\xa0\xd0\xb0\xd0\xb4\xd0\xb8\xd0\xbe|Eastern-europe|ROM|128|0"
+ stream_data[28]: "http://asculta.logos.md:10000/live|Radio Logos|Eastern-europe|ROM|96|0"
 }
 
 }

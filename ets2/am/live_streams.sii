@@ -1,15 +1,19 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 8
+ stream_data: 12
  stream_data[0]: "https://streams.radio.co/sa0bf8ec29/listen?sid=1|Armenian Christian Radio - Bashde Radio|Various|AM|192|0"
- stream_data[1]: "https://am.radioaurora.am/kiss|Kiss FM Armenia|Various|AM|256|0"
- stream_data[2]: "https://eu.stream4cast.com/proxy/marshallfm/stream|Radio Marshall|Various|AM|128|0"
- stream_data[3]: "https://eu.stream4cast.com/proxy/lavradio/stream|Lav Radio|Armenian|ARM|256|0"
- stream_data[4]: "http://212.34.233.78:8000/live|Lratvakan Radio|Armenian|ARM|128|0"
- stream_data[5]: "https://de.auroramedia.am/jazz.mp3|Jazz FM 106.9 Yerevan Radio|Jazz|ARM|256|0"
- stream_data[6]: "https://eu.stream4cast.com/proxy/xfmradio/stream|XFM Radio|Various|AM|256|0"
- stream_data[7]: "https://de.auroramedia.am/aurora.mp3|Radio Aurora Armenia|Various|AM|256|0"
+ stream_data[1]: "https://eu.stream4cast.com/proxy/marshallfm/stream|Radio Marshall|Various|AM|128|0"
+ stream_data[2]: "https://eu.stream4cast.com/proxy/lavradio/stream|Lav Radio|Armenian|ARM|256|0"
+ stream_data[3]: "http://212.34.233.78:8000/live|Lratvakan Radio|Armenian|ARM|128|0"
+ stream_data[4]: "https://eu.stream4cast.com/proxy/xfmradio/stream|XFM Radio|Various|AM|256|0"
+ stream_data[5]: "https://de.auroramedia.am/aurora.mp3|Radio Aurora Armenia|Various|AM|256|0"
+ stream_data[6]: "https://eu1.stream4cast.com/proxy/arradioi/stream|Yerevan FM 101.9|Armenia|ARM|256|0"
+ stream_data[7]: "https://eu.stream4cast.com/proxy/energyfm/stream|Radio Energy|Armenia|ARM|256|0"
+ stream_data[8]: "https://s8.myradiostream.com/15554/listen.mp3|Armenian Gospel Radio|Armenia|ARM|128|0"
+ stream_data[9]: "https://eu1.stream4cast.com/proxy/publicra/stream|Public Radio of Armenia|Armenia|ARM|128|0"
+ stream_data[10]: "https://live.radiomariam.am/RadioMariam|Radio Mariam|Armenia|ARM|128|0"
+ stream_data[11]: "https://cast5.my-control-panel.com/proxy/mher/stream|NSHKHAR|Armenia|ARM|128|0"
 }
 
 }

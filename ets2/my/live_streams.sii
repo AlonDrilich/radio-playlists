@@ -1,15 +1,15 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 30
+ stream_data: 38
  stream_data[0]: "http://eu8.fastcast4u.com:5068/;|Jazz Lounge|Classic jazz|ENG|320|0"
  stream_data[1]: "https://stream.zeno.fm/hiut6cwfoneuv|Slow Rock 90'|Classic rock|MAL|128|0"
  stream_data[2]: "http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KLASIK.mp3|Klasik FM 101,1 MHz|Various|MAL|96|0"
  stream_data[3]: "http://playerservices.streamtheworld.com/api/livestream-redirect/NASIONAL_FM.mp3|Nasional FM 88,5 MHz|Various|MAL|96|0"
  stream_data[4]: "http://167.114.131.90:6156/stream/1/|Impian FM|Classic rock|MY|64|0"
  stream_data[5]: "http://gemersikfm.iradio.work:8000/;|Gemersik FM|Various|MY|128|0"
- stream_data[6]: "http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3|WAI FM IBAN|Ethnic|MAL|96|0"
- stream_data[7]: "http://java.skychatz.org:8080/;stream/1|SkyChatzFM|Mixed|MY|64|0"
+ stream_data[6]: "http://java.skychatz.org:8080/;stream/1|SkyChatzFM|Mixed|MY|64|0"
+ stream_data[7]: "http://playerservices.streamtheworld.com/api/livestream-redirect/WAI_FM_IBAN.mp3|WAI FM IBAN|Ethnic|MAL|96|0"
  stream_data[8]: "http://www.kcfm.org:8000/stream|KCFM Radio|Ballads|MAL|128|0"
  stream_data[9]: "https://stream.zeno.fm/ooaqxeogpfdvv|DJ DUGEM|Dance|MAL|128|0"
  stream_data[10]: "http://live.ltfmonline.com:8000/stream|LTFM Radio|Ballads|MAL|128|0"
@@ -31,7 +31,15 @@ live_stream_def : .live_streams {
  stream_data[26]: "https://stream.zeno.fm/zqxbxkviipcvv|Music Vault FM|Oldies|BRI|128|0"
  stream_data[27]: "https://stream.zeno.fm/z53ycf1iwhnvv|FAKHRULNOIR FM|Various|MY|128|0"
  stream_data[28]: "https://a.tunzilla.com/http://onairnow.ddns.net:8000/chinese.mp3|BIGCOWFM\xe5\xa4\xa7\xe7\x89\x9b\xe7\xbd\x91\xe7\xbb\x9c\xe7\x94\xb5\xe5\x8f\xb0 \xe9\xa9\xac\xe6\x9d\xa5\xe8\xa5\xbf\xe4\xba\x9a\xe4\xb8\xad\xe6\x96\x87\xe7\xbd\x91\xe7\xbb\x9c\xe7\x94\xb5\xe5\x8f\xb0|Ai music|CHI|128|0"
- stream_data[29]: "https://22253.live.streamtheworld.com/BFM_SC|BFM 89.9|Business news|MY|96|0"
+ stream_data[29]: "https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FM.mp3|Suria FM|Adult contemporary|MAL|96|0"
+ stream_data[30]: "https://22253.live.streamtheworld.com/BFM_SC|BFM 89.9|Business news|MY|96|0"
+ stream_data[31]: "https://listen.radioannurmainj.my/proxy/radioannur/stream|Radio Annur|Malaysia|ENG|96|0"
+ stream_data[32]: "https://usa10.fastcast4u.com/voicespl|My Kampus Radio|Malaysia|ENG|320|0"
+ stream_data[33]: "http://s9.voscast.com:7670/|suara rakyat fm|Malaysia|ENG|128|0"
+ stream_data[34]: "https://listen.radioking.com/radio/560261/stream/619850|MACCFM.my|Malaysia|ENG|128|0"
+ stream_data[35]: "https://cast3.my-control-panel.com/proxy/mix2maxfm/live|Mix2MaxFm|Malaysia|ENG|128|0"
+ stream_data[36]: "https://listen.radioking.com/radio/668203/stream/732199|Radio MPSepang|Malaysia|ENG|128|0"
+ stream_data[37]: "http://s6.voscast.com:9748/stream.nsv|Radio Klatekita|Malaysia|ENG|64|0"
 }
 
 }

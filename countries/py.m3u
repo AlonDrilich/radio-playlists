@@ -48,7 +48,7 @@ http://dreamsiteradiocp.com:8090/stream
 https://rds3.desdeparaguay.net/transpopular/transpopular/playlist.m3u8
 # 72FM: https://72fm.com/station/8bf4f5a4-5a45-4f95-a95d-1e8745a77305?source=m3u
 #EXTINF:-1 tvg-logo="https://zeno.fm/apple-icon-120x120.png" group-title="Paraguay" radio="true",Tereré Mix Paraguay
-https://stream-286.surfernetwork.com/a0z8gjrlucluv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhMHo4Z2pybHVjbHV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkRHZ0s2TmJoUWc2SmFpTjFyOE5wV2ciLCJpYXQiOjE3OTU3MzU2MjEsImV4cCI6MTc5NTczNTY4MX0.cEQknle555pqyvtF-pC9bMxL9hziRwAlSoMbSo1KQnY
+https://stream-286.surfernetwork.com/a0z8gjrlucluv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJhMHo4Z2pybHVjbHV2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlREZUFlRl80US15VUVJNGVWc25xTFEiLCJpYXQiOjE3OTYxNjgwNTIsImV4cCI6MTc5NjE2ODExMn0.TdR2RKYEL_wTs_YmMEBQhFZjtVkXov5BFfXJaljBUm0
 # 72FM: https://72fm.com/station/28d68ce9-4775-4882-aa56-2ce9573bc7e6?source=m3u
 #EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240720_160828943.jpg?alt=media&token=f299e9c1-3181-400b-a31c-39bd9b668160" group-title="Paraguay" radio="true",Radio Canal 100.1 FM
 https://rds3.desdeparaguay.net/movcanal100/movcanal100.stream/playlist.m3u8
@@ -67,9 +67,6 @@ http://radio.cdehosting.net:8042/stream
 # 72FM: https://72fm.com/station/6f0d037e-2aef-406d-94d8-85669a0c5f31?source=m3u
 #EXTINF:-1 group-title="Paraguay" radio="true",Vibras 92.7FM
 https://copaco.desdeparaguay.net/movvibras/movvibras.stream/chunklist_w1786225280.m3u8?k=5d1b32cc4cfb2b10be3ecff56d8aeee5e59993cfc1a5234cc73eca0b8b7f7487&exp=1651095717
-# 72FM: https://72fm.com/station/9dc192f2-6a31-4a11-b469-cfbecfa14149?source=m3u
-#EXTINF:-1 tvg-logo="https://turadio.com.py/wp-content/uploads/2022/07/fablog123234.png" group-title="Paraguay" radio="true",Fabulosa FM 104.5
-https://radio.host.com.py:7034/;
 # 72FM: https://72fm.com/station/ffa8a215-71d3-40d7-b97a-fb249e5fef85?source=m3u
 #EXTINF:-1 group-title="Paraguay" radio="true",Radio Monumental 1080 AM
 http://us-b4-p-e-cg11-audio.cdn.mdstrm.com/live-audio-aw/62d81ca6a459e4082203c95b
@@ -124,12 +121,12 @@ http://radio.host.com.py:9452/;
 # 72FM: https://72fm.com/station/46c977ad-6da1-4827-baaf-545079d21a2a?source=m3u
 #EXTINF:-1 tvg-logo="https://educacionfm.com.py/wp-content/uploads/2021/08/favicon-183x300.png" group-title="Paraguay" radio="true",Educación FM 99.7
 https://proxy01.servidorenlinea.net/cdehosting/8050/;
-# 72FM: https://72fm.com/station/db1c07b2-8c87-4b67-b4e8-c30114bed36e?source=m3u
-#EXTINF:-1 tvg-logo="https://radioconcierto.com.py/wp-content/uploads/2018/04/flaicon-2.png" group-title="Paraguay" radio="true",Radio Concierto 89.1
-https://radio.host.com.py/9572/stream
 # 72FM: https://72fm.com/station/5b2c1196-f0ac-46d3-aa25-81179e5dea00?source=m3u
 #EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240707_215147809.jpg?alt=media&token=f575a19f-9671-488a-9d22-3ea89f5ad321" group-title="Paraguay" radio="true",Radio Impacto 95.3 FM
 http://radio.host.com.py:9714/stream
+# 72FM: https://72fm.com/station/db1c07b2-8c87-4b67-b4e8-c30114bed36e?source=m3u
+#EXTINF:-1 tvg-logo="https://radioconcierto.com.py/wp-content/uploads/2018/04/flaicon-2.png" group-title="Paraguay" radio="true",Radio Concierto 89.1
+https://radio.host.com.py/9572/stream
 # 72FM: https://72fm.com/station/34715bae-8311-433a-8a19-5310e5e566fb?source=m3u
 #EXTINF:-1 tvg-logo="https://www.laclave.com.py/wp-content/uploads/2024/01/unnamed-e1712685386448.png" group-title="Paraguay" radio="true",La Clave 103.9
 https://radio.host.com.py:7181/
@@ -145,6 +142,9 @@ http://us-b4-p-e-qg12-audio.cdn.mdstrm.com/live-audio-aw/62d81d48f5ef320830c8bec
 # 72FM: https://72fm.com/station/d03707e8-ab46-47a2-bc15-942f94773a53?source=m3u
 #EXTINF:-1 group-title="Paraguay" radio="true",super radio
 https://c32.radioboss.fm:8139/stream
+# 72FM: https://72fm.com/station/14e56432-1b64-4bc4-b9aa-a7c5d4bfe00b?source=m3u
+#EXTINF:-1 group-title="Paraguay" radio="true",Radio Top Milenium 91.5 FM
+http://sonic.host-live.com:8398/stream
 # 72FM: https://72fm.com/station/f81b334e-0f13-4258-90c2-d31baa51d98a?source=m3u
 #EXTINF:-1 tvg-logo="https://amambayfm.com/wp-content/uploads/2020/07/Logo-ajustada-1.png" group-title="Paraguay" radio="true",Amabmay FM 100.5
 http://cp9.serverse.com:7221/amambayfm
@@ -166,69 +166,279 @@ https://radio.host.com.py:7137/;
 # 72FM: https://72fm.com/station/02c39a28-25a4-46d1-a481-9b8218f63318?source=m3u
 #EXTINF:-1 group-title="Paraguay" radio="true",Radio Tapiracuai 88.7 FM
 https://tigocloud.desdeparaguay.net/movtapiracuai/movtapiracuai.stream/playlist.m3u8
-# 72FM: https://72fm.com/station/ef6e3266-d25e-49a9-b36d-772325e3cabe?source=m3u
-#EXTINF:-1 group-title="Paraguay" radio="true",Sin Fronteras 98.5 FM
-http://tigocloud.desdeparaguay.net/movsinfronteras/movsinfronteras.stream/playlist.m3u8
 # 72FM: https://72fm.com/station/f504eaa3-bfea-459c-80e0-4039b9a69db6?source=m3u
 #EXTINF:-1 group-title="Paraguay" radio="true",Radio Sagrados Online
 http://rds3.desdeparaguay.net/movsagrados/movsagrados.stream/playlist.m3u8
+# 72FM: https://72fm.com/station/ef6e3266-d25e-49a9-b36d-772325e3cabe?source=m3u
+#EXTINF:-1 group-title="Paraguay" radio="true",Sin Fronteras 98.5 FM
+http://tigocloud.desdeparaguay.net/movsinfronteras/movsinfronteras.stream/playlist.m3u8
 # 72FM: https://72fm.com/station/2b69e691-a6a0-48b4-ad1c-76413b9f8507?source=m3u
 #EXTINF:-1 tvg-logo="https://radiaura.net/apple-touch-icon.png" group-title="Paraguay" radio="true",Radio Arasuncion
 https://stream.radiaura.net/station-2ab200ee-b166-415a-b8df-7b20c6a37ff9
 # 72FM: https://72fm.com/station/80a7d5b0-9ec3-45bc-b613-3886db784621?source=m3u
 #EXTINF:-1 tvg-logo="https://ibb.co/prLvsVGn" group-title="Paraguay" radio="true",Golden Classic Radio PY
 https://stream.zeno.fm/9wxcnjd0dievv
+# 72FM: https://72fm.com/station/0914fbdb-c4d8-4313-abfe-9af998fc3cb5?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=24%2F7+Deep+Sleep+Music+Relaxing&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",24/7 Deep Sleep Music Relaxing
+https://stream.zeno.fm/30drqrdsyc9uv
 # 72FM: https://72fm.com/station/ba57bbe9-1f75-439a-8eb1-226449f10381?source=m3u
 #EXTINF:-1 group-title="Paraguay" radio="true",ABC Cardinal 730AM
 https://ny1.radio.primcast.com/8342/stream
 # 72FM: https://72fm.com/station/85c934fc-ba72-4863-a124-ba5369eb9dd2?source=m3u
 #EXTINF:-1 tvg-logo="https://www.abc.com.py/pf/resources/images/favicon.png?d=2650" group-title="Paraguay" radio="true",Cardinal Romance 98.5 FM
 https://ny1.radio.primcast.com/8350/stream
-# 72FM: https://72fm.com/station/aa0ff27e-7e81-42f6-9dc6-7c72089255ae?source=m3u
-#EXTINF:-1 tvg-logo="https://cdn.radoxo.com/images/paraguay/radio-chaco-boreal.avif?v=1791194402" group-title="Paraguay" radio="true",Radio Chacho Boreal
-https://tigocloud.desdeparaguay.net/mov1330/mov1330.stream/chunklist_w1397196983.m3u8
-# 72FM: https://72fm.com/station/af5ac87e-ed17-4e65-8bca-80074a9c7e62?source=m3u
-#EXTINF:-1 group-title="Paraguay" radio="true",NetRadio
-https://a5.asurahosting.com:7270/radio.mp3
 # 72FM: https://72fm.com/station/c8568a6a-3111-40bc-ac5c-e50428da965d?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.radoxo.com/images/paraguay/conquistador-fm.avif?v=1791194402" group-title="Paraguay" radio="true",Radio Conquistador 89.1 FM
 https://tigocloud.desdeparaguay.net/movconquistador/movconquistador.stream/chunklist_w1215257311.m3u8
+# 72FM: https://72fm.com/station/af5ac87e-ed17-4e65-8bca-80074a9c7e62?source=m3u
+#EXTINF:-1 group-title="Paraguay" radio="true",NetRadio
+https://a5.asurahosting.com:7270/radio.mp3
+# 72FM: https://72fm.com/station/aa0ff27e-7e81-42f6-9dc6-7c72089255ae?source=m3u
+#EXTINF:-1 tvg-logo="https://cdn.radoxo.com/images/paraguay/radio-chaco-boreal.avif?v=1791194402" group-title="Paraguay" radio="true",Radio Chacho Boreal
+https://tigocloud.desdeparaguay.net/mov1330/mov1330.stream/chunklist_w1397196983.m3u8
+# 72FM: https://72fm.com/station/2e61cb35-febb-439f-8df0-ca3ccccc8f67?source=m3u
+#EXTINF:-1 tvg-logo="https://www.desdeparaguay.com/images_hpy/logos/radios/90x90px2/montecarlo.png" group-title="Paraguay" radio="true",Radio Montecarlo 100.9 FM
+http://cast1.asurahosting.com:7127/stream
 # 72FM: https://72fm.com/station/d1d3e679-cbbc-4068-b155-84b3b9255f3b?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/fe756741-5a81-4acb-8a3c-e275b5c423ee_8A5DEFFC9650E5401BF0C99E5B8B241E_132400.v2.png" group-title="Paraguay" radio="true",Radio Victoria Online
 http://streamsoymedios.com:8006/stream
+# 72FM: https://72fm.com/station/88eb3d35-169b-419d-847d-95464f19da91?source=m3u
+#EXTINF:-1 group-title="Paraguay" radio="true",FM Rio 105.1
+https://streaming01.radiosenlinea.com.ar:10390/stream
+# 72FM: https://72fm.com/station/e46a380b-657f-402c-8271-78660217d90c?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=100%25+Reggaeton+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",100% Reggaeton Radio
+https://stream.zeno.fm/8wup8yd9dm0uv
+# 72FM: https://72fm.com/station/8ac5c826-d024-49b1-baf7-082d943fbf42?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Musica+Para+tomar+y+Recordar+entre+Cumbi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Musica Para tomar y Recordar entre Cumbia y Vallenatos Radio
+https://stream.zeno.fm/ew91g7eb2hhvv
+# 72FM: https://72fm.com/station/0d3d485c-19b3-4fc9-a929-02de35981369?source=m3u
+#EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/32686385-93e3-4e74-8c82-557d1d59cc06_CC0FA68ED5233CD7B2681515433EF66E_df11df395adfd6e4db945e8e99086698.jpg" group-title="Paraguay" radio="true",RQP Paraguay
+https://ddycmnicl95kp.cloudfront.net/live/ekhafm3q14dj/master.m3u8
+# 72FM: https://72fm.com/station/976c4917-21f2-4451-a081-a67d54ff32cd?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Vallenatos+Romanticos+con+Monchi+Bogarin&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Vallenatos Romanticos con Monchi Bogarin Radio
+https://stream.zeno.fm/4neferxbzy8uv
+# 72FM: https://72fm.com/station/f065f33d-0868-4460-b979-cc0643907139?source=m3u
+#EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/ba7d1c36-1d6e-443f-b022-73185492398c_99A183447B7702E4E7D8138611BC9FEB_images" group-title="Paraguay" radio="true",Radio Popular 103.1 FM
+http://cast1.asurahosting.com:7128/stream
 # 72FM: https://72fm.com/station/a0539fc4-0500-45ab-827e-f9a0737eef2a?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/e7b326ae-8aa4-11e8-aa66-52543be04c81_0821D0555BDCEBE992F94394C50A7C3D_cropped-cropped-logorockas-180x180-1-192x192.png" group-title="Paraguay" radio="true",Rock & Pop
 http://sc.host-live.com:8106/stream
+# 72FM: https://72fm.com/station/5046fd59-571f-4c97-a2e0-5d6b2cc31f04?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Adult+contemporary+music+relaxing&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Adult contemporary music relaxing
+https://stream.zeno.fm/7evvcp3u0p8uv
+# 72FM: https://72fm.com/station/e9e034e8-279b-4b5b-a085-44af25e0e4d3?source=m3u
+#EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/c5f0d194-9d44-4cad-88dd-7fbc03f3adaf_C672774B3DFE1289BB03B8E2B6521D7C_112149.v1.png" group-title="Paraguay" radio="true",Enlaon Radio Online
+http://radio.host.com.py:9968/stream
+# 72FM: https://72fm.com/station/6e684642-cb5e-42e6-90a1-aeae342805a6?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Hits+Classic+Rock%2CPop+%26+Disco&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Hits Classic Rock,Pop & Disco
+https://stream.zeno.fm/r1ek0ge23hhvv
 # 72FM: https://72fm.com/station/0c61e8b4-dc81-4afc-8653-27684793fa8f?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/f5c7d60d-6792-4d89-97f6-57db4ffce2ce_740D0B2FD791976441754CEA40E00D9B_73109.v38.png" group-title="Paraguay" radio="true",Invasiva Media
 http://149.56.175.167:8386/stream
+# 72FM: https://72fm.com/station/4747018a-04ea-49b5-bbf3-7a33084415e9?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Musica+de+Bad+Bunny+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Musica de Bad Bunny Radio
+https://stream.zeno.fm/rebfuhvwcuhvv
+# 72FM: https://72fm.com/station/3ac2daef-c61c-4337-951a-1aab2cc021d4?source=m3u
+#EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/fe090818-24ea-445d-94f1-c9a33cca47a0_F1A28D612980E9E43BAF621EE2F1F08B_LOGO-DE-FARRA_2-1.png" group-title="Paraguay" radio="true",Radio Farra 101.3 FM
+http://rfs1.farra.com.py:8000/stream
+# 72FM: https://72fm.com/station/6b0c3e6a-e690-4eb5-9558-7246a59a37cf?source=m3u
+#EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/1a9b0548-a017-4ec8-88f5-095d16566dad_FA4822D1E6A7FEBA2EE33E468311D378_logo.png" group-title="Paraguay" radio="true",Radio Siete 107.7 FM
+http://rss1.siete.com.py:8000/stream
 # 72FM: https://72fm.com/station/dba83368-ff14-40af-9bbe-58ba804a50c9?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/3bcf6ebe-1bdd-4d30-b6a3-0602c9a3c95a_6BB7361EBE7EF8C5DC9D2DA679A3A753_938ed7cebeb44837115f9bee907dd3b9.jpg" group-title="Paraguay" radio="true",Radio Corazón 99.1
 http://cast1.asurahosting.com:7056/stream
 # 72FM: https://72fm.com/station/ddd5c342-8de3-4b35-8009-bcb45489d848?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/5d1b252c-6074-4fe8-a96d-d44662653cac_DB6E1EC15FE58FA1FCFEAE2F14BAD0E7_a255f09d717dcf68b7d44c4723d7dd52.png" group-title="Paraguay" radio="true",Radio Disney Paraguay
 http://rds1.radiomagic.com.py:8000/stream
-# 72FM: https://72fm.com/station/e9e034e8-279b-4b5b-a085-44af25e0e4d3?source=m3u
-#EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/c5f0d194-9d44-4cad-88dd-7fbc03f3adaf_C672774B3DFE1289BB03B8E2B6521D7C_112149.v1.png" group-title="Paraguay" radio="true",Enlaon Radio Online
-http://radio.host.com.py:9968/stream
-# 72FM: https://72fm.com/station/3ac2daef-c61c-4337-951a-1aab2cc021d4?source=m3u
-#EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/fe090818-24ea-445d-94f1-c9a33cca47a0_F1A28D612980E9E43BAF621EE2F1F08B_LOGO-DE-FARRA_2-1.png" group-title="Paraguay" radio="true",Radio Farra 101.3 FM
-http://rfs1.farra.com.py:8000/stream
-# 72FM: https://72fm.com/station/2e61cb35-febb-439f-8df0-ca3ccccc8f67?source=m3u
-#EXTINF:-1 tvg-logo="https://www.desdeparaguay.com/images_hpy/logos/radios/90x90px2/montecarlo.png" group-title="Paraguay" radio="true",Radio Montecarlo 100.9 FM
-http://cast1.asurahosting.com:7127/stream
 # 72FM: https://72fm.com/station/0d7b54c2-5da8-404e-88af-5d3829787ca4?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/66be4c30-a311-4209-a401-92d859bb34c1_CE1DF8F8FE1A5F277800D21471AB48FE_744149379be7f5ec7ca86988d65946c6.png" group-title="Paraguay" radio="true",Radio Nanduti
 http://sc.host-live.com:8100/stream
-# 72FM: https://72fm.com/station/f065f33d-0868-4460-b979-cc0643907139?source=m3u
-#EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/ba7d1c36-1d6e-443f-b022-73185492398c_99A183447B7702E4E7D8138611BC9FEB_images" group-title="Paraguay" radio="true",Radio Popular 103.1 FM
-http://cast1.asurahosting.com:7128/stream
-# 72FM: https://72fm.com/station/6b0c3e6a-e690-4eb5-9558-7246a59a37cf?source=m3u
-#EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/1a9b0548-a017-4ec8-88f5-095d16566dad_FA4822D1E6A7FEBA2EE33E468311D378_logo.png" group-title="Paraguay" radio="true",Radio Siete 107.7 FM
-http://rss1.siete.com.py:8000/stream
+# 72FM: https://72fm.com/station/bca4bd31-46ca-4d5a-9daf-60fb6700c1e5?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=TOP+100+Reggaeton+Exitos+del+Momento+Rad&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",TOP 100 Reggaeton Exitos del Momento Radio
+https://stream.zeno.fm/46umbszyuxhvv
 # 72FM: https://72fm.com/station/90f988b2-3486-43b9-9084-cc1a5e142110?source=m3u
 #EXTINF:-1 tvg-logo="https://cdn.radio-addict.com/media/stream/634b6c9f-c638-4bbc-85cc-7059a2fb1a5c_AE21D6F2DB9865D31AD426CEDDCC00B0_8c096df0903b5f74f958d81cc54185b4.png" group-title="Paraguay" radio="true",Universo 970 AM
 http://cast1.asurahosting.com:7129/stream
+# 72FM: https://72fm.com/station/b542b4d5-9e8a-44c5-89fb-3c72635afc0b?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Reggaeton+Exitos+de+Antes+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Reggaeton Exitos de Antes Radio
+https://stream.zeno.fm/n7o0ckhslbdvv
+# 72FM: https://72fm.com/station/3f48f26b-6440-4816-9e9d-fe292b7a10b9?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Esto+es+KchaK+con+Monchi+Bogarin+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Esto es KchaK con Monchi Bogarin Radio
+https://stream.zeno.fm/kd0p50swchruv
+# 72FM: https://72fm.com/station/cbf07761-1e8d-44c7-beeb-9e4ea0cb8919?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Ita+Pora&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Ita Pora
+https://stream.zeno.fm/4mt3gnywz08uv
+# 72FM: https://72fm.com/station/9bf0e56f-7e9d-44c6-983e-288262e84d5b?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.host.com.py&size=128" group-title="Paraguay" radio="true",Satelital FM
+https://radio.host.com.py/8102/stream
+# 72FM: https://72fm.com/station/4aab5013-b53f-4010-b6f5-54b80da1ff0d?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128" group-title="Paraguay" radio="true",Yeshua Online
+https://streamsoymedios.com/8010/stream
+# 72FM: https://72fm.com/station/b3e5b0b1-2d42-4494-a304-8d84a88e722c?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Cumbia+Villera+%28la+vieja+escuela%29+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Cumbia Villera (la vieja escuela) Radio
+https://stream.zeno.fm/0f4cs2u1krruv
+# 72FM: https://72fm.com/station/42a0335a-226d-48c1-946a-29134487df8f?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Estacion+40&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Estacion 40
+https://mdstrm.com/audio/62d81cfbbfbcee0837ba1b60/live.m3u8
+# 72FM: https://72fm.com/station/bb53dee7-44fd-4a85-81a9-fb80c481266c?source=m3u
+#EXTINF:-1 group-title="Paraguay" radio="true",La Rockola
+https://radio.host.com.py:7239/stream
+# 72FM: https://72fm.com/station/1191d260-5c01-464c-accd-2701d2ac755e?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Paraguay+Kape&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Paraguay Kape
+https://stream.zeno.fm/x1bcd137y5quv
+# 72FM: https://72fm.com/station/b002cfa6-c6aa-4ea6-b22f-8b0861b2c459?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+StudioFm+92.1&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio StudioFm 92.1
+https://rds3.desdeparaguay.net/movstudio/movstudio.stream/playlist.m3u8
+# 72FM: https://72fm.com/station/fa0f0aac-48ac-4e33-a211-a184013a51ba?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Romanticas+Del+Ayer+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Romanticas Del Ayer Radio
+https://stream.zeno.fm/ge6pacdcreruv
+# 72FM: https://72fm.com/station/3138e9e8-8f54-48be-ab13-46d9d0ccf1ed?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Urbana&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Urbana
+https://mdstrm.com/audio/62d81cdabff0bc082f8f1a24/live.m3u8
+# 72FM: https://72fm.com/station/734e4111-dd84-4a13-8c3f-47f7a57fedd1?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=24horasmusica&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",24horasmusica
+https://streaming01.radiosenlinea.com.ar/9048/stream
+# 72FM: https://72fm.com/station/57d3e8ac-bd61-4e95-b0d3-c0f346e74d56?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Cumbia+Gruperas+exitos+inmortales+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Cumbia Gruperas exitos inmortales Radio
+https://stream.zeno.fm/thzq84ehbpquv
 # 72FM: https://72fm.com/station/c3abe2b9-6b32-4272-8a70-c4889bf94b87?source=m3u
 #EXTINF:-1 tvg-logo="https://www.getmeradio.com/stations/electrolevel-radiomix-8626/logos/512x512.png?t=1792973792074" group-title="Paraguay" radio="true",Electrolevel Radiomix
 http://212.84.160.3:6265/
+# 72FM: https://72fm.com/station/48e5f672-f1ad-4b26-9800-ac34a1586510?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Fananpy+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Fananpy Radio
+https://stream.zeno.fm/8p9ypyq537zuv
+# 72FM: https://72fm.com/station/f83febd4-e697-48b4-95fe-b3bc5b5ab7e0?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128" group-title="Paraguay" radio="true",Manantial 96.1 Fm
+https://streamsoymedios.com/8102/stream
+# 72FM: https://72fm.com/station/da6370af-4112-422a-b267-73e869ee6445?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Paraguay" radio="true",MAS FULL MUSIC
+https://masfullmusic.stream.laut.fm/mas_full_music?t302=2026-12-02_12-30-54&uuid=2484c66f-9c3b-bf73-edba-450c6c114b47
+# 72FM: https://72fm.com/station/259891c4-3950-4687-8058-0b1ca7e231ef?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Monumental+AM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Monumental AM
+https://mdstrm.com/audio/62d81ca6a459e4082203c95b/live.m3u8
+# 72FM: https://72fm.com/station/694b96e7-7ff5-4034-8a90-e0b5981b1ecb?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=OH+Radio+-+OrlandoHugo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",OH Radio - OrlandoHugo
+https://v.orlandohugo.com/8174/stream
+# 72FM: https://72fm.com/station/49d03165-fd39-4eb4-8bd2-e92b792bfbb4?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Palma+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Palma FM
+https://mdstrm.com/audio/62d81d48f5ef320830c8becf/live.m3u8
+# 72FM: https://72fm.com/station/27884e4b-eb73-404e-9f4d-8ac88ba14a11?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Partido+Colorado&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Partido Colorado
+https://rds3.desdeparaguay.net/transanr/transanr/playlist.m3u8
+# 72FM: https://72fm.com/station/98134571-f99d-47f9-b6f2-692afc31d0f6?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Polca+Paraguaya+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Polca Paraguaya Online
+https://stream.zeno.fm/tvsx850x1f8uv
+# 72FM: https://72fm.com/station/6bb7efef-166b-4091-8a58-c3c9b67c6e30?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128" group-title="Paraguay" radio="true",Portal Radio TV
+https://streamsoymedios.com/8084/stream
+# 72FM: https://72fm.com/station/e71bb5f7-9629-4bba-b42b-b368b4937c98?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.host.com.py&size=128" group-title="Paraguay" radio="true",Radio Caacupé RSM
+https://radio.host.com.py/8040/stream
+# 72FM: https://72fm.com/station/0c5d7961-1646-483a-b929-15e85560de31?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Centenario&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Centenario
+https://stream.radiosenpy.net:7007/
+# 72FM: https://72fm.com/station/da70c203-b529-4689-803c-d91d871c60f0?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Colmenar&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Colmenar
+https://server5.hostipy.com:2020/stream/8018/stream
+# 72FM: https://72fm.com/station/bd8bb55f-1b46-4215-a4e6-29e4481907ca?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+HitMix&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio HitMix
+https://stream.zeno.fm/4t9keucrquhvv
+# 72FM: https://72fm.com/station/3f2aa6cd-8392-494f-8923-a636b1cde9b7?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Montecarlo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Montecarlo
+https://cast1.asurahosting.com/proxy/montecarlonew/stream
+# 72FM: https://72fm.com/station/2850ad1c-6ee2-458c-bb41-74beb41e9775?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.host.com.py&size=128" group-title="Paraguay" radio="true",Radio Neuland
+https://radio.host.com.py/8058/stream
+# 72FM: https://72fm.com/station/1d5c15d7-7746-4c65-b570-85060df8d280?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Pionero+97.3+Fm+Stereo&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Pionero 97.3 Fm Stereo
+https://stream.zeno.fm/uwe7qg4h6a0uv
+# 72FM: https://72fm.com/station/a6685da7-ec8e-4621-aa96-da82971d86ab?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128" group-title="Paraguay" radio="true",Radio Soy
+https://streamsoymedios.com/8008/stream
+# 72FM: https://72fm.com/station/dcc39088-3946-4ba0-8e1a-2f3c5d2f9a96?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Reggaeton+Exitos+de+Hoy&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Reggaeton Exitos de Hoy
+https://stream.zeno.fm/z6hdhgcpq18uv
+# 72FM: https://72fm.com/station/c01f07a4-f8e1-4b40-be48-268c71f29d3f?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Terer%C3%A9+Mix+Radio+Online&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Tereré Mix Radio Online
+https://stream-286.surfernetwork.com/dvmzwjv13azvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkdm16d2p2MTNhenZ2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImdPVl9OYmxyUm9la3RyVldLRmZnbkEiLCJpYXQiOjE3OTYyMTg0ODUsImV4cCI6MTc5NjIxODU0NX0.nEXI-n5Mfnnb5M8V4mBfFBWmn0VTUFRT-mXaQdDYYx8
+# 72FM: https://72fm.com/station/3533cd75-084f-4e46-97b9-5ee527c9c7b8?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Today%27s+Hits+Top+40+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Today's Hits Top 40 Music
+https://stream.zeno.fm/tonckcb5bfruv
+# 72FM: https://72fm.com/station/01c7a083-0b68-47fa-86db-1f85e2909b16?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Amambay+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Amambay FM
+https://cp9.serverse.com/proxy/fmamambay?mp=%2Fstream
+# 72FM: https://72fm.com/station/bb893998-a5e1-4bcd-88f9-31ff288c7c54?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Amazing+90s+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Amazing 90s Music
+https://stream.zeno.fm/ytvegfm048quv
+# 72FM: https://72fm.com/station/34fa0f43-f671-4d54-8b58-824854b35370?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Cumbia+Para+Recordar+con+Monchi+Bogarin&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Cumbia Para Recordar con Monchi Bogarin
+https://stream.zeno.fm/hc09xmcym18uv
+# 72FM: https://72fm.com/station/a29b4f78-1d72-4e86-83fc-0aad3a13fc86?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=La+Calentona+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",La Calentona Radio
+https://stream.zeno.fm/fwacpf26gaotv
+# 72FM: https://72fm.com/station/6ede7be2-3407-45be-bcfe-3806d77d1844?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=La+Voz+de+la+Policia+Nacional&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",La Voz de la Policia Nacional
+https://strcdn.klm99.com/8062/stream
+# 72FM: https://72fm.com/station/b9f57a95-07ec-4f15-b395-85c0f1d21930?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128" group-title="Paraguay" radio="true",Monte Horeb Fm
+https://streamsoymedios.com/8042/stream
+# 72FM: https://72fm.com/station/fbba32c8-d057-46dc-92c7-a320367b7a8a?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhostipar.com&size=128" group-title="Paraguay" radio="true",Oasis FM
+https://stream.hostipar.com/proxy/oasis/stream
+# 72FM: https://72fm.com/station/51e3a1f2-3244-4600-aeef-6801d02dec2b?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Capiata+Music&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Capiata Music
+https://stream.zeno.fm/vtmqzahq6tzuv
+# 72FM: https://72fm.com/station/c9f6701c-79de-4191-890b-71392bbf6194?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Expresso+Minga+Guaz%C3%BA&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Expresso Minga Guazú
+https://stream.zeno.fm/w486dkhc2wzuv
+# 72FM: https://72fm.com/station/562fb03b-e1e9-4800-acdd-1331968f8921?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Friesland&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Friesland
+https://max.miradio.in/proxy/stf0/chillout.mp3
+# 72FM: https://72fm.com/station/47e98f0f-0708-41d0-bebd-ed7bce792b3e?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Guaira+FM+103.5&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Guaira FM 103.5
+https://cdn.streaming.com.py:7090/stream
+# 72FM: https://72fm.com/station/1ce85ab7-0892-48a4-853f-d8f853b5ccf4?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Itakaru+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Itakaru FM
+https://stream.zeno.fm/c4zvrrvh02quv
+# 72FM: https://72fm.com/station/51c40569-8dfa-4a04-9b86-15404cee5bd9?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128" group-title="Paraguay" radio="true",Radio Las Buenas Nuevas
+https://streamsoymedios.com/8026/stream
+# 72FM: https://72fm.com/station/31f7ea39-2010-4020-a016-43a6dab0c8de?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Mangore&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Mangore
+https://streampy.radiosparaguay.com/8006/stream
+# 72FM: https://72fm.com/station/32471594-b091-42a7-a254-2fdcf6335794?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Maria
+https://dreamsiteradiocp2.com/proxy/rmparaguay2?mp=%2Fstream
+# 72FM: https://72fm.com/station/e4b444d6-d979-43e3-8a46-c086619c938d?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradio.host.com.py&size=128" group-title="Paraguay" radio="true",Radio Metro
+https://radio.host.com.py/8110/stream
+# 72FM: https://72fm.com/station/4e171ed6-983a-4d4e-941f-134ef5392221?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Naranjaty&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Naranjaty
+https://naranjaty.com/listen/radio_naranjaty/player.mp3
+# 72FM: https://72fm.com/station/3536fe0a-c3b6-4f8e-a6f8-67e3e1474295?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128" group-title="Paraguay" radio="true",Radio Pa'i García
+https://streamsoymedios.com/8086/stream
+# 72FM: https://72fm.com/station/71c5a021-8fb5-41b2-a859-8504716049e5?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128" group-title="Paraguay" radio="true",Radio Sonica Paraguay
+https://streamsoymedios.com/8034/stream
+# 72FM: https://72fm.com/station/8b4559bc-2c92-4d13-8184-8493d9dcd166?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhostipar.com&size=128" group-title="Paraguay" radio="true",Radio Urundey 103.3
+https://stream.hostipar.com/proxy/urundey/stream
+# 72FM: https://72fm.com/station/00013119-46ee-4e5c-a972-e049036e8847?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Web+Clasicos&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio Web Clasicos
+https://stream-179.surfernetwork.com/x1et8y8xh2zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4MWV0OHk4eGgyenV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkItVXBDU0FRUWRLLUZJUU15RWVsR2ciLCJpYXQiOjE3OTYyMTYxNDgsImV4cCI6MTc5NjIxNjIwOH0.hHXsU_zxxx7xTsbAVyOXzlcoGKsWnd7UCCsJvquCK74
+# 72FM: https://72fm.com/station/0c476f26-fb04-494a-a957-812e346d4768?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Paraguay" radio="true",Radio Yacare
+https://stream.laut.fm/radio_yacare
+# 72FM: https://72fm.com/station/c2c7e8b3-2afc-4cca-86bb-4b9fdca30f95?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstreamsoymedios.com&size=128" group-title="Paraguay" radio="true",Radio Ysapy
+https://streamsoymedios.com/8014/stream
+# 72FM: https://72fm.com/station/228a3337-3271-4648-89aa-8ffa1034bd63?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+ZP30&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Radio ZP30
+https://s3.radio.co/s45d51c072/listen
+# 72FM: https://72fm.com/station/959b75c3-0546-490a-915b-db65d238a083?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Stereo+Pop&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Stereo Pop
+https://laradiossl.online:10740/
+# 72FM: https://72fm.com/station/c00139ed-53eb-45b0-be0c-2bccdb23693b?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Top+Milenium&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Paraguay" radio="true",Top Milenium
+https://sonic.host-live.com/8398/stream

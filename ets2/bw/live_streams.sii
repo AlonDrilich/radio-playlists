@@ -1,12 +1,14 @@
 SiiNunit
 {
 live_stream_def : .live_streams {
- stream_data: 5
+ stream_data: 7
  stream_data[0]: "http://s3.voscast.com:10076/;|DumaFM|African music|BW|96|0"
  stream_data[1]: "http://fmt01.egihosting.com:17721/;|Gabz FM 96.2 Gaberone|African music|ENG|96|0"
  stream_data[2]: "http://s3.voscast.com:10076/stream|Duma FM|Various|BW|96|0"
  stream_data[3]: "http://capeant.antfarm.co.za:8000/yarona|Yarona FM|Various|BW|128|0"
- stream_data[4]: "https://play.radioking.io/moagi-sharp-fm/917321|Moagi Sharp FM|House|ENG|192|0"
+ stream_data[4]: "https://tinyurl.com/AntennaWebGaborone|Antenna Web Gaborone|Africa|ENG|320|0"
+ stream_data[5]: "https://play.radioking.io/moagi-sharp-fm/917321|Moagi Sharp FM|House|ENG|192|0"
+ stream_data[6]: "https://stream.radiojar.com/pwd30v5rv98uv|The Cross FM|Africa|ENG|128|0"
 }
 
 }

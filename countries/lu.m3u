@@ -46,9 +46,6 @@ https://live-edge.rtl.lu/rtlradiowebtv/smil:rtlradiowebtv/playlist.m3u8
 # 72FM: https://72fm.com/station/f5e8a89f-4016-4f5f-baca-aeb74aad668a?source=m3u
 #EXTINF:-1 group-title="Luxembourg" radio="true",Eldo Radio Chill
 https://stream.rtl.lu/live/hls/radio/eldochill
-# 72FM: https://72fm.com/station/133a4c16-f338-11e9-a96c-52543be04c81?source=m3u
-#EXTINF:-1 group-title="Luxembourg" radio="true",L'Essentiel Radio
-http://lessentielradio.ice.infomaniak.ch/lessentielradio-128.mp3
 # 72FM: https://72fm.com/station/03657684-576c-4a47-aa13-43cf6831b5c2?source=m3u
 #EXTINF:-1 group-title="Luxembourg" radio="true",Radio 100komma7
 http://100komma7.cast.addradio.de/100komma7/live/mp3/320/stream.mp3
@@ -94,6 +91,60 @@ https://radio.globalradio.lu:8000/radio.mp3
 # 72FM: https://72fm.com/station/10a77b03-69df-486e-b3bc-a3808ab70c49?source=m3u
 #EXTINF:-1 group-title="Luxembourg" radio="true",Radio Peiteng on Air
 http://stream.peitengonair.lu:9000/live
+# 72FM: https://72fm.com/station/09a2a73b-232b-46e3-8efe-64f8749816b8?source=m3u
+#EXTINF:-1 tvg-logo="https://www.lessentielradio.lu/upload/players/6ac8c557684752.43906836.png" group-title="Luxembourg" radio="true",L'essentiel
+https://n08-eu1.rcs.revma.com/rfwscbz9tepwv
+# 72FM: https://72fm.com/station/c43a9e2c-8a16-4892-91b8-10fa2ee329bc?source=m3u
+#EXTINF:-1 tvg-logo="https://www.jokefm.de/wp-content/uploads/2022/01/JOKE_FM_Logo_600x600.png" group-title="Luxembourg" radio="true",JOKE FM
+https://stream.bigfm.de/jokefm/mp3-128/jokefm
+# 72FM: https://72fm.com/station/ba8532a6-190c-4033-b9bc-4217080e5519?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fstream2.svrdedicado.org&size=128" group-title="Luxembourg" radio="true",dimension brasilien netzwerk live
+https://stream2.svrdedicado.org/8182/stream
+# 72FM: https://72fm.com/station/2aea4c83-49c0-4d24-8ef9-c37db7839efc?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Luxembourg" radio="true",Reddrockradio
+https://stream.laut.fm/reddrock
 # 72FM: https://72fm.com/station/56a300ae-2a25-443b-9363-fe2b96987c79?source=m3u
 #EXTINF:-1 tvg-logo="https://radio.radijacija.eu/radio_radijacija_record_transparent.png" group-title="Luxembourg" radio="true",Radio RADIJACIJA
 https://a12.asurahosting.com/listen/radio_radijacija/radio.mp3
+# 72FM: https://72fm.com/station/8deed831-c713-40c3-9703-93186db66f58?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Luxembourg" radio="true",Angelina
+https://listen.radioking.com/radio/543839/stream/602933
+# 72FM: https://72fm.com/station/de140fb1-a50f-4f2a-a601-ff86aee7749d?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Luxembourg" radio="true",Panachee
+https://panachee.stream.laut.fm/panachee?uuid=6ac08beb-4f9e-6aab-c561-a4d534d22d8e&t302=2026-12-01_15-13-45
+# 72FM: https://72fm.com/station/37a191fe-a80d-4dfe-b406-f77cafa5b1ed?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Frbv.lu&size=128" group-title="Luxembourg" radio="true",Radio Belle Vallée
+https://stream.rbv.lu/index.html
+# 72FM: https://72fm.com/station/498fb328-f5f3-4c1c-8ce7-b213819e6b6e?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Luxembourg" radio="true",Radio Jeansgeneration
+https://listen.radioking.com/radio/301645/stream/348328
+# 72FM: https://72fm.com/station/cfd09a25-bd15-4750-8711-c0ded16eb795?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Luxembourg" radio="true",Antena Mais
+https://sp0.redeaudio.com/8084/stream
+# 72FM: https://72fm.com/station/bd9b6e95-1e09-4f34-8e26-d6bbb6013a98?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Ftinyurl.com&size=128" group-title="Luxembourg" radio="true",Antenna Web Lussemburgo
+https://tinyurl.com/Antenna-Web-Lussemburgo
+# 72FM: https://72fm.com/station/72c70030-3943-4217-b36c-1a3c47d29d18?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Luxembourg" radio="true",FCE Continuo
+https://listen.radioking.com/radio/551009/stream/610262
+# 72FM: https://72fm.com/station/9352713e-1a08-4f4a-b49c-9c6ed81c3439?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128" group-title="Luxembourg" radio="true",Free Radio Luxembourg
+https://listen.radioking.com/radio/66160/stream/137599
+# 72FM: https://72fm.com/station/2b32e182-5ef8-4764-943d-80653f017836?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Lux&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Luxembourg" radio="true",Radio Lux
+https://lux.stream.laut.fm/lux
+# 72FM: https://72fm.com/station/4265ce27-3792-4ded-9e1d-7d3272d1ad58?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Flaut.fm&size=128" group-title="Luxembourg" radio="true",Ni Haody
+https://stream.laut.fm/ni_haody
+# 72FM: https://72fm.com/station/75154ded-767d-4974-bc27-5ab5247e7407?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsslradio.servsonic.com&size=128" group-title="Luxembourg" radio="true",Radio Cor Dos Teus Olhos
+https://sslradio.servsonic.com/8008/stream
+# 72FM: https://72fm.com/station/0af2fe90-6c21-487e-a871-87dcf5964384?source=m3u
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Diddeleng&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Luxembourg" radio="true",Radio Diddeleng
+https://radiodudelange.ice.infomaniak.ch/radiodudelange-128.mp3
+# 72FM: https://72fm.com/station/caa22885-d222-4a60-9fad-9087225db6fb?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Luxembourg" radio="true",Radio Lusa
+https://sp0.redeaudio.com/8232/stream
+# 72FM: https://72fm.com/station/59d95561-83fa-46e3-9303-96056b903bdf?source=m3u
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fcmr-hosting.com&size=128" group-title="Luxembourg" radio="true",RadioPuls
+https://cmr-hosting.com/8312/stream

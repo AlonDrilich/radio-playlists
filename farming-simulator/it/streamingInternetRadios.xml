@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8" standalone="no" ?>
 <streamingInternetRadios>
+    <!-- Radio Armisa -->
+    <streamingInternetRadio href="https://onair.armisa.it/listen/armisa/radio.mp3" />
     <!-- Rai Radio 1 -->
     <streamingInternetRadio href="http://icestreaming.rai.it/1.mp3" />
     <!-- Virgin Radio Classic Rock -->
     <streamingInternetRadio href="http://icy.unitedradio.it/VirginRockClassics.mp3" />
     <!-- Radio 24 il sole 24 ore -->
     <streamingInternetRadio href="http://shoutcast2.radio24.it:8000/;" />
-    <!-- Radio Armisa -->
-    <streamingInternetRadio href="https://onair.armisa.it/listen/armisa/radio.mp3" />
     <!-- Radio 105 Network -->
     <streamingInternetRadio href="http://icecast.unitedradio.it/Radio105.mp3" />
     <!-- Rai Radio 3 -->
@@ -72,10 +72,10 @@
     <streamingInternetRadio href="https://icestreaming.rai.it/2.mp3" />
     <!-- Virgin Radio Rock Party -->
     <streamingInternetRadio href="http://icy.unitedradio.it/VirginRockParty.mp3" />
-    <!-- Radio Popolare -->
-    <streamingInternetRadio href="http://livex.radiopopolare.it/radiopop" />
     <!-- Subasio Per un'ora d'amore -->
     <streamingInternetRadio href="http://icy.unitedradio.it/SubasioPerUnOraDAmore.mp3" />
+    <!-- Radio Popolare -->
+    <streamingInternetRadio href="http://livex.radiopopolare.it/radiopop" />
     <!-- Radio 80 - Forever Young -->
     <streamingInternetRadio href="http://nr11.newradio.it:9208/stream" />
     <!-- Radio 105 - Miami -->
@@ -90,10 +90,10 @@
     <streamingInternetRadio href="http://icy.unitedradio.it/Subasio.mp3" />
     <!-- RMC 90 -->
     <streamingInternetRadio href="http://edge.radiomontecarlo.net/rmcweb009" />
-    <!-- Virgin Radio Rockstar: Rolling Stones -->
-    <streamingInternetRadio href="https://icy.unitedradio.it/VirginSpecialEvent.mp3" />
     <!-- One Dance -->
     <streamingInternetRadio href="http://ice10.fluidstream.net/rn1_2.mp3" />
+    <!-- Virgin Radio Rockstar: Rolling Stones -->
+    <streamingInternetRadio href="https://icy.unitedradio.it/VirginSpecialEvent.mp3" />
     <!-- Radio Italianissima -->
     <streamingInternetRadio href="http://onair15.xdevel.com:9100/" />
     <!-- Venice Classic Radio *LIVE -->
@@ -122,14 +122,12 @@
     <streamingInternetRadio href="http://edge.radiomontecarlo.net/rmcweb018" />
     <!-- RADIO NOSTALGIA PIEMONTE -->
     <streamingInternetRadio href="http://rn1.fluidstream.eu/nostalgia_pv.mp3?FLID=1&amp;aw_0_req.gdpr=true&amp;type=.mp3" />
-    <!-- Radio Balla Balla -->
-    <streamingInternetRadio href="http://ice09.fluidstream.net/ballaballa.mp3?FLID=6" />
     <!-- Virgin Radio Rock Alternative -->
     <streamingInternetRadio href="http://icy.unitedradio.it/VirginRockAlternative.mp3" />
-    <!-- Radio Marte -->
-    <streamingInternetRadio href="http://onair18.xdevel.com:8142/" />
     <!-- RMC Great Artists -->
     <streamingInternetRadio href="http://edge.radiomontecarlo.net/rmcweb007" />
+    <!-- Radio Marte -->
+    <streamingInternetRadio href="http://onair18.xdevel.com:8142/" />
     <!-- 70 80 Hits HQ -->
     <streamingInternetRadio href="https://nr8.newradio.it:19574/stream" />
     <!-- Rai 1 Friuli Venezia Giulia -->
@@ -146,10 +144,10 @@
     <streamingInternetRadio href="http://onair15.xdevel.com:9028/;stream.mp3" />
     <!-- RMC New Classics -->
     <streamingInternetRadio href="http://edge.radiomontecarlo.net/rmcweb011" />
-    <!-- Radio 80 Afro -->
-    <streamingInternetRadio href="https://sphera.fluidstream.eu/r80_afro.mp3" />
     <!-- Rai Radio Kids -->
     <streamingInternetRadio href="http://icestreaming.rai.it/11.mp3" />
+    <!-- Radio 80 Afro -->
+    <streamingInternetRadio href="https://sphera.fluidstream.eu/r80_afro.mp3" />
     <!-- MUSIC STAR Queen -->
     <streamingInternetRadio href="http://icecast.unitedradio.it/Virgin_05.mp3" />
     <!-- Radio 70 80 90 Marche -->
@@ -178,8 +176,6 @@
     <streamingInternetRadio href="http://wma08.fluidstream.net:8000/listen.pls" />
     <!-- Radio Delta 1 -->
     <streamingInternetRadio href="http://onair15.xdevel.com:8942/;stream.mp3" />
-    <!-- 50s 60s RETRO HITS -->
-    <streamingInternetRadio href="https://stream.zeno.fm/pxzwykxbluitv" />
     <!-- Radio Nuova San Giorgio -->
     <streamingInternetRadio href="http://eu1.fastcast4u.com:10942/stream" />
     <!-- ITALIA Hits Italia -->
@@ -194,10 +190,14 @@
     <streamingInternetRadio href="http://radioserver-professional.it:8000/radio-015" />
     <!-- ITALIA Italia 90 -->
     <streamingInternetRadio href="https://icy.unitedradio.it/um018.mp3" />
-    <!-- Subasio Collection -->
-    <streamingInternetRadio href="http://icy.unitedradio.it/SubasioCollection.mp3" />
     <!-- Gamma Radio - Golden Hits -->
     <streamingInternetRadio href="https://rn2.fluidstream.eu/gammaradio.mp3?FLID=1&amp;type=.mp3" />
+    <!-- Subasio Collection -->
+    <streamingInternetRadio href="http://icy.unitedradio.it/SubasioCollection.mp3" />
     <!-- Italo Sound Radio -->
     <streamingInternetRadio href="http://stream.italosound.com:8000/italosound" />
+    <!-- Radio Mozart Italia -->
+    <streamingInternetRadio href="http://onair15.xdevel.com:7064/1/;" />
+    <!-- Virgin Radio Rockstar: Guns N' Roses -->
+    <streamingInternetRadio href="http://icy.unitedradio.it/um1029.mp3" />
 </streamingInternetRadios>
